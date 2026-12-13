@@ -13,12 +13,29 @@ html {
   scroll-behavior: smooth;
 }
 
-/* ── Display heading ── */
+/* ── Display heading: weight and tracking only, line height comes from the type scale ── */
 @utility display-heading {
   font-family: var(--font-sans), system-ui, sans-serif;
   font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+/* ── Hero heading: the only gradient on the page, text only (navy to slate-500) ── */
+@utility heading-gradient {
+  background-image: linear-gradient(to right, var(--color-payskool-navy), var(--color-slate-500));
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── Scroll reveal (see components/landing/reveal.tsx) ── */
+[data-reveal] {
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(16px);
 }
 
 /* ── Monospaced data: receipts and ledgers print in mono, so amounts line up ── */
@@ -44,7 +61,22 @@ html {
   }
 }
 @utility animate-fade-in {
-  animation: fade-in 0.2s ease-out both;
+  animation: fade-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Mobile menu links arrive one after another (delay set inline, 60ms apart). */
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@utility animate-menu-in {
+  animation: menu-in 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 /* ── Primary button on the about and careers pages ── */

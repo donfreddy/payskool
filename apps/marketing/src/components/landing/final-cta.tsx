@@ -1,28 +1,23 @@
 import { useTranslations } from "next-intl";
 
 import { PilotRequestForm } from "./pilot-request-form";
-import { frame } from "./styles";
+import { frame, section } from "./styles";
 
 export function FinalCta() {
   const t = useTranslations("finalCta");
 
   return (
-    <section id="demande" aria-labelledby="final-title" className="scroll-mt-16 py-20 sm:py-28">
+    <section id="demande" aria-labelledby="final-title" className={section}>
       <div className={frame}>
-        <div className="rounded-3xl bg-payskool-navy px-6 py-14 text-center sm:px-14 sm:py-16">
-          <h2
-            id="final-title"
-            className="display-heading mx-auto max-w-2xl text-[2rem] text-white sm:text-[2.6rem]"
-          >
+        <div className="rounded-3xl bg-white px-6 py-14 text-center ring-1 ring-payskool-border sm:px-14 sm:py-20">
+          <h2 id="final-title" className="display-heading mx-auto max-w-2xl text-4xl text-balance text-payskool-navy sm:text-5xl">
             {t("title")}
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-white/70">
-            {t("text")}
-          </p>
+          <p className="mx-auto mt-5 max-w-xl text-lg text-pretty text-payskool-navy/75">{t("text")}</p>
           <div className="mx-auto max-w-3xl">
             <PilotRequestForm />
           </div>
-          <p className="mt-5 text-[13px] text-white/55">{t("note")}</p>
+          <p className="mt-6 text-sm text-payskool-navy/65">{t("note")}</p>
         </div>
       </div>
     </section>

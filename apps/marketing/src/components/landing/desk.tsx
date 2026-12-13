@@ -1,54 +1,53 @@
 import { useTranslations } from "next-intl";
 
+import { ClosingMock } from "@/components/mocks/closing-mock";
 import { AppFrame } from "@/components/mocks/primitives";
-import { CashierMock } from "@/components/mocks/school-mocks";
 
-import { Receipt } from "./receipt";
-import { frame, sectionTitle } from "./styles";
+import { Reveal } from "./reveal";
+import { eyebrow, frame, lead, section, sectionTitle } from "./styles";
 
 type Point = { title: string; text: string };
 
-/** Cash desk control: second to collection, but the reason a register beats a receipt book. */
+/** Cash desk control: the core promise. Text left, the daily close right. */
 export function Desk() {
   const t = useTranslations("desk");
-  const label = useTranslations("mocks")("frameLabel");
+  const mock = useTranslations("mocks.closing");
   const points = t.raw("points") as Point[];
 
   return (
-    <section
-      id="caisse"
-      aria-labelledby="desk-title"
-      className="scroll-mt-16 bg-white py-20 sm:py-28"
-    >
-      <div className={frame}>
-        <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <div>
-            <h2 id="desk-title" className={sectionTitle}>
-              {t("title")}
-            </h2>
-            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-payskool-navy/75">{t("text")}</p>
-          </div>
-          <ul className="space-y-6 lg:pt-2">
-            {points.map((point) => (
-              <li key={point.title} className="border-l-2 border-payskool-emerald/40 pl-4">
-                <h3 className="text-[17px] font-bold text-payskool-navy">{point.title}</h3>
-                <p className="mt-1 leading-relaxed text-payskool-navy/75">{point.text}</p>
+    <section id="controle" aria-labelledby="desk-title" className={section}>
+      <div className={`${frame} grid items-center gap-14 lg:grid-cols-2 lg:gap-20`}>
+        <div>
+          <p className={eyebrow}>{t("eyebrow")}</p>
+          <h2 id="desk-title" className={sectionTitle}>
+            {t("title")}
+          </h2>
+          <p className={lead}>{t("text")}</p>
+
+          <ol className="mt-10 space-y-8">
+            {points.map((point, index) => (
+              <li key={point.title} className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-4">
+                <span
+                  className="mono-data grid size-10 place-items-center rounded-xl bg-payskool-navy text-sm font-bold text-white"
+                  aria-hidden="true"
+                >
+                  {index + 1}
+                </span>
+                <div>
+                  <h3 className="text-lg font-bold text-payskool-navy">{point.title}</h3>
+                  <p className="mt-1 text-base text-pretty text-payskool-navy/75">{point.text}</p>
+                </div>
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
 
-        {/* The cash desk and the receipt it prints, side by side: the payment taken, then its proof. */}
-        <div className="mt-14 grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-12">
-          <div>
-            <AppFrame path="/caisse" label={`${label}, ${points[0]?.title ?? ""}`}>
-              <CashierMock />
-            </AppFrame>
-          </div>
-          <div className="mx-auto w-full max-w-[19rem] lg:max-w-none lg:rotate-[1.5deg]">
-            <Receipt />
-          </div>
-        </div>
+        <Reveal>
+          <AppFrame path="/caisse/cloture" label={mock("label")}>
+            <ClosingMock />
+          </AppFrame>
+          <p className="mt-4 text-center text-sm text-payskool-navy/65">{mock("caption")}</p>
+        </Reveal>
       </div>
     </section>
   );

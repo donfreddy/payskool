@@ -22,7 +22,7 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
   return (
     <>
       <Nav />
-      <main className="bg-payskool-bg min-h-screen pb-24">
+      <main id="main" className="bg-payskool-bg min-h-screen pb-24">
         {/* Header Section */}
         <section className="bg-white border-b border-payskool-border py-12">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">

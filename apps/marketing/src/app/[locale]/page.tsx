@@ -5,12 +5,12 @@ import { Desk } from "@/components/landing/desk";
 import { Faq } from "@/components/landing/faq";
 import { FinalCta } from "@/components/landing/final-cta";
 import { Footer } from "@/components/landing/footer";
-import { Gains } from "@/components/landing/gains";
 import { Hero } from "@/components/landing/hero";
-import { How } from "@/components/landing/how";
 import { Nav } from "@/components/landing/nav";
+import { Overview } from "@/components/landing/overview";
 import { Pilot } from "@/components/landing/pilot";
 import { Problem } from "@/components/landing/problem";
+import { Proof } from "@/components/landing/proof";
 import { Reminders } from "@/components/landing/reminders";
 import { pageAlternates } from "@/lib/seo";
 
@@ -30,13 +30,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         <Hero />
         <Problem />
-        <Reminders />
-        <How />
-        <Gains />
         <Desk />
+        <Proof />
+        <Overview />
+        <Reminders />
         <Pilot />
         <Faq />
         <FinalCta />

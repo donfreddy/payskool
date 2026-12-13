@@ -13,7 +13,7 @@ export default function CareersPage() {
   return (
     <>
       <Nav />
-      <main className="bg-payskool-bg min-h-screen">
+      <main id="main" className="bg-payskool-bg min-h-screen">
         {/* Hero Section */}
         <section className="py-24 sm:py-32 relative overflow-hidden">
           <div className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">

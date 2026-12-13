@@ -70,6 +70,7 @@ export default async function RootLayout({
 
   setRequestLocale(locale);
 
+  const skipLabel = (await getTranslations({ locale, namespace: "nav" }))("skip");
   const allMessages = await getMessages();
   const messages = Object.fromEntries(
     CLIENT_NAMESPACES.map((namespace) => [namespace, allMessages[namespace]]),
@@ -82,6 +83,13 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-payskool-bg text-payskool-navy">
+        {/* Keyboard users skip the navigation; pages put id="main" on their <main>. */}
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:rounded-lg focus:bg-payskool-navy focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        >
+          {skipLabel}
+        </a>
         <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
       </body>
     </html>

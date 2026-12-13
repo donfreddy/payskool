@@ -21,7 +21,7 @@ export function PilotRequestForm() {
       <input type="hidden" name="locale" value={locale} />
       {fields.map((field) => (
         <label key={field.name} className="flex flex-col gap-1.5">
-          <span className="text-[14px] font-medium text-white/80">{t(field.name)}</span>
+          <span className="text-sm font-medium text-payskool-navy/80">{t(field.name)}</span>
           <input
             name={field.name}
             placeholder={t(`${field.name}Placeholder`)}
@@ -29,15 +29,15 @@ export function PilotRequestForm() {
             inputMode={field.inputMode}
             required={field.required}
             maxLength={120}
-            className="h-12 rounded-xl border border-white/15 bg-white/[0.06] px-4 text-[16px] text-white placeholder:text-white/35 focus-visible:border-payskool-emerald focus-visible:ring-2 focus-visible:ring-payskool-emerald/40 focus-visible:outline-none"
+            className="h-12 rounded-xl border border-payskool-border bg-payskool-bg px-4 text-base text-payskool-navy placeholder:text-payskool-muted transition-colors duration-300 focus-visible:border-payskool-emerald focus-visible:bg-white focus-visible:ring-2 focus-visible:ring-payskool-emerald/30 focus-visible:outline-none"
           />
         </label>
       ))}
       <button
         type="submit"
-        className="mt-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-payskool-emerald-solid px-5 text-[15px] font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-payskool-navy focus-visible:outline-none sm:col-span-3 sm:justify-self-center"
+        className="mt-4 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-payskool-emerald-solid px-5 text-base font-semibold text-white transition duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-emerald-800 active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none sm:col-span-3 sm:justify-self-center"
       >
-        <MessageCircle className="h-4.5 w-4.5" aria-hidden="true" />
+        <MessageCircle className="size-5" aria-hidden="true" />
         {t("submit")}
       </button>
     </form>

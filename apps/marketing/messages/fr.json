@@ -1,14 +1,13 @@
 {
   "meta": {
-    "title": "Payskool | Frais de scolarité payés à l'heure, sans courir après les parents",
-    "description": "Logiciel de recouvrement pour les écoles privées du Cameroun : rappels et relances SMS automatiques avant et après chaque tranche, caisse et reçus, suivi des retards en temps réel. Programme pilote gratuit.",
-    "ogTitle": "Payskool | Vos frais de scolarité payés à l'heure",
-    "ogDescription": "Relances SMS automatiques, caisse et suivi des tranches pour les écoles privées du Cameroun. Programme pilote ouvert.",
-    "keywords": "frais de scolarité, recouvrement scolaire, relance SMS parents, école privée Cameroun, caisse école, impayés scolarité"
+    "title": "Payskool | Le contrôle de la caisse des écoles privées",
+    "description": "Payskool enregistre chaque frais de scolarité au nom du caissier qui l'a reçu, remet un reçu vérifiable par QR code, clôture la caisse chaque soir et relance les retards par SMS. Programme pilote gratuit pour les écoles privées du Cameroun.",
+    "ogTitle": "Payskool | Chaque franc encaissé, tracé",
+    "ogDescription": "Caisse au nom de chaque caissier, reçus vérifiables, clôture du jour et relances SMS pour les écoles privées du Cameroun. Programme pilote ouvert.",
+    "keywords": "caisse école, contrôle caisse, frais de scolarité, reçu vérifiable, école privée Cameroun, recouvrement scolaire, relance SMS parents"
   },
   "nav": {
     "reminders": "Relances",
-    "how": "Comment ça marche",
     "pilot": "Programme pilote",
     "faq": "FAQ",
     "cta": "Devenir école pilote",
@@ -16,7 +15,10 @@
     "closeMenu": "Fermer le menu",
     "home": "Payskool, accueil",
     "label": "Navigation principale",
-    "mobileLabel": "Menu"
+    "mobileLabel": "Menu",
+    "control": "Contrôle",
+    "proof": "Reçus",
+    "skip": "Aller au contenu"
   },
   "whatsapp": {
     "intro": "Bonjour Payskool, je souhaite inscrire mon école au programme pilote.",
@@ -27,37 +29,39 @@
   },
   "hero": {
     "status": "Programme pilote gratuit pour les écoles privées du Cameroun",
-    "title": "Vos frais de scolarité payés à l'heure, sans courir après les parents.",
-    "lead": "Payskool prévient chaque parent par SMS avant chaque tranche, relance ceux qui sont en retard, enregistre chaque paiement à la caisse et vous montre à tout moment qui a payé et qui doit encore.",
+    "title": "Chaque franc encaissé, tracé. Même quand vous n'êtes pas au guichet.",
+    "lead": "Payskool enregistre chaque paiement au nom du caissier qui l'a reçu, remet au parent un reçu vérifiable et vous montre, depuis votre téléphone, ce qui est entré et ce qui reste à percevoir.",
     "primaryCta": "Devenir école pilote",
-    "secondaryCta": "Essayer les relances",
-    "note": "Gratuit pendant le pilote, SMS compris."
+    "secondaryCta": "Voir un reçu vérifiable",
+    "note": "Gratuit pendant le pilote. Import de vos élèves et formation des caissiers compris."
   },
   "problem": {
-    "title": "Les tranches, vous passez votre temps à les réclamer.",
+    "eyebrow": "Le problème",
+    "title": "Ce que vous ne voyez pas depuis votre bureau.",
+    "intro": "Les frais de scolarité sont presque tout le revenu de votre école. Pourtant, entre le guichet et votre bureau, l'argent passe par des mains et des carnets que vous ne contrôlez pas.",
     "items": [
       {
-        "title": "Les relances à la main",
-        "text": "Appels un par un, mots dans le cahier de correspondance, convocations. Des heures de secrétariat chaque mois, souvent pour les mêmes familles."
+        "title": "L'argent passe de main en main",
+        "text": "Le parent paie au secrétariat, à l'économe, parfois au directeur. Le soir, personne ne sait dire exactement qui a reçu quoi."
       },
       {
-        "title": "Les retards découverts trop tard",
-        "text": "On s'aperçoit qu'une classe n'a pas payé au moment de verser les salaires des enseignants, quand il n'est plus temps de relancer."
+        "title": "Le carnet à souches ne prouve rien",
+        "text": "Un reçu se recopie, une souche se perd. Rien ne permet de vérifier qu'un paiement a vraiment été enregistré."
       },
       {
-        "title": "Le renvoi des élèves",
-        "text": "Quand rien n'a marché, il reste à renvoyer des enfants à la maison. Une mesure que personne n'aime, ni l'école, ni les parents."
+        "title": "Les chiffres arrivent trop tard",
+        "text": "Vous découvrez qu'une classe n'a pas payé au moment de verser les salaires, quand il n'est plus temps d'agir."
       },
       {
-        "title": "« J'ai déjà payé »",
-        "text": "Sans trace partagée, chaque contestation se règle en fouillant les carnets à souches, devant un parent qui attend."
+        "title": "« J'ai déjà payé »",
+        "text": "Sans trace partagée, chaque contestation se règle en fouillant les carnets, devant un parent qui attend."
       }
     ],
-    "turn": "Payskool envoie les rappels et les relances à votre place, enregistre chaque franc encaissé et vous montre à tout moment qui doit encore quoi."
+    "turn": "Payskool ne remplace pas votre caissier. Il rend chacun de ses encaissements visible, vérifiable et impossible à effacer."
   },
   "reminders": {
-    "title": "Vos relances partent toutes seules. Avec vos mots.",
-    "intro": "Vous choisissez quand les parents sont prévenus et ce que dit le message. Essayez : cochez des jours, modifiez le texte, l'aperçu suit.",
+    "title": "Et les retards sont relancés sans vous.",
+    "intro": "La caisse sait qui a payé. Les rappels partent avant chaque échéance, les relances suivent les retards et s'arrêtent dès que la tranche est réglée. Essayez : cochez des jours, modifiez le texte.",
     "whenLabel": "Quand prévenir les parents ?",
     "beforeGroup": "Avant l'échéance",
     "afterGroup": "Après l'échéance",
@@ -125,79 +129,25 @@
     "room": "{room, plural, =0 {Plus aucune marge : un nom plus long ajoute un SMS.} one {# caractère de marge avant le SMS suivant, pour les noms plus longs.} other {# caractères de marge avant le SMS suivant, pour les noms plus longs.}}",
     "ucsFix": "Remplacer : {pairs}",
     "ucsRemove": "Retirez-le pour payer moins.",
-    "empty": "Message vide : ces envois ne partiront pas."
-  },
-  "thread": {
-    "label": "Exemple de SMS reçus par un parent : un rappel automatique trois jours avant la tranche 2, puis la confirmation de son paiement à la caisse.",
-    "caption": "Exemple : les SMS d'un parent. Aucun n'a été écrit à la main.",
-    "reminderWhen": "Lundi 12 oct., 09:00",
-    "reminderTag": "Rappel automatique, J-3",
-    "receiptWhen": "Mercredi 14 oct., 10:42",
-    "receiptTag": "Reçu, à l'encaissement",
-    "receiptSms": "CS Sainte-Marie : paiement de 40 000 FCFA enregistré pour ETOGA Yann. Réf. REC-8957. Reste à payer : 35 000 FCFA."
-  },
-  "how": {
-    "title": "Le parcours d'une tranche, du rappel au reçu",
-    "steps": [
-      {
-        "title": "Le rappel part tout seul",
-        "text": "Quelques jours avant l'échéance, chaque parent concerné reçoit un SMS avec le montant et la date. Personne n'a à l'écrire."
-      },
-      {
-        "title": "Si l'échéance passe, la relance suit",
-        "text": "Un jour, une semaine, un mois après : la relance part tant que la tranche n'est pas payée, et s'arrête dès qu'elle l'est."
-      },
-      {
-        "title": "Le parent paie à la caisse",
-        "text": "Le caissier retrouve l'élève, voit ses tranches, confirme le montant et encaisse. Le paiement est enregistré à son nom."
-      },
-      {
-        "title": "Le reçu arrive par SMS",
-        "text": "Le parent reçoit aussitôt la confirmation, avec ce qu'il reste à payer. Le reçu imprimé porte un numéro et un QR code."
-      },
-      {
-        "title": "Votre tableau se met à jour",
-        "text": "Encaissé, reste à percevoir, retards par classe : la situation change à chaque encaissement, sans rien recopier."
-      }
-    ],
-    "soon": "Ensuite : le paiement par MTN MoMo et Orange Money depuis la maison, sans passer à la caisse."
-  },
-  "gains": {
-    "title": "Ce que vous y gagnez",
-    "items": [
-      {
-        "title": "L'argent rentre plus tôt",
-        "text": "Les parents sont prévenus avant l'échéance, pas trois semaines après. Ceux qui oublient sont relancés sans que vous ayez à y penser."
-      },
-      {
-        "title": "Votre secrétariat respire",
-        "text": "Plus d'appels un par un ni de listes recopiées à la main. Le temps gagné revient aux élèves et aux parents."
-      },
-      {
-        "title": "Vous savez où vous en êtes",
-        "text": "Encaissé, reste à percevoir et retards par classe, sur votre téléphone, à tout moment. Vous préparez les salaires sans surprise."
-      },
-      {
-        "title": "Moins de disputes au guichet",
-        "text": "Chaque paiement a son reçu et sa trace. Une contestation se règle en quelques secondes, devant le parent."
-      }
-    ]
+    "empty": "Message vide : ces envois ne partiront pas.",
+    "eyebrow": "Recouvrement"
   },
   "desk": {
-    "title": "Une caisse que vous contrôlez, même quand vous n'êtes pas au guichet.",
-    "text": "Chaque franc encaissé est enregistré au nom du caissier qui l'a reçu. Vous n'avez plus à recompter les carnets le soir.",
+    "eyebrow": "Contrôle de caisse",
+    "title": "Une caisse au nom de chaque caissier.",
+    "text": "Vous savez qui a encaissé quoi, à quelle heure, pour quel élève. Et chaque soir, la caisse se clôture caissier par caissier.",
     "points": [
       {
         "title": "Chaque encaissement a un nom",
-        "text": "Caissier, heure, montant, élève, tranche : tout est enregistré, rien ne se perd."
+        "text": "Caissier, heure, montant, élève et tranche sont enregistrés au moment du paiement."
       },
       {
-        "title": "Un reçu numéroté",
-        "text": "Avec un QR code, imprimé et envoyé par SMS. Un reçu fabriqué ne correspond à rien dans votre registre."
+        "title": "La clôture du jour, caissier par caissier",
+        "text": "Le soir, chaque caissier clôture sa caisse : le total attendu est calculé, et un écart apparaît tout de suite, avec son nom."
       },
       {
-        "title": "Les erreurs se corrigent sans rature",
-        "text": "Une erreur de saisie s'annule par une écriture inverse, avec son motif. L'historique ne s'efface jamais."
+        "title": "Rien ne s'efface",
+        "text": "Une erreur de saisie se corrige par une écriture inverse, avec son motif. Les deux restent visibles dans l'historique."
       }
     ]
   },
@@ -228,79 +178,76 @@
   },
   "pilot": {
     "title": "Le programme pilote",
-    "intro": "Payskool est en cours de finalisation, et nous ouvrons le pilote à un petit groupe d'écoles privées du Cameroun, de la maternelle au lycée. La première phase couvre la caisse, les reçus, l'échéancier et les relances SMS ; le paiement par MTN MoMo et Orange Money vient ensuite. Pendant le pilote, c'est gratuit ; en échange, vous nous dites ce qui marche et ce qui manque.",
+    "intro": "Nous ouvrons Payskool à un petit groupe d'écoles privées du Cameroun, de la maternelle au lycée. Pendant le pilote, c'est gratuit ; en échange, vous nous dites ce qui marche et ce qui manque, et nous l'ajoutons avec vous.",
     "offerTitle": "Ce que reçoit une école pilote",
     "offer": [
       "Payskool gratuit pendant toute la durée du pilote",
+      "La caisse, la clôture du jour et les reçus vérifiables",
       "Les SMS de rappel, de relance et de reçu inclus",
-      "Vos élèves, vos tranches et les numéros des parents importés depuis vos fichiers Excel, avec vous",
-      "La formation de vos caissiers",
-      "Une ligne WhatsApp directe avec l'équipe"
+      "Vos élèves et vos tranches importés depuis vos fichiers Excel, avec vous",
+      "La formation de vos caissiers et une ligne WhatsApp directe"
     ],
     "after": "Après le pilote : un abonnement mensuel et des SMS à l'unité, à des tarifs annoncés avant la fin du pilote, sans commission sur vos encaissements. Vous décidez alors de continuer ou non.",
     "stepsTitle": "Comment ça se passe",
     "steps": [
       {
         "title": "On se rencontre",
-        "text": "Écrivez-nous sur WhatsApp : nous venons faire la démonstration dans votre école."
+        "text": "Écrivez-nous sur WhatsApp : nous venons faire la démonstration dans votre école."
       },
       {
         "title": "Nous préparons votre école",
-        "text": "Classes, tranches, échéances et numéros des parents, importés depuis vos fichiers Excel."
+        "text": "Classes, tranches, échéances, caissiers et numéros des parents, importés depuis vos fichiers."
       },
       {
-        "title": "Les premiers rappels partent",
-        "text": "Vos parents reçoivent leurs premiers rappels SMS, et vos caissiers encaissent sur Payskool."
+        "title": "Vos caissiers encaissent sur Payskool",
+        "text": "Chaque paiement a son reçu vérifiable, et vous suivez la caisse depuis votre téléphone."
       }
     ],
-    "cta": "Devenir école pilote"
+    "cta": "Devenir école pilote",
+    "eyebrow": "Programme pilote"
   },
   "faq": {
     "title": "Questions fréquentes",
     "items": [
       {
-        "q": "Où en est Payskool aujourd'hui ?",
-        "a": "Le produit est en cours de finalisation et le programme pilote est ouvert. La première phase couvre la caisse, les reçus, l'échéancier et les relances SMS ; le paiement Mobile Money suit, école par école."
+        "q": "Où en est Payskool aujourd'hui ?",
+        "a": "Le programme pilote est ouvert. Les fonctions sont activées au fil du pilote, école par école, en commençant par celles dont vous avez besoin : caisse, reçus, clôture du jour, échéancier et relances SMS. Le paiement Mobile Money suit."
       },
       {
-        "q": "Nos parents n'ont pas tous un smartphone. Ça marche quand même ?",
-        "a": "Oui. Rappels, relances et reçus partent par SMS : ils arrivent sur n'importe quel téléphone, même le plus simple. Le parent n'a rien à installer."
+        "q": "Mes caissiers vont-ils l'accepter ?",
+        "a": "Payskool les protège autant qu'il vous protège : chaque encaissement porte leur nom, et une erreur se corrige sans rature, avec son motif. Ils n'ont plus à justifier un carnet à souches."
       },
       {
-        "q": "Combien coûtent les SMS ?",
-        "a": "Pendant le pilote, ils sont inclus. Ensuite, ils sont facturés à l'unité, à un tarif annoncé avant la fin du pilote. Un message court tient en un seul SMS, et l'écran de réglage vous montre ce que coûte chaque message avant de l'activer."
+        "q": "Un caissier peut-il effacer un paiement ?",
+        "a": "Non. Un paiement enregistré ne se supprime pas. Une erreur se corrige par une écriture inverse, avec son motif, et les deux restent visibles dans l'historique."
       },
       {
-        "q": "Puis-je changer les messages et les jours d'envoi ?",
-        "a": "Oui. Vous choisissez les jours avant et après l'échéance, les heures d'envoi et le texte de chaque message. Le nom du parent, de l'élève, le montant et la date s'insèrent automatiquement."
+        "q": "Nos parents n'ont pas tous un smartphone. Ça marche quand même ?",
+        "a": "Oui. Reçus, rappels et relances partent par SMS : ils arrivent sur n'importe quel téléphone, même le plus simple. Le parent n'a rien à installer."
       },
       {
-        "q": "Les parents ne vont-ils pas se sentir harcelés ?",
-        "a": "Les envois se font en journée, du lundi au samedi, jamais plus de deux relances par semaine pour un même élève, et ils s'arrêtent dès que la tranche est payée."
-      },
-      {
-        "q": "Et pour une famille en difficulté ?",
-        "a": "Vous pouvez suspendre les relances pour un élève, le temps d'un arrangement de paiement."
-      },
-      {
-        "q": "Faut-il ressaisir tous nos élèves ?",
+        "q": "Faut-il ressaisir tous nos élèves ?",
         "a": "Non. Vos listes d'élèves et les numéros des parents s'importent depuis un fichier Excel. Pendant le pilote, nous le faisons avec vous."
       },
       {
-        "q": "Les parents pourront-ils payer par Mobile Money ?",
-        "a": "Oui, dans une seconde phase : MTN MoMo et Orange Money, depuis la maison. L'argent arrivera directement sur le compte marchand de votre école, ouvert chez un agrégateur de paiement. Il ne passera jamais par Payskool."
+        "q": "Puis-je changer les messages et les jours d'envoi ?",
+        "a": "Oui. Vous choisissez les jours avant et après l'échéance, les heures d'envoi et le texte de chaque message. Le nom du parent, de l'élève, le montant et la date s'insèrent automatiquement."
       },
       {
-        "q": "Peut-on corriger une erreur de saisie ?",
-        "a": "Oui, sans rature : l'erreur s'annule par une écriture inverse, avec son motif, et les deux restent visibles dans l'historique. C'est ce qui protège vos caissiers autant que votre caisse."
+        "q": "Les parents ne vont-ils pas se sentir harcelés ?",
+        "a": "Les envois se font en journée, du lundi au samedi, jamais plus de deux relances par semaine pour un même élève, et ils s'arrêtent dès que la tranche est payée. Vous pouvez suspendre les relances d'une famille en difficulté."
       },
       {
-        "q": "Combien coûte Payskool ?",
+        "q": "Les parents pourront-ils payer par Mobile Money ?",
+        "a": "Oui, dans une seconde phase : MTN MoMo et Orange Money, depuis la maison. L'argent arrivera directement sur le compte marchand de votre école, ouvert chez un agrégateur de paiement. Il ne passera jamais par Payskool."
+      },
+      {
+        "q": "Combien coûte Payskool ?",
         "a": "Rien pendant le pilote, SMS compris. Ensuite, un abonnement mensuel fixe et les SMS à l'unité, à des tarifs annoncés avant la fin du pilote, sans commission sur vos encaissements."
       },
       {
-        "q": "Payskool gère-t-il les notes et les bulletins ?",
-        "a": "Non. Payskool ne s'occupe que de l'argent : frais, tranches, relances, caisse et reçus. Il fonctionne à côté de votre logiciel de vie scolaire."
+        "q": "Payskool gère-t-il les notes et les bulletins ?",
+        "a": "Non. Payskool ne s'occupe que de l'argent : frais, tranches, caisse, reçus et relances. Il fonctionne à côté de votre logiciel de vie scolaire."
       }
     ],
     "more": "Une autre question ?",
@@ -308,7 +255,7 @@
   },
   "finalCta": {
     "title": "Inscrivez votre école au programme pilote.",
-    "text": "Indiquez au moins le nom de l'école : WhatsApp s'ouvre avec votre message prêt à envoyer.",
+    "text": "Indiquez au moins le nom de l'école : WhatsApp s'ouvre avec votre message prêt à envoyer.",
     "school": "Nom de l'école",
     "schoolPlaceholder": "Complexe scolaire…",
     "city": "Ville",
@@ -319,7 +266,7 @@
     "note": "Rien n'est envoyé tant que vous n'avez pas validé le message dans WhatsApp."
   },
   "footer": {
-    "tagline": "Les relances, la caisse et le suivi des tranches des écoles privées du Cameroun.",
+    "tagline": "La caisse, les reçus vérifiables et le recouvrement des écoles privées du Cameroun.",
     "columnProduct": "Produit",
     "columnLegal": "Légal",
     "pilot": "Programme pilote",
@@ -334,7 +281,8 @@
     "languageEn": "English",
     "columnLanguage": "Langue",
     "reminders": "Relances",
-    "how": "Comment ça marche"
+    "control": "Contrôle",
+    "proof": "Reçus"
   },
   "mocks": {
     "frameLabel": "Aperçu de l'application école",
@@ -391,6 +339,68 @@
       ],
       "next": "Prochains rappels : jeudi, 64 parents",
       "caption": "Exemple : le tableau d'une école fictive."
+    },
+    "closing": {
+      "label": "Exemple de clôture de caisse du jour pour une école fictive : total par caissier et écart signalé.",
+      "title": "Clôture du jour",
+      "date": "jeu. 14 oct.",
+      "rows": [
+        {
+          "name": "A. Kamga",
+          "count": "12 encaissements",
+          "amount": "485 000",
+          "status": "Conforme",
+          "ok": true
+        },
+        {
+          "name": "B. Nana",
+          "count": "7 encaissements",
+          "amount": "260 000",
+          "status": "Écart 5 000",
+          "ok": false
+        },
+        {
+          "name": "S. Ewane",
+          "count": "4 encaissements",
+          "amount": "150 000",
+          "status": "Conforme",
+          "ok": true
+        }
+      ],
+      "totalLabel": "Total encaissé",
+      "total": "895 000",
+      "currency": "FCFA",
+      "caption": "Exemple : la clôture d'une école fictive."
+    },
+    "verify": {
+      "label": "Exemple de vérification d'un reçu après le scan de son QR code, pour une école fictive : le reçu est authentique et le paiement figure au registre.",
+      "header": "Vérification de reçu",
+      "status": "Reçu authentique",
+      "number": "REC-8957",
+      "rows": [
+        {
+          "label": "École",
+          "value": "CS Sainte-Marie"
+        },
+        {
+          "label": "Élève",
+          "value": "ETOGA Yann"
+        },
+        {
+          "label": "Montant",
+          "value": "40 000 FCFA"
+        },
+        {
+          "label": "Payé le",
+          "value": "14 oct. 2026, 10:42"
+        },
+        {
+          "label": "Caissier",
+          "value": "A. Kamga"
+        }
+      ],
+      "note": "Ce paiement figure dans le registre de l'école.",
+      "caption": "Exemple : le scan d'un reçu d'une école fictive."
     }
   },
   "about": {
@@ -699,5 +709,43 @@
         ]
       }
     }
+  },
+  "proof": {
+    "eyebrow": "Reçu vérifiable",
+    "title": "Un reçu qu'on ne peut pas falsifier.",
+    "text": "Chaque reçu porte un numéro unique et un QR code. En le scannant, n'importe qui voit le paiement tel qu'il est enregistré. Un reçu fabriqué ne correspond à rien.",
+    "points": [
+      {
+        "title": "Imprimé au guichet, envoyé par SMS",
+        "text": "Le parent repart avec son reçu et le reçoit aussi sur son téléphone, avec ce qu'il reste à payer."
+      },
+      {
+        "title": "Vérifiable sans compte",
+        "text": "Le parent, l'école ou vous-même : un scan suffit, sans application à installer."
+      },
+      {
+        "title": "Les contestations se règlent en quelques secondes",
+        "text": "Le numéro retrouve le paiement, le caissier et l'heure, devant le parent."
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Vue promoteur",
+    "title": "Vous savez où en est l'argent, à tout moment.",
+    "text": "Plus besoin d'attendre le point du vendredi ou de recompter les carnets. La situation change à chaque encaissement.",
+    "items": [
+      {
+        "title": "Encaissé et reste à percevoir",
+        "text": "En temps réel, pour toute l'école ou classe par classe."
+      },
+      {
+        "title": "Les retards avant la paie",
+        "text": "Vous voyez les classes en retard pendant qu'il est encore temps de relancer."
+      },
+      {
+        "title": "Plusieurs écoles, un seul compte",
+        "text": "Passez d'un établissement à l'autre sans changer d'outil."
+      }
+    ]
   }
 }

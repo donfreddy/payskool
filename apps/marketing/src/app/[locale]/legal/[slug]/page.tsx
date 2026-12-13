@@ -88,7 +88,7 @@ export default async function LegalPageRoute({ params }: { params: Params }) {
   return (
     <>
       <Nav />
-      <main className={`${frame} py-16 sm:py-24`}>
+      <main id="main" className={`${frame} py-16 sm:py-24`}>
         <div className="max-w-3xl">
           <nav aria-label={t("navLabel")}>
             <ul className="flex flex-wrap gap-2">

@@ -1,51 +1,40 @@
-import { ChevronDown } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { whatsappUrl } from "@/lib/whatsapp";
 
-import { frame, sectionTitle } from "./styles";
+import { frame, section, sectionTitle, textLink } from "./styles";
 
 type Item = { q: string; a: string };
 
+/** Every answer stays visible: a side by side list reads faster than a stack of chevrons. */
 export function Faq() {
   const t = useTranslations("faq");
   const wa = useTranslations("whatsapp");
   const items = t.raw("items") as Item[];
 
   return (
-    <section id="faq" aria-labelledby="faq-title" className="scroll-mt-16 bg-white py-20 sm:py-28">
-      <div
-        className={`${frame} grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:gap-16`}
-      >
-        <div>
+    <section id="faq" aria-labelledby="faq-title" className={`${section} bg-white`}>
+      <div className={frame}>
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <h2 id="faq-title" className={sectionTitle}>
             {t("title")}
           </h2>
-          <p className="mt-5 text-payskool-navy/75">
+          <p className="text-base text-payskool-navy/75">
             {t("more")}{" "}
-            <a
-              href={whatsappUrl(wa("question"))}
-              className="font-semibold text-payskool-emerald underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
-            >
+            <a href={whatsappUrl(wa("question"))} className={textLink}>
               {t("contact")}
             </a>
           </p>
         </div>
 
-        <div className="divide-y divide-payskool-border border-y border-payskool-border">
+        <dl className="mt-14 grid gap-x-16 gap-y-10 border-t border-payskool-border pt-10 md:grid-cols-2">
           {items.map((item) => (
-            <details key={item.q} className="group">
-              <summary className="flex cursor-pointer items-start justify-between gap-4 py-5 text-[17px] font-semibold text-payskool-navy focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none">
-                {item.q}
-                <ChevronDown
-                  className="mt-1 h-5 w-5 shrink-0 text-payskool-navy/50 transition-transform group-open:rotate-180"
-                  aria-hidden="true"
-                />
-              </summary>
-              <p className="-mt-1 pb-5 leading-relaxed text-payskool-navy/75">{item.a}</p>
-            </details>
+            <div key={item.q}>
+              <dt className="text-lg font-bold text-balance text-payskool-navy">{item.q}</dt>
+              <dd className="mt-2 text-base text-pretty text-payskool-navy/75">{item.a}</dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </div>
     </section>
   );

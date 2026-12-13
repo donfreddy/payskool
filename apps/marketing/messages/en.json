@@ -1,14 +1,13 @@
 {
   "meta": {
-    "title": "Payskool | School fees paid on time, without chasing parents",
-    "description": "Fee collection software for private schools in Cameroon: automatic SMS reminders before and after every instalment, cash desk and receipts, live tracking of late payments. Free pilot programme.",
-    "ogTitle": "Payskool | Your school fees, paid on time",
-    "ogDescription": "Automatic SMS reminders, cash desk and instalment tracking for private schools in Cameroon. Pilot programme open.",
-    "keywords": "school fees, fee collection, SMS reminders parents, private school Cameroon, school cash desk, unpaid school fees"
+    "title": "Payskool | Cash desk control for private schools",
+    "description": "Payskool records every school fee payment under the cashier who took it, issues a receipt anyone can verify by QR code, closes the cash desk every evening and follows up late payments by SMS. Free pilot programme for private schools in Cameroon.",
+    "ogTitle": "Payskool | Every franc collected, on record",
+    "ogDescription": "A cash desk under each cashier's name, verifiable receipts, a daily close and SMS reminders for private schools in Cameroon. Pilot programme open.",
+    "keywords": "school cash desk, cash control, school fees, verifiable receipt, private school Cameroon, fee collection, SMS reminders"
   },
   "nav": {
     "reminders": "Reminders",
-    "how": "How it works",
     "pilot": "Pilot programme",
     "faq": "FAQ",
     "cta": "Become a pilot school",
@@ -16,7 +15,10 @@
     "closeMenu": "Close menu",
     "home": "Payskool, home",
     "label": "Main navigation",
-    "mobileLabel": "Menu"
+    "mobileLabel": "Menu",
+    "control": "Control",
+    "proof": "Receipts",
+    "skip": "Skip to content"
   },
   "whatsapp": {
     "intro": "Hello Payskool, I would like to join the pilot programme with my school.",
@@ -27,37 +29,39 @@
   },
   "hero": {
     "status": "Free pilot programme for private schools in Cameroon",
-    "title": "School fees paid on time, without chasing parents.",
-    "lead": "Payskool reminds every parent by SMS before each instalment, follows up with those who are late, records every payment at the cash desk and shows you at any time who has paid and who still owes.",
-    "primaryCta": "Become a pilot school",
-    "secondaryCta": "Try the reminders",
-    "note": "Free during the pilot, SMS included."
+    "title": "Every franc collected, on record. Even when you are not at the desk.",
+    "lead": "Payskool records each payment under the cashier who took it, gives the parent a receipt anyone can verify, and shows you on your phone what has come in and what is still due.",
+    "primaryCta": "Join the pilot",
+    "secondaryCta": "See a verifiable receipt",
+    "note": "Free during the pilot. Student import and cashier training included."
   },
   "problem": {
-    "title": "You spend your days asking for instalments.",
+    "eyebrow": "The problem",
+    "title": "What you cannot see from your office.",
+    "intro": "School fees are almost all of your school's income. Yet between the cash desk and your office, the money goes through hands and receipt books you do not control.",
     "items": [
       {
-        "title": "Reminders by hand",
-        "text": "Calls one by one, notes in the homework diary, meetings with parents. Hours of office time every month, often for the same families."
+        "title": "Money changes hands",
+        "text": "Parents pay the secretary, the bursar, sometimes the head. In the evening, nobody can say exactly who received what."
       },
       {
-        "title": "Late payments found too late",
-        "text": "You notice a class has not paid when teachers' salaries are due, when it is too late to follow up."
+        "title": "A receipt book proves nothing",
+        "text": "A receipt can be copied, a stub can go missing. Nothing shows that a payment was really recorded."
       },
       {
-        "title": "Sending pupils home",
-        "text": "When nothing else worked, children get sent home. Nobody likes it, neither the school nor the parents."
+        "title": "The figures come too late",
+        "text": "You find out a class has not paid when salaries are due, when it is too late to act."
       },
       {
-        "title": "“I already paid”",
-        "text": "Without a shared record, every dispute means digging through receipt books while a parent waits."
+        "title": "\"I have already paid\"",
+        "text": "With no shared record, every dispute means digging through receipt books while a parent waits."
       }
     ],
-    "turn": "Payskool sends the reminders and follow-ups for you, records every franc collected and shows you at any time who still owes what."
+    "turn": "Payskool does not replace your cashier. It makes every payment they take visible, verifiable and impossible to erase."
   },
   "reminders": {
-    "title": "Your reminders go out on their own. In your words.",
-    "intro": "You choose when parents are told and what the message says. Try it: tick some days, edit the text, the preview follows.",
+    "title": "And late payments are followed up without you.",
+    "intro": "The cash desk knows who has paid. Reminders go out before each due date, follow-ups chase late payments and stop as soon as the instalment is settled. Try it: tick days, edit the text.",
     "whenLabel": "When should parents be told?",
     "beforeGroup": "Before the due date",
     "afterGroup": "After the due date",
@@ -125,79 +129,25 @@
     "room": "{room, plural, =0 {No room left: a longer name adds an SMS.} one {# character to spare before the next SMS, for longer names.} other {# characters to spare before the next SMS, for longer names.}}",
     "ucsFix": "Replace: {pairs}",
     "ucsRemove": "Remove it to pay less.",
-    "empty": "Empty message: these sends will not go out."
-  },
-  "thread": {
-    "label": "Example of SMS received by a parent: an automatic reminder three days before instalment 2, then the confirmation of their payment at the cash desk.",
-    "caption": "Example: a parent's SMS. None was written by hand.",
-    "reminderWhen": "Monday 12 Oct, 09:00",
-    "reminderTag": "Automatic reminder, 3 days before",
-    "receiptWhen": "Wednesday 14 Oct, 10:42",
-    "receiptTag": "Receipt, at payment",
-    "receiptSms": "CS Sainte-Marie: payment of 40 000 FCFA recorded for ETOGA Yann. Ref. REC-8957. Left to pay: 35 000 FCFA."
-  },
-  "how": {
-    "title": "The life of an instalment, from reminder to receipt",
-    "steps": [
-      {
-        "title": "The reminder goes out on its own",
-        "text": "A few days before the due date, every parent concerned gets an SMS with the amount and the date. Nobody has to write it."
-      },
-      {
-        "title": "If the due date passes, a follow-up goes out",
-        "text": "A day, a week, a month after: the follow-up goes out while the instalment is unpaid, and stops as soon as it is paid."
-      },
-      {
-        "title": "The parent pays at the cash desk",
-        "text": "The cashier finds the pupil, sees their instalments, confirms the amount and takes the payment. It is recorded under their name."
-      },
-      {
-        "title": "The receipt arrives by SMS",
-        "text": "The parent gets the confirmation straight away, with what is left to pay. The printed receipt carries a number and a QR code."
-      },
-      {
-        "title": "Your dashboard updates",
-        "text": "Collected, still to collect, late payments by class: the picture changes with every payment, with nothing to copy out."
-      }
-    ],
-    "soon": "Next: payment by MTN MoMo and Orange Money from home, without going to the cash desk."
-  },
-  "gains": {
-    "title": "What you gain",
-    "items": [
-      {
-        "title": "Money comes in sooner",
-        "text": "Parents are told before the due date, not three weeks after. Those who forget are followed up without you having to think about it."
-      },
-      {
-        "title": "Your office breathes again",
-        "text": "No more calls one by one or lists copied by hand. The time saved goes back to pupils and parents."
-      },
-      {
-        "title": "You know where you stand",
-        "text": "Collected, still to collect and late payments by class, on your phone, at any time. You plan salaries without surprises."
-      },
-      {
-        "title": "Fewer disputes at the cash desk",
-        "text": "Every payment has its receipt and its record. A dispute is settled in seconds, in front of the parent."
-      }
-    ]
+    "empty": "Empty message: these sends will not go out.",
+    "eyebrow": "Collection"
   },
   "desk": {
-    "title": "A cash desk you control, even when you are not behind it.",
-    "text": "Every franc collected is recorded under the name of the cashier who took it. No more recounting receipt books in the evening.",
+    "eyebrow": "Cash desk control",
+    "title": "A cash desk under each cashier's name.",
+    "text": "You know who collected what, at what time, for which student. And every evening, the desk is closed cashier by cashier.",
     "points": [
       {
         "title": "Every payment has a name",
-        "text": "Cashier, time, amount, pupil, instalment: everything is recorded, nothing gets lost."
+        "text": "Cashier, time, amount, student and instalment are recorded the moment the payment is taken."
       },
       {
-        "title": "A numbered receipt",
-        "text": "With a QR code, printed and sent by SMS. A forged receipt matches nothing in your register."
+        "title": "The daily close, cashier by cashier",
+        "text": "In the evening, each cashier closes their desk: the expected total is calculated, and any gap shows at once, with a name."
       },
       {
-        "title": "Mistakes are fixed without crossing out",
-        "text": "A wrong entry is cancelled by a reverse entry, with its reason. The history is never erased."
+        "title": "Nothing is erased",
+        "text": "A typing error is corrected with a reversing entry and its reason. Both stay visible in the history."
       }
     ]
   },
@@ -228,79 +178,76 @@
   },
   "pilot": {
     "title": "The pilot programme",
-    "intro": "Payskool is being finalised, and we are opening the pilot to a small group of private schools in Cameroon, from nursery to secondary. The first phase covers the cash desk, receipts, the instalment schedule and SMS reminders; payment by MTN MoMo and Orange Money comes next. During the pilot it is free; in return, you tell us what works and what is missing.",
+    "intro": "We are opening Payskool to a small group of private schools in Cameroon, from nursery to secondary. During the pilot it is free; in return, you tell us what works and what is missing, and we build it with you.",
     "offerTitle": "What a pilot school gets",
     "offer": [
       "Payskool free for the whole pilot",
+      "The cash desk, the daily close and verifiable receipts",
       "Reminder, follow-up and receipt SMS included",
-      "Your pupils, instalments and parents' numbers imported from your Excel files, with you",
-      "Training for your cashiers",
-      "A direct WhatsApp line to the team"
+      "Your students and instalments imported from your Excel files, with you",
+      "Training for your cashiers and a direct WhatsApp line"
     ],
     "after": "After the pilot: a monthly subscription and SMS charged per message, at prices announced before the pilot ends, with no commission on your collections. You then decide whether to continue.",
     "stepsTitle": "How it goes",
     "steps": [
       {
         "title": "We meet",
-        "text": "Message us on WhatsApp: we come to your school for a demonstration."
+        "text": "Message us on WhatsApp: we come and give the demo at your school."
       },
       {
         "title": "We set up your school",
-        "text": "Classes, instalments, due dates and parents' numbers, imported from your Excel files."
+        "text": "Classes, instalments, due dates, cashiers and parents' numbers, imported from your files."
       },
       {
-        "title": "The first reminders go out",
-        "text": "Your parents get their first SMS reminders, and your cashiers take payments on Payskool."
+        "title": "Your cashiers take payments on Payskool",
+        "text": "Every payment gets a verifiable receipt, and you follow the cash desk from your phone."
       }
     ],
-    "cta": "Become a pilot school"
+    "cta": "Become a pilot school",
+    "eyebrow": "Pilot programme"
   },
   "faq": {
     "title": "Frequently asked questions",
     "items": [
       {
-        "q": "Where does Payskool stand today?",
-        "a": "The product is being finalised and the pilot programme is open. The first phase covers the cash desk, receipts, the instalment schedule and SMS reminders; Mobile Money payment follows, school by school."
+        "q": "Where is Payskool today?",
+        "a": "The pilot programme is open. Features are switched on during the pilot, school by school, starting with the ones you need: cash desk, receipts, daily close, instalment schedule and SMS reminders. Mobile Money payment follows."
+      },
+      {
+        "q": "Will my cashiers accept it?",
+        "a": "Payskool protects them as much as it protects you: every payment carries their name, and a mistake is corrected without crossing anything out, with its reason. They no longer have to justify a receipt book."
+      },
+      {
+        "q": "Can a cashier delete a payment?",
+        "a": "No. A recorded payment cannot be deleted. A mistake is corrected with a reversing entry and its reason, and both stay visible in the history."
       },
       {
         "q": "Not all our parents have a smartphone. Does it still work?",
-        "a": "Yes. Reminders, follow-ups and receipts go out by SMS: they reach any phone, even the most basic one. Parents have nothing to install."
+        "a": "Yes. Receipts, reminders and follow-ups go out by SMS: they reach any phone, even the simplest. Parents have nothing to install."
       },
       {
-        "q": "How much do the SMS cost?",
-        "a": "During the pilot, they are included. After that, they are charged per message, at a price announced before the pilot ends. A short message fits in a single SMS, and the settings screen shows you what each message costs before you switch it on."
+        "q": "Do we have to re-enter all our students?",
+        "a": "No. Your student lists and parents' numbers are imported from an Excel file. During the pilot, we do it with you."
       },
       {
-        "q": "Can I change the messages and the sending days?",
-        "a": "Yes. You choose the days before and after the due date, the sending hours and the text of each message. The parent's name, the pupil's name, the amount and the date are filled in automatically."
+        "q": "Can I change the messages and sending days?",
+        "a": "Yes. You choose the days before and after the due date, the sending hours and the text of each message. The parent's and student's names, the amount and the date are filled in automatically."
       },
       {
         "q": "Won't parents feel harassed?",
-        "a": "Messages go out during the day, Monday to Saturday, never more than two follow-ups a week for the same pupil, and they stop as soon as the instalment is paid."
-      },
-      {
-        "q": "What about a family going through a hard time?",
-        "a": "You can pause follow-ups for a pupil while a payment arrangement is in place."
-      },
-      {
-        "q": "Do we have to type in all our pupils again?",
-        "a": "No. Your pupil lists and parents' numbers are imported from an Excel file. During the pilot, we do it with you."
+        "a": "Messages go out during the day, Monday to Saturday, never more than two follow-ups a week for the same student, and they stop as soon as the instalment is paid. You can pause follow-ups for a family in difficulty."
       },
       {
         "q": "Will parents be able to pay by Mobile Money?",
-        "a": "Yes, in a second phase: MTN MoMo and Orange Money, from home. The money will go straight to your school's merchant account, opened with a payment aggregator. It will never go through Payskool."
-      },
-      {
-        "q": "Can a wrong entry be corrected?",
-        "a": "Yes, without crossing out: the mistake is cancelled by a reverse entry, with its reason, and both stay visible in the history. That protects your cashiers as much as your cash desk."
+        "a": "Yes, in a second phase: MTN MoMo and Orange Money, from home. The money will go straight to your school's merchant account, opened with a payment aggregator. It never passes through Payskool."
       },
       {
         "q": "How much does Payskool cost?",
-        "a": "Nothing during the pilot, SMS included. After that, a fixed monthly subscription and SMS charged per message, at prices announced before the pilot ends, with no commission on your collections."
+        "a": "Nothing during the pilot, SMS included. After that, a fixed monthly subscription and SMS per unit, at prices announced before the pilot ends, with no commission on your collections."
       },
       {
         "q": "Does Payskool handle grades and report cards?",
-        "a": "No. Payskool only deals with money: fees, instalments, reminders, cash desk and receipts. It works alongside your school management software."
+        "a": "No. Payskool only deals with money: fees, instalments, cash desk, receipts and reminders. It works alongside your school management software."
       }
     ],
     "more": "Another question?",
@@ -319,7 +266,7 @@
     "note": "Nothing is sent until you confirm the message in WhatsApp."
   },
   "footer": {
-    "tagline": "Reminders, cash desk and instalment tracking for private schools in Cameroon.",
+    "tagline": "Cash desk control, verifiable receipts and fee collection for private schools in Cameroon.",
     "columnProduct": "Product",
     "columnLegal": "Legal",
     "pilot": "Pilot programme",
@@ -334,7 +281,8 @@
     "languageEn": "English",
     "columnLanguage": "Language",
     "reminders": "Reminders",
-    "how": "How it works"
+    "control": "Control",
+    "proof": "Receipts"
   },
   "mocks": {
     "frameLabel": "School app preview",
@@ -391,6 +339,68 @@
       ],
       "next": "Next reminders: Thursday, 64 parents",
       "caption": "Example: the dashboard of a fictitious school."
+    },
+    "closing": {
+      "label": "Example of a daily cash desk close for a fictional school: total per cashier and a flagged gap.",
+      "title": "Daily close",
+      "date": "Thu 14 Oct",
+      "rows": [
+        {
+          "name": "A. Kamga",
+          "count": "12 payments",
+          "amount": "485,000",
+          "status": "Balanced",
+          "ok": true
+        },
+        {
+          "name": "B. Nana",
+          "count": "7 payments",
+          "amount": "260,000",
+          "status": "Gap 5,000",
+          "ok": false
+        },
+        {
+          "name": "S. Ewane",
+          "count": "4 payments",
+          "amount": "150,000",
+          "status": "Balanced",
+          "ok": true
+        }
+      ],
+      "totalLabel": "Total collected",
+      "total": "895,000",
+      "currency": "FCFA",
+      "caption": "Example: the close of a fictional school."
+    },
+    "verify": {
+      "label": "Example of a receipt check after scanning its QR code, for a fictional school: the receipt is genuine and the payment is in the register.",
+      "header": "Receipt check",
+      "status": "Genuine receipt",
+      "number": "REC-8957",
+      "rows": [
+        {
+          "label": "School",
+          "value": "CS Sainte-Marie"
+        },
+        {
+          "label": "Student",
+          "value": "ETOGA Yann"
+        },
+        {
+          "label": "Amount",
+          "value": "40,000 FCFA"
+        },
+        {
+          "label": "Paid on",
+          "value": "14 Oct 2026, 10:42"
+        },
+        {
+          "label": "Cashier",
+          "value": "A. Kamga"
+        }
+      ],
+      "note": "This payment is in the school's register.",
+      "caption": "Example: scanning a receipt from a fictional school."
     }
   },
   "about": {
@@ -699,5 +709,43 @@
         ]
       }
     }
+  },
+  "proof": {
+    "eyebrow": "Verifiable receipt",
+    "title": "A receipt nobody can forge.",
+    "text": "Every receipt carries a unique number and a QR code. Scanning it shows the payment exactly as it was recorded. A forged receipt matches nothing.",
+    "points": [
+      {
+        "title": "Printed at the desk, sent by SMS",
+        "text": "The parent leaves with the receipt and also gets it on their phone, with what is left to pay."
+      },
+      {
+        "title": "Verifiable without an account",
+        "text": "Parent, school or you: one scan is enough, with nothing to install."
+      },
+      {
+        "title": "Disputes settled in seconds",
+        "text": "The number finds the payment, the cashier and the time, in front of the parent."
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "Owner view",
+    "title": "You know where the money stands, at any time.",
+    "text": "No more waiting for the Friday report or recounting receipt books. The figures change with every payment.",
+    "items": [
+      {
+        "title": "Collected and still due",
+        "text": "In real time, for the whole school or class by class."
+      },
+      {
+        "title": "Late payments before payday",
+        "text": "You see which classes are behind while there is still time to follow up."
+      },
+      {
+        "title": "Several schools, one account",
+        "text": "Switch from one school to another without changing tools."
+      }
+    ]
   }
 }

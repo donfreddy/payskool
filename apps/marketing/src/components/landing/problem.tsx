@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 
-import { frame } from "./styles";
+import { Reveal } from "./reveal";
+import { eyebrow, frame, lead, section, sectionTitle } from "./styles";
 
 type Item = { title: string; text: string };
 
@@ -9,24 +10,37 @@ export function Problem() {
   const items = t.raw("items") as Item[];
 
   return (
-    <section aria-labelledby="problem-title" className="bg-payskool-navy py-20 text-white sm:py-24">
-      <div className={frame}>
-        <h2 id="problem-title" className="display-heading max-w-3xl text-[2.1rem] sm:text-[3rem]">
-          {t("title")}
-        </h2>
+    <section aria-labelledby="problem-title" className={`${section} bg-white`}>
+      <div className={`${frame} grid gap-14 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20`}>
+        <div>
+          <p className={eyebrow}>{t("eyebrow")}</p>
+          <h2 id="problem-title" className={sectionTitle}>
+            {t("title")}
+          </h2>
+          <p className={lead}>{t("intro")}</p>
+        </div>
 
-        <ul className="mt-12 grid gap-10 md:grid-cols-2 md:gap-x-12 lg:grid-cols-4 lg:gap-8">
-          {items.map((item) => (
-            <li key={item.title} className="border-t border-white/15 pt-5">
-              <h3 className="text-[19px] font-bold">{item.title}</h3>
-              <p className="mt-2 leading-relaxed text-white/70">{item.text}</p>
-            </li>
-          ))}
-        </ul>
+        <div>
+          <ol className="divide-y divide-payskool-border border-y border-payskool-border">
+            {items.map((item, index) => (
+              <li key={item.title}>
+                <Reveal delay={index * 60} className="grid grid-cols-[3rem_minmax(0,1fr)] gap-4 py-8">
+                  <span className="mono-data text-sm font-semibold text-payskool-muted" aria-hidden="true">
+                    0{index + 1}
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-bold text-payskool-navy">{item.title}</h3>
+                    <p className="mt-2 max-w-prose text-base text-pretty text-payskool-navy/75">{item.text}</p>
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
 
-        <p className="mt-14 max-w-3xl border-l-2 border-payskool-emerald pl-5 text-[19px] leading-relaxed font-medium text-white sm:text-[21px]">
-          {t("turn")}
-        </p>
+          <Reveal>
+            <p className="mt-10 text-2xl font-semibold text-balance text-payskool-navy">{t("turn")}</p>
+          </Reveal>
+        </div>
       </div>
     </section>
   );

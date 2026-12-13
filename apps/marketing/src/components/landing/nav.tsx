@@ -8,18 +8,18 @@ import { Link } from "@/i18n/navigation";
 import { whatsappUrl } from "@/lib/whatsapp";
 
 import { Logo } from "./logo";
-import { frame } from "./styles";
 
 /** Anchors point at the home page, so they also work from /about or /careers. */
 const links = [
+  { href: "/#controle", key: "control" },
+  { href: "/#recu", key: "proof" },
   { href: "/#relances", key: "reminders" },
-  { href: "/#fonctionnement", key: "how" },
   { href: "/#pilote", key: "pilot" },
   { href: "/#faq", key: "faq" },
 ] as const;
 
 const cta =
-  "items-center justify-center gap-2 bg-payskool-emerald-solid font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none";
+  "items-center justify-center gap-2 bg-payskool-emerald-solid font-semibold text-white transition duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-emerald-800 active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none";
 
 export function Nav() {
   const t = useTranslations("nav");
@@ -35,12 +35,18 @@ export function Nav() {
       toggle.current?.focus();
     };
     window.addEventListener("keydown", close);
-    return () => window.removeEventListener("keydown", close);
+    // The menu covers the page: keep the page behind it from scrolling.
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", close);
+      document.body.style.overflow = "";
+    };
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-payskool-border bg-payskool-bg/90 backdrop-blur-md">
-      <div className={`${frame} flex h-16 items-center justify-between`}>
+    <header className="sticky top-0 z-50 px-4 pt-4">
+      {/* Floating bar, off the edge and sized to its content, on a translucent blurred surface. */}
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-6 rounded-2xl border border-payskool-border/80 bg-white/80 py-2 pr-2 pl-4 shadow-sm shadow-payskool-navy/[0.04] backdrop-blur-md">
         <Link
           href="/"
           aria-label={t("home")}
@@ -49,23 +55,20 @@ export function Nav() {
           <Logo />
         </Link>
 
-        <nav aria-label={t("label")} className="hidden items-center gap-1 md:flex">
+        <nav aria-label={t("label")} className="hidden items-center gap-1 lg:flex">
           {links.map((link) => (
             <Link
               key={link.key}
               href={link.href}
-              className="rounded-lg px-3 py-2 text-[14px] font-medium text-payskool-navy/75 transition-colors hover:text-payskool-navy"
+              className="rounded-lg px-3 py-2 text-sm font-medium text-payskool-navy/75 transition-colors duration-300 hover:bg-payskool-bg hover:text-payskool-navy"
             >
               {t(link.key)}
             </Link>
           ))}
         </nav>
 
-        <a
-          href={whatsappUrl(wa("intro"))}
-          className={`${cta} hidden min-h-10 rounded-lg px-4 text-[14px] md:inline-flex`}
-        >
-          <MessageCircle className="h-4 w-4" aria-hidden="true" />
+        <a href={whatsappUrl(wa("intro"))} className={`${cta} hidden min-h-10 rounded-xl px-4 text-sm lg:inline-flex`}>
+          <MessageCircle className="size-4" aria-hidden="true" />
           {t("cta")}
         </a>
 
@@ -76,30 +79,42 @@ export function Nav() {
           aria-expanded={open}
           aria-controls={open ? "mobile-menu" : undefined}
           aria-label={open ? t("closeMenu") : t("openMenu")}
-          className="grid h-11 w-11 place-items-center rounded-lg text-payskool-navy hover:bg-payskool-navy/5 md:hidden"
+          className="relative grid size-11 place-items-center rounded-xl text-payskool-navy transition-colors duration-300 hover:bg-payskool-bg lg:hidden"
         >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          <Menu
+            className={`absolute size-5 transition duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${open ? "rotate-90 opacity-0" : "opacity-100"}`}
+            aria-hidden="true"
+          />
+          <X
+            className={`absolute size-5 transition duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${open ? "opacity-100" : "-rotate-90 opacity-0"}`}
+            aria-hidden="true"
+          />
         </button>
       </div>
 
       {open && (
-        <div id="mobile-menu" className="animate-fade-in border-t border-payskool-border bg-white md:hidden">
-          <nav aria-label={t("mobileLabel")} className={`${frame} flex flex-col py-3`}>
-            {links.map((link) => (
+        <div
+          id="mobile-menu"
+          className="animate-fade-in fixed inset-x-4 top-24 bottom-4 overflow-y-auto rounded-2xl border border-payskool-border bg-white p-4 shadow-xl lg:hidden"
+        >
+          <nav aria-label={t("mobileLabel")} className="flex flex-col">
+            {links.map((link, index) => (
               <Link
                 key={link.key}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="rounded-lg px-1 py-3 text-[16px] font-medium text-payskool-navy"
+                style={{ animationDelay: `${index * 60}ms` }}
+                className="animate-menu-in border-b border-payskool-border py-4 text-xl font-semibold text-payskool-navy"
               >
                 {t(link.key)}
               </Link>
             ))}
             <a
               href={whatsappUrl(wa("intro"))}
-              className={`${cta} mt-2 mb-2 inline-flex min-h-12 rounded-xl text-[15px]`}
+              style={{ animationDelay: `${links.length * 60}ms` }}
+              className={`${cta} animate-menu-in mt-6 inline-flex min-h-12 rounded-xl text-base`}
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <MessageCircle className="size-5" aria-hidden="true" />
               {t("cta")}
             </a>
           </nav>
