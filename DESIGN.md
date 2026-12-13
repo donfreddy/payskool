@@ -57,7 +57,7 @@ The interface uses a **Light Mode First** aesthetic focused on financial securit
 
 ## 3. TYPOGRAPHY & ICONOGRAPHY
 
-* **Font Family:** `Geist Sans` in every app (`next/font` in the Next.js apps, `@fontsource-variable/geist` in the parent PWA), system sans-serif as fallback. `Geist Mono` with `tabular-nums` for amounts on receipts and ledgers.
+* **Font Family:** `Geist Sans` in every app (`next/font` in the Next.js apps, `@fontsource-variable/geist` in the parent PWA), system sans-serif as fallback. In the Next.js apps, `Geist Mono` with `tabular-nums` for amounts on receipts and ledgers. The parent PWA does not load Geist Mono yet: add `@fontsource-variable/geist-mono` before using `font-mono` there.
 * **Icon Set:** Strictly use **Lucide Icons** (`lucide-react` / `lucide-vue-next`). Do not mix icon libraries.
 * **Monetary Values Rules:**
   * Always format currency clearly: `50.000 FCFA` or `XAF`.
