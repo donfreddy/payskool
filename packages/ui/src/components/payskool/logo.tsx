@@ -1,5 +1,4 @@
 import * as React from 'react'
-import { cn } from '../../lib/utils'
 
 // Geometry and colors mirror the master files in packages/ui/brand/.
 // Keep both in sync: the favicons and PWA icons are rendered from those SVGs.
@@ -80,8 +79,11 @@ export function Logo({ size = 28, variant = 'default', className, style, ...prop
 
   return (
     <span
-      className={cn('font-sans', className)}
+      className={className}
       style={{
+        // Next.js apps expose Geist as --font-geist-sans (next/font); the parent PWA as --font-sans.
+        // With neither defined the declaration is invalid and the font is inherited.
+        fontFamily: 'var(--font-geist-sans, var(--font-sans))',
         display: 'inline-flex',
         alignItems: 'center',
         gap: Math.round(size * 0.3),
