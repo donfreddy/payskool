@@ -526,7 +526,7 @@
     }
   },
   "legal": {
-    "lastUpdated": "Dernière mise à jour : 5 novembre 2026",
+    "lastUpdated": "Dernière mise à jour : 13 décembre 2026",
     "todo": "[à compléter]",
     "navLabel": "Pages légales",
     "pages": {
@@ -541,20 +541,12 @@
             ],
             "items": [
               {
-                "label": "Forme juridique",
-                "value": "[à compléter]"
+                "label": "Éditeur",
+                "value": "Lehmora Labs"
               },
               {
-                "label": "Siège social",
-                "value": "[à compléter]"
-              },
-              {
-                "label": "Numéro d'immatriculation",
-                "value": "[à compléter]"
-              },
-              {
-                "label": "Directeur de la publication",
-                "value": "[à compléter]"
+                "label": "Siège",
+                "value": "Douala, Cameroun"
               },
               {
                 "label": "Contact",
@@ -566,12 +558,12 @@
             "heading": "Hébergement",
             "items": [
               {
-                "label": "Hébergeur",
-                "value": "[à compléter]"
+                "label": "Site web",
+                "value": "Vercel Inc. (États-Unis)"
               },
               {
-                "label": "Adresse",
-                "value": "[à compléter]"
+                "label": "Serveurs et base de données",
+                "value": "Contabo GmbH (Allemagne)"
               }
             ]
           },
@@ -615,19 +607,20 @@
             "items": [
               {
                 "label": "Durée de conservation",
-                "value": "[à compléter]"
+                "value": "12 mois après le dernier échange, si l'école ne rejoint pas le pilote"
               }
             ]
           },
           {
             "heading": "Journaux techniques",
             "paragraphs": [
-              "Comme tout serveur web, celui qui héberge le site peut enregistrer des journaux techniques (adresse IP, date, page demandée, navigateur) pour assurer sa sécurité et son bon fonctionnement."
+              "Comme tout serveur web, celui qui héberge le site peut enregistrer des journaux techniques (adresse IP, date, page demandée, navigateur) pour assurer sa sécurité et son bon fonctionnement.",
+              "Le site est hébergé par Vercel Inc., aux États-Unis : ces journaux y sont traités, pour ce seul usage."
             ],
             "items": [
               {
                 "label": "Durée de conservation",
-                "value": "[à compléter]"
+                "value": "30 jours"
               }
             ]
           },
@@ -678,11 +671,11 @@
             "items": [
               {
                 "label": "Droit applicable",
-                "value": "[à compléter]"
+                "value": "Droit camerounais"
               },
               {
                 "label": "Juridiction compétente",
-                "value": "[à compléter]"
+                "value": "Tribunaux compétents de Douala, après une tentative de règlement amiable"
               }
             ]
           }

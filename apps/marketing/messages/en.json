@@ -526,7 +526,7 @@
     }
   },
   "legal": {
-    "lastUpdated": "Last updated: 5 November 2026",
+    "lastUpdated": "Last updated: 13 December 2026",
     "todo": "[to be completed]",
     "navLabel": "Legal pages",
     "pages": {
@@ -541,20 +541,12 @@
             ],
             "items": [
               {
-                "label": "Legal form",
-                "value": "[to be completed]"
+                "label": "Publisher",
+                "value": "Lehmora Labs"
               },
               {
-                "label": "Registered office",
-                "value": "[to be completed]"
-              },
-              {
-                "label": "Registration number",
-                "value": "[to be completed]"
-              },
-              {
-                "label": "Publication director",
-                "value": "[to be completed]"
+                "label": "Head office",
+                "value": "Douala, Cameroon"
               },
               {
                 "label": "Contact",
@@ -566,12 +558,12 @@
             "heading": "Hosting",
             "items": [
               {
-                "label": "Host",
-                "value": "[to be completed]"
+                "label": "Website",
+                "value": "Vercel Inc. (United States)"
               },
               {
-                "label": "Address",
-                "value": "[to be completed]"
+                "label": "Servers and database",
+                "value": "Contabo GmbH (Germany)"
               }
             ]
           },
@@ -615,19 +607,20 @@
             "items": [
               {
                 "label": "Retention period",
-                "value": "[to be completed]"
+                "value": "12 months after the last exchange, if the school does not join the pilot"
               }
             ]
           },
           {
             "heading": "Technical logs",
             "paragraphs": [
-              "Like any web server, the one hosting this website may record technical logs (IP address, date, page requested, browser) to keep it secure and running."
+              "Like any web server, the one hosting this website may record technical logs (IP address, date, page requested, browser) to keep it secure and running.",
+              "The website is hosted by Vercel Inc. in the United States: these logs are processed there, for this purpose only."
             ],
             "items": [
               {
                 "label": "Retention period",
-                "value": "[to be completed]"
+                "value": "30 days"
               }
             ]
           },
@@ -678,11 +671,11 @@
             "items": [
               {
                 "label": "Governing law",
-                "value": "[to be completed]"
+                "value": "Cameroonian law"
               },
               {
                 "label": "Competent courts",
-                "value": "[to be completed]"
+                "value": "The competent courts of Douala, after an attempt at amicable settlement"
               }
             ]
           }
