@@ -4,13 +4,13 @@
  * Never redefine these colors in an app: add or change them here.
  */
 @theme {
-  /* Brand */
+  /* Brand. Emerald is also the "paid" status color: brand surfaces use it solid, status uses it as text on a /10 tint. */
   --color-payskool-navy: #0f172a; /* slate-900 */
-  --color-payskool-emerald: #059669;
+  --color-payskool-emerald: #047857; /* emerald-700, 5.5:1 with white */
 
   /* Status and accents */
-  --color-payskool-orange: #ea580c;
-  --color-payskool-amber: #d97706;
+  --color-payskool-amber: #b45309; /* amber-700: due soon, notices, warnings */
+  --color-payskool-brick: #b91c1c; /* red-700: overdue, arrears, errors */
 
   /* Neutrals: slate only */
   --color-payskool-bg: #f8fafc; /* slate-50 */
@@ -22,4 +22,11 @@
   --color-momo-orange: #ff6600;
   --color-momo-mtn: #ffcc00;
   --color-momo-wave: #1dc9ce;
+}
+
+/* Dark mode (school dashboard): lighter shades so status text stays readable on slate-950. */
+.dark {
+  --color-payskool-emerald: #059669;
+  --color-payskool-amber: #d97706;
+  --color-payskool-brick: #ef4444;
 }

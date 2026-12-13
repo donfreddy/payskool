@@ -139,7 +139,7 @@ export function SmsBubble({
       <p className="text-center text-[9.5px] font-medium text-payskool-navy/55">{when}</p>
       <p
         className={`mt-1.5 mr-6 rounded-2xl rounded-bl-md bg-white px-3 py-2 text-[11.5px] leading-snug break-words text-payskool-navy ring-inset ${
-          highlight ? "ring-2 ring-emerald-700/45" : "ring-1 ring-payskool-border"
+          highlight ? "ring-2 ring-payskool-emerald/45" : "ring-1 ring-payskool-border"
         }`}
       >
         {children}

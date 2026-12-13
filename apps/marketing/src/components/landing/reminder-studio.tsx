@@ -34,7 +34,7 @@ const BEFORE = MOMENTS.filter((moment) => moment.kind === "before");
 const AFTER = MOMENTS.filter((moment) => moment.kind === "after");
 
 const chip =
-  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700 peer-focus-visible:ring-offset-2 border-payskool-navy/15 bg-white text-payskool-navy/75 hover:border-payskool-navy/35 peer-checked:border-emerald-700 peer-checked:bg-emerald-700 peer-checked:text-white";
+  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-payskool-emerald peer-focus-visible:ring-offset-2 border-payskool-navy/15 bg-white text-payskool-navy/75 hover:border-payskool-navy/35 peer-checked:border-payskool-emerald peer-checked:bg-payskool-emerald peer-checked:text-white";
 
 /**
  * The reminder settings of the school app, reduced to what a promoter needs
@@ -179,7 +179,7 @@ export function ReminderStudio() {
                   checked={kind === item.kind}
                   onChange={() => setKind(item.kind)}
                 />
-                <span className="flex min-h-10 cursor-pointer items-center justify-center rounded-lg px-2 text-center text-[13px] font-semibold text-payskool-navy/70 peer-checked:bg-white peer-checked:text-payskool-navy peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700">
+                <span className="flex min-h-10 cursor-pointer items-center justify-center rounded-lg px-2 text-center text-[13px] font-semibold text-payskool-navy/70 peer-checked:bg-white peer-checked:text-payskool-navy peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-payskool-emerald">
                   {item.tab}
                 </span>
               </label>
@@ -200,7 +200,7 @@ export function ReminderStudio() {
             maxLength={MAX_TEMPLATE_LENGTH}
             rows={5}
             spellCheck={false}
-            className="mt-3 w-full resize-y rounded-xl border border-payskool-navy/20 bg-white px-4 py-3 text-[15px] leading-relaxed text-payskool-navy focus-visible:border-emerald-700 focus-visible:ring-2 focus-visible:ring-emerald-700/25 focus-visible:outline-none"
+            className="mt-3 w-full resize-y rounded-xl border border-payskool-navy/20 bg-white px-4 py-3 text-[15px] leading-relaxed text-payskool-navy focus-visible:border-payskool-emerald focus-visible:ring-2 focus-visible:ring-payskool-emerald/25 focus-visible:outline-none"
           />
 
           <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -210,9 +210,9 @@ export function ReminderStudio() {
                 key={token}
                 type="button"
                 onClick={() => insert(token)}
-                className="inline-flex min-h-9 items-center gap-1 rounded-lg bg-payskool-bg px-2.5 text-[13px] font-medium text-payskool-navy ring-1 ring-payskool-border ring-inset hover:ring-payskool-navy/30 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                className="inline-flex min-h-9 items-center gap-1 rounded-lg bg-payskool-bg px-2.5 text-[13px] font-medium text-payskool-navy ring-1 ring-payskool-border ring-inset hover:ring-payskool-navy/30 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none"
               >
-                <Plus className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
+                <Plus className="h-3.5 w-3.5 text-payskool-emerald" aria-hidden="true" />
                 {label}
               </button>
             ))}
@@ -220,7 +220,7 @@ export function ReminderStudio() {
               <button
                 type="button"
                 onClick={() => edit(defaults[kind], defaults[kind].length)}
-                className="ml-auto inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-[13px] font-medium text-payskool-navy/70 hover:text-payskool-navy focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                className="ml-auto inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-[13px] font-medium text-payskool-navy/70 hover:text-payskool-navy focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 {t("reset")}
@@ -258,7 +258,7 @@ export function ReminderStudio() {
                 <button
                   type="button"
                   onClick={() => edit(gsmFallback(templates[kind]))}
-                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-semibold text-payskool-navy ring-1 ring-amber-900/20 hover:ring-amber-900/40 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-semibold text-payskool-navy ring-1 ring-amber-900/20 hover:ring-amber-900/40 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none"
                 >
                   <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
                   {t("ucsFix", {

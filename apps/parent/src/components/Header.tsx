@@ -32,7 +32,7 @@ export function Header({ onSwitchStudentClick, onNotificationsClick }: HeaderPro
         className="relative p-2 text-payskool-navy hover:bg-slate-200/50 rounded-full transition-colors active:scale-95"
       >
         <Bell className="w-5 h-5" />
-        <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full border-2 border-slate-50"></span>
+        <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-payskool-brick rounded-full border-2 border-slate-50"></span>
       </button>
     </header>
   );

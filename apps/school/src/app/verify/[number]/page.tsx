@@ -64,7 +64,7 @@ export default async function VerifyReceiptPage({
       <div className="flex flex-1 items-center justify-center px-6 py-10">
         {!receipt ? (
           <section className="w-full max-w-md overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
-            <div className="bg-payskool-orange px-6 py-8 text-center text-white">
+            <div className="bg-payskool-brick px-6 py-8 text-center text-white">
               <AlertTriangle className="mx-auto size-10" />
               <p className="mt-3 font-mono text-sm uppercase tracking-widest">Reçu introuvable</p>
               <p className="mt-1 font-mono text-xs text-white/70">{number}</p>

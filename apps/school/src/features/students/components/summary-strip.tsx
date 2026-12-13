@@ -7,7 +7,7 @@ const accents: Record<PaymentStatus, string> = {
   PAID: "text-payskool-emerald",
   AHEAD: "text-cyan-700",
   PARTIAL: "text-blue-700",
-  OVERDUE: "text-payskool-orange",
+  OVERDUE: "text-payskool-brick",
   UNPAID: "text-muted-foreground",
 };
 

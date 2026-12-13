@@ -20,7 +20,7 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         emerald: "bg-payskool-emerald text-white hover:bg-payskool-emerald/90 active:scale-[0.98]",
-        warning: "bg-payskool-orange text-white hover:bg-payskool-orange/90 active:scale-[0.98]",
+        warning: "bg-payskool-amber text-white hover:bg-payskool-amber/90 active:scale-[0.98]",
       },
       size: {
         default: "h-9 px-4 py-2",

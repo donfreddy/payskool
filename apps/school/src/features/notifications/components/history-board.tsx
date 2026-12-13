@@ -93,7 +93,7 @@ export function HistoryBoard({ schoolId }: { schoolId: string }) {
             <MailOpen className="size-3.5 text-payskool-emerald" /> Accusés de lecture WhatsApp & SMS AQL
           </span>
           <span className="flex items-center gap-1.5">
-            <Send className="size-3.5 text-payskool-orange" /> Les relances du tableau «&nbsp;Impayés&nbsp;» arrivent ici en direct
+            <Send className="size-3.5 text-payskool-amber" /> Les relances du tableau «&nbsp;Impayés&nbsp;» arrivent ici en direct
           </span>
           <span className="flex items-center gap-1.5">
             <XCircle className="size-3.5" /> Les échecs (numéro invalide) à corriger dans la fiche élève

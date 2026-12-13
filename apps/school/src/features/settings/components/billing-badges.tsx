@@ -14,13 +14,13 @@ export function formatPlanPrice(price: number | null, cycle: BillingCycle): stri
 const STATUS_TONES: Record<SubscriptionStatus, string> = {
   ACTIVE: "bg-payskool-emerald/10 text-payskool-emerald",
   TRIAL: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
-  PAST_DUE: "bg-red-500/10 text-red-600 dark:text-red-400",
+  PAST_DUE: "bg-payskool-brick/10 text-payskool-brick",
 };
 
 const STATUS_DOTS: Record<SubscriptionStatus, string> = {
   ACTIVE: "bg-payskool-emerald",
   TRIAL: "bg-sky-500",
-  PAST_DUE: "bg-red-500",
+  PAST_DUE: "bg-payskool-brick",
 };
 
 const STATUS_LABELS: Record<SubscriptionStatus, string> = {
@@ -47,13 +47,13 @@ export function SubscriptionStatusBadge({
 const INVOICE_TONES: Record<InvoiceStatus, string> = {
   PAID: "bg-payskool-emerald/10 text-payskool-emerald",
   OPEN: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
-  OVERDUE: "bg-red-500/10 text-red-600 dark:text-red-400",
+  OVERDUE: "bg-payskool-brick/10 text-payskool-brick",
 };
 
 const INVOICE_DOTS: Record<InvoiceStatus, string> = {
   PAID: "bg-payskool-emerald",
   OPEN: "bg-amber-500",
-  OVERDUE: "bg-red-500",
+  OVERDUE: "bg-payskool-brick",
 };
 
 const INVOICE_LABELS: Record<InvoiceStatus, string> = {

@@ -49,13 +49,13 @@ html {
 
 /* ── Primary button on the about and careers pages ── */
 .glow-btn {
-  box-shadow: 0 4px 24px -8px oklch(0.48 0.17 160 / 0.4);
+  box-shadow: 0 4px 24px -8px color-mix(in oklab, var(--color-payskool-emerald) 40%, transparent);
   transition:
     box-shadow 0.2s ease,
     transform 0.2s ease;
 }
 .glow-btn:hover {
-  box-shadow: 0 6px 32px -6px oklch(0.48 0.17 160 / 0.55);
+  box-shadow: 0 6px 32px -6px color-mix(in oklab, var(--color-payskool-emerald) 55%, transparent);
   transform: translateY(-1px);
 }
 

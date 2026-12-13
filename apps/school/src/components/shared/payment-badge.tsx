@@ -20,7 +20,7 @@ const config: Record<PaymentStatus, { variant: string; icon: LucideIcon }> = {
     icon: Clock3,
   },
   OVERDUE: {
-    variant: "bg-payskool-orange/10 text-payskool-orange",
+    variant: "bg-payskool-brick/10 text-payskool-brick",
     icon: AlertTriangle,
   },
   UNPAID: {

@@ -143,7 +143,7 @@ séparateur      : « ${file.delimiter} »`}
               <span className="size-1.5 rounded-full bg-payskool-emerald" /> Champs obligatoires couverts
             </p>
           ) : (
-            <p className="flex items-start gap-2 rounded-lg bg-payskool-orange/10 px-3 py-2 text-xs font-medium text-payskool-orange">
+            <p className="flex items-start gap-2 rounded-lg bg-payskool-brick/10 px-3 py-2 text-xs font-medium text-payskool-brick">
               <TriangleAlert className="mt-0.5 size-3.5 shrink-0" />
               <span>
                 Champ(s) obligatoire(s) manquant(s) :{" "}

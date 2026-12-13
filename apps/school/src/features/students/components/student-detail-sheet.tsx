@@ -54,7 +54,7 @@ export function StudentDetailSheet({
               <div className="mt-4 grid grid-cols-3 gap-2">
                 <MiniStat label="Dû" value={formatCFA(balance.totalDue)} />
                 <MiniStat label="Réglé" value={formatCFA(balance.paid)} tone="emerald" />
-                <MiniStat label="Reste" value={formatCFA(balance.remaining)} tone={balance.remaining > 0 ? "orange" : "emerald"} />
+                <MiniStat label="Reste" value={formatCFA(balance.remaining)} tone={balance.remaining > 0 ? "amber" : "emerald"} />
               </div>
             </div>
 
@@ -70,7 +70,7 @@ export function StudentDetailSheet({
                 </div>
                 <TrancheRows installments={s.feePlan.installments} />
                 {s.previousBalance < 0 && (
-                  <p className="mt-3 rounded-lg bg-payskool-orange/10 px-3 py-2 text-xs font-medium text-payskool-orange">
+                  <p className="mt-3 rounded-lg bg-payskool-brick/10 px-3 py-2 text-xs font-medium text-payskool-brick">
                     Arriéré reporté {previousAcademicYear(s.academicYear)} : {formatCFA(-s.previousBalance)}
                   </p>
                 )}
@@ -120,11 +120,11 @@ export function StudentDetailSheet({
   );
 }
 
-function MiniStat({ label, value, tone = "default" }: { label: string; value: string; tone?: "default" | "emerald" | "orange" }) {
+function MiniStat({ label, value, tone = "default" }: { label: string; value: string; tone?: "default" | "emerald" | "amber" }) {
   return (
     <div className="rounded-lg bg-white/10 px-2.5 py-2">
       <p className="text-[10px] uppercase tracking-wide text-white/50">{label}</p>
-      <p className={cn("font-mono text-sm font-bold", tone === "emerald" && "text-emerald-300", tone === "orange" && "text-orange-300")}>
+      <p className={cn("font-mono text-sm font-bold", tone === "emerald" && "text-emerald-300", tone === "amber" && "text-amber-300")}>
         {value}
       </p>
     </div>

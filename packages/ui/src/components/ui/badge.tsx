@@ -16,7 +16,7 @@ const badgeVariants = cva(
           "border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80",
         outline: "text-foreground",
         paid: "border-transparent bg-payskool-emerald/10 text-payskool-emerald hover:bg-payskool-emerald/20",
-        overdue: "border-transparent bg-payskool-orange/10 text-payskool-orange hover:bg-payskool-orange/20",
+        overdue: "border-transparent bg-payskool-brick/10 text-payskool-brick hover:bg-payskool-brick/20",
         pending: "border-transparent bg-amber-100 text-amber-700 hover:bg-amber-200/50",
         partial: "border-transparent bg-blue-100 text-blue-700 hover:bg-blue-200/50",
       },

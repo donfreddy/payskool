@@ -106,7 +106,7 @@ export function SupportBoard({ schoolId }: { schoolId: string }) {
             <LifeBuoy className="size-3.5 text-payskool-emerald" /> Tous les systèmes sont opérationnels.
           </span>
           <span className="flex items-center gap-1.5">
-            <ShieldCheck className="size-3.5 text-payskool-orange" /> Aucune commission : les fonds vont directement sur le compte de l’école.
+            <ShieldCheck className="size-3.5 text-payskool-emerald" /> Aucune commission : les fonds vont directement sur le compte de l’école.
           </span>
         </div>
       </section>

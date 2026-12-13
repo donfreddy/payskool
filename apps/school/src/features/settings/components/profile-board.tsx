@@ -203,7 +203,7 @@ export function ProfileBoard({ schoolId }: { schoolId: string }) {
                 </span>
               )}
               {pwOk === false && (
-                <span className="flex items-center gap-1 text-xs font-medium text-payskool-orange">
+                <span className="flex items-center gap-1 text-xs font-medium text-payskool-brick">
                   <X className="size-3.5" /> 8 caractères minimum et confirmation identique
                 </span>
               )}

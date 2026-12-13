@@ -21,7 +21,7 @@ export const TX_METHOD_LABELS: Record<TxMethod, string> = {
 const config: Record<TxMethod, { icon: LucideIcon; tone: string }> = {
   CASH: { icon: Banknote, tone: "bg-payskool-navy/10 text-payskool-navy" },
   CHEQUE: { icon: FileText, tone: "bg-violet-100 text-violet-700" },
-  ORANGE_MONEY: { icon: Smartphone, tone: "bg-payskool-orange/10 text-payskool-orange" },
+  ORANGE_MONEY: { icon: Smartphone, tone: "bg-momo-orange/10 text-orange-700" },
   MTN_MOMO: { icon: Phone, tone: "bg-amber-100 text-amber-700" },
   WAVE: { icon: Waves, tone: "bg-cyan-100 text-cyan-700" },
 };

@@ -91,7 +91,7 @@ export function RulesBoard({ schoolId }: { schoolId: string }) {
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 px-6 py-3 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5">
-            <CalendarClock className="size-3.5 text-payskool-orange" /> Déclenchement chaque matin sur les impayés
+            <CalendarClock className="size-3.5 text-payskool-amber" /> Déclenchement chaque matin sur les impayés
           </span>
           <span className="flex items-center gap-1.5">
             <Sparkles className="size-3.5" /> Modèle de message commun aux trois règles
@@ -199,7 +199,7 @@ export function RulesBoard({ schoolId }: { schoolId: string }) {
               <div className="rounded-lg border border-border bg-muted/40 p-3">
                 <div className="flex items-center justify-between gap-2">
                   <p className="flex items-center gap-1.5 text-[11px] font-medium text-muted-foreground">
-                    <Sparkles className="size-3.5 text-payskool-orange" /> Aperçu
+                    <Sparkles className="size-3.5 text-payskool-amber" /> Aperçu
                   </p>
                   <span className="font-mono text-[10px] text-muted-foreground/70">
                     {sampleValues().source}
@@ -222,7 +222,7 @@ export function RulesBoard({ schoolId }: { schoolId: string }) {
       </div>
 
       <p className="flex items-start gap-2 rounded-xl border border-border bg-card px-5 py-4 text-xs text-muted-foreground shadow-sm">
-        <Megaphone className="mt-0.5 size-4 shrink-0 text-payskool-orange" />
+        <Megaphone className="mt-0.5 size-4 shrink-0 text-payskool-amber" />
         La campagne s’exécute chaque lundi matin sur les impayés du jour : chaque relance adressée depuis le tableau
         «&nbsp;Impayés & relances&nbsp;» est archivée dans l’historique d’envoi.
       </p>

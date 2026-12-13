@@ -46,7 +46,7 @@ const tranches = [
   { name: "Tranche 1", value: 22400, color: "var(--color-success)" },
   { name: "Tranche 2", value: 14600, color: "var(--color-brand-cyan)" },
   { name: "Tranche 3", value: 8200, color: "var(--color-brand-orange)" },
-  { name: "Impayés", value: 12800, color: "var(--color-warning)" },
+  { name: "Impayés", value: 12800, color: "var(--color-payskool-brick)" },
 ];
 
 const levels = [

@@ -17,14 +17,14 @@ import { formatCFA, formatShortDate } from "@/lib/format";
 
 const PERIOD_META = {
   open: { label: "En cours", tone: "bg-payskool-emerald/10 text-payskool-emerald" },
-  past: { label: "Échue", tone: "bg-payskool-orange/10 text-payskool-orange" },
+  past: { label: "Échue", tone: "bg-payskool-brick/10 text-payskool-brick" },
   upcoming: { label: "À venir", tone: "bg-cyan-100 text-cyan-700" },
 } as const;
 
 function recoveryTone(rate: number) {
   if (rate >= 75) return "bg-payskool-emerald";
   if (rate >= 50) return "bg-amber-400";
-  return "bg-payskool-orange";
+  return "bg-payskool-brick";
 }
 
 export function StructuresBoard({
@@ -93,7 +93,7 @@ export function StructuresBoard({
         </div>
         <div className="flex flex-wrap gap-x-6 gap-y-1 px-6 py-3 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5">
-            <Megaphone className="size-3.5 text-payskool-orange" /> Trimestre 2 en cours (échéance 15 nov. — 25 nov.)
+            <Megaphone className="size-3.5 text-payskool-amber" /> Trimestre 2 en cours (échéance 15 nov. — 25 nov.)
           </span>
           <span className="flex items-center gap-1.5">
             <Users className="size-3.5" /> Effectif simulé par classe
@@ -151,7 +151,7 @@ export function StructuresBoard({
             <div className="border-t border-border px-4 py-3">
               <div className="flex items-center justify-between text-[11px] text-muted-foreground">
                 <span>Recouvrement</span>
-                <span className={cn("font-mono font-bold", s.recovery >= 75 ? "text-payskool-emerald" : "text-payskool-orange")}>
+                <span className={cn("font-mono font-bold", s.recovery >= 75 ? "text-payskool-emerald" : "text-payskool-amber")}>
                   {s.recovery} %
                 </span>
               </div>
@@ -159,7 +159,7 @@ export function StructuresBoard({
                 <div className={cn("h-full rounded-full", recoveryTone(s.recovery))} style={{ width: `${s.recovery}%` }} />
               </div>
               {s.overdue > 0 && (
-                <p className="mt-2 text-[11px] text-payskool-orange">
+                <p className="mt-2 text-[11px] text-payskool-brick">
                   {s.overdue} élève{s.overdue > 1 ? "s" : ""} en retard sur une tranche
                 </p>
               )}

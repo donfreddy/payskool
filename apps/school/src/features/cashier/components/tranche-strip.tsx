@@ -16,14 +16,14 @@ function statusOf(i: FakeInstallment) {
 
 const chipTones = {
   paid: "bg-payskool-emerald/10 text-payskool-emerald",
-  overdue: "bg-payskool-orange/10 text-payskool-orange",
+  overdue: "bg-payskool-brick/10 text-payskool-brick",
   partial: "bg-blue-100 text-blue-700",
   pending: "bg-secondary text-muted-foreground",
 };
 
 const dotTones = {
   paid: "bg-payskool-emerald",
-  overdue: "bg-payskool-orange",
+  overdue: "bg-payskool-brick",
   partial: "bg-blue-500",
   pending: "bg-slate-300",
 };
@@ -73,7 +73,7 @@ export function TrancheStrip({
           <div
             className={cn(
               "h-full rounded-full",
-              status.tone === "overdue" ? "bg-payskool-orange" : "bg-payskool-emerald",
+              status.tone === "overdue" ? "bg-payskool-brick" : "bg-payskool-emerald",
             )}
             style={{ width: `${pct}%` }}
           />
@@ -83,7 +83,7 @@ export function TrancheStrip({
           {installment.amount - installment.paid > 0 && (
             <>
               {" · "}
-              <span className="font-semibold text-payskool-orange">{formatCFA(installment.amount - installment.paid)}</span> reste
+              <span className="font-semibold text-payskool-brick">{formatCFA(installment.amount - installment.paid)}</span> reste
             </>
           )}
         </p>

@@ -11,14 +11,14 @@ export function TrancheRows({ installments }: { installments: FakeInstallment[] 
       {installments.map((i, idx) => {
         const remaining = Math.max(i.amount - i.paid, 0);
         const overdue = isInstallmentOverdue(i.dueDate, i.paid, i.amount);
-        const tone = remaining === 0 ? "emerald" : overdue ? "orange" : "slate";
+        const tone = remaining === 0 ? "emerald" : overdue ? "brick" : "slate";
         return (
           <li key={i.id} className="flex items-center gap-3 rounded-lg border border-border p-3">
             <span
               className={cn(
                 "flex size-6 shrink-0 items-center justify-center rounded-full text-[10px] font-bold",
                 tone === "emerald" && "bg-payskool-emerald text-white",
-                tone === "orange" && "bg-payskool-orange text-white",
+                tone === "brick" && "bg-payskool-brick text-white",
                 tone === "slate" && "bg-slate-200 text-slate-600",
               )}
             >
@@ -43,7 +43,7 @@ export function TrancheRows({ installments }: { installments: FakeInstallment[] 
               className={cn(
                 "shrink-0 rounded-md border-transparent px-1.5 text-[10px] font-bold uppercase",
                 remaining === 0 && "bg-payskool-emerald/10 text-payskool-emerald",
-                remaining > 0 && overdue && "bg-payskool-orange/10 text-payskool-orange",
+                remaining > 0 && overdue && "bg-payskool-brick/10 text-payskool-brick",
                 remaining > 0 && !overdue && "bg-blue-100 text-blue-700",
               )}
             >

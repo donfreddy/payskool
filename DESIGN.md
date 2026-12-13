@@ -34,23 +34,31 @@
 
 The interface uses a **Light Mode First** aesthetic focused on financial security, clarity, and trust.
 
-### Primary Color Tokens
+### Color Tokens
 
-| Semantic Role | Hex Code | Tailwind Class | Usage |
+Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Next.js apps load it through `@payskool/ui/global.css`, the parent PWA imports `@payskool/ui/tokens.css`. Never redefine a brand color inside an app.
+
+| Token (class suffix) | Hex | Meaning | Usage |
 | :--- | :--- | :--- | :--- |
-| **Page Background** | `#F8FAFC` | `bg-slate-50` | Main application background canvas |
-| **Card / Surface Background** | `#FFFFFF` | `bg-white` | Surfaces for cards, tables, modals, and dropdowns |
-| **Primary Brand / Navy** | `#0F172A` | `bg-slate-900` / `text-slate-900` | Headers, primary buttons, logo brand accent |
-| **Secondary Neutral Text** | `#64748B` | `text-slate-500` | Subtitles, labels, metadata, muted text |
-| **Borders & Dividers** | `#E2E8F0` | `border-slate-200` | Card borders, table dividers, inputs |
-| **Action / Money Accent** | `#059669` | `bg-emerald-600` / `text-emerald-600` | Pay buttons, FCFA metrics, "PAID" badges |
-| **Alert / Due Accent** | `#EA580C` | `bg-orange-600` / `text-orange-600` | Overdue status badges, payment alerts |
+| `payskool-navy` | `#0F172A` | Brand | Primary buttons, headers, logo tile, shadcn `primary` |
+| `payskool-emerald` | `#047857` | Brand and **paid** | Pay and CTA buttons (white text 5.5:1), FCFA collected, "Payé" badges as text on a `/10` tint |
+| `payskool-amber` | `#B45309` | **Due soon**, notices | Upcoming installments, warnings, informational accents, low recovery rate (50 to 75%) |
+| `payskool-brick` | `#B91C1C` | **Overdue**, errors | Late installments, arrears, overdue amounts, failed sends, validation errors, recovery under 50% |
+| `payskool-bg` | `#F8FAFC` | Neutral | Page canvas (slate-50) |
+| `payskool-muted` | `#64748B` | Neutral | Secondary text (slate-500) |
+| `payskool-border` | `#E2E8F0` | Neutral | Borders and dividers (slate-200) |
+
+* **Neutrals are slate only.** No zinc, gray, neutral or stone classes.
+* **Status badges** use the soft style: `bg-<token>/10 text-<token>`. Solid fills are for buttons, progress bars and the 30+ days overdue bucket.
+* **Dark mode** (school dashboard) swaps emerald, amber and brick to lighter shades in `tokens.css`; never hardcode a dark variant in a component.
+* **Destructive** (shadcn) uses the same red as `payskool-brick`.
+* The logo check keeps `#059669` on purpose: brighter than the UI emerald on the navy tile.
 
 ### Provider Badge Colors (Mobile Money Integrations)
 
-* **Orange Money:** `#FF6600` background or `bg-orange-50 text-orange-600 border-orange-200`
-* **MTN MoMo:** `#FFCC00` background or `bg-amber-50 text-amber-700 border-amber-200`
-* **Wave:** `#1DC9CE` background or `bg-cyan-50 text-cyan-700 border-cyan-200`
+* **Orange Money:** `momo-orange` (`#FF6600`) for fills, `bg-momo-orange/10 text-orange-700` for badges. Never use it for a status: overdue is `payskool-brick`.
+* **MTN MoMo:** `momo-mtn` (`#FFCC00`) for fills, `bg-amber-50 text-amber-700 border-amber-200` for badges.
+* **Wave:** `momo-wave` (`#1DC9CE`) for fills, `bg-cyan-50 text-cyan-700 border-cyan-200` for badges.
 * **Cash / Guichet:** `bg-slate-100 text-slate-700 border-slate-300`
 
 ---
@@ -61,7 +69,7 @@ The interface uses a **Light Mode First** aesthetic focused on financial securit
 * **Icon Set:** Strictly use **Lucide Icons** (`lucide-react` / `lucide-vue-next`). Do not mix icon libraries.
 * **Monetary Values Rules:**
   * Always format currency clearly: `50.000 FCFA` or `XAF`.
-  * Money figures must be bold (`font-bold` or `font-semibold`) and use `text-slate-900` or `text-emerald-600`.
+  * Money figures must be bold (`font-bold` or `font-semibold`) and use `text-payskool-navy` or `text-payskool-emerald`.
 
 ---
 
@@ -74,7 +82,7 @@ The interface uses a **Light Mode First** aesthetic focused on financial securit
 
 ### B. Buttons & Touch Targets
 * **Primary Button (Navy):** `bg-slate-900 hover:bg-slate-800 text-white font-medium rounded-lg px-4 py-2`
-* **Finance Action Button (Emerald):** `bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-lg px-4 py-2 shadow-sm`
+* **Finance Action Button (Emerald):** `bg-payskool-emerald hover:bg-emerald-800 text-white font-semibold rounded-lg px-4 py-2 shadow-sm`
 * **Mobile Touch Targets:** Minimum height of `48px` (`h-12`) for all mobile buttons.
 
 ---
@@ -93,8 +101,8 @@ The interface uses a **Light Mode First** aesthetic focused on financial securit
   * Top metrics bar featuring 4 stat cards (Total Revenue FCFA, Collection Rate %, Outstanding Balance, Active Students).
   * Main data table with clear payment status badges:
     * `SUCCESS / PAID`: Emerald Green badge
-    * `OVERDUE / ALERT`: Orange badge
-    * `PENDING / UPCOMING`: Slate/Gray badge
+    * `OVERDUE / ALERT`: Brick badge (`payskool-brick`); `DUE SOON`: Amber badge (`payskool-amber`)
+    * `PENDING / UPCOMING`: Slate badge
 
 ### B. Parent Mobile PWA (Paiement Mobile Money)
 

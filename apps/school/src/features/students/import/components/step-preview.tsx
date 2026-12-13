@@ -30,8 +30,8 @@ const TARGET_SHORT: Record<string, string> = {
 const VERDICT_META: Record<string, { label: string; cls: string }> = {
   ok: { label: "OK", cls: "bg-payskool-emerald/10 text-payskool-emerald" },
   duplicate: { label: "Doublon", cls: "bg-blue-100 text-blue-700" },
-  "missing-name": { label: "Nom manquant", cls: "bg-payskool-orange/10 text-payskool-orange" },
-  "invalid-class": { label: "Classe invalide", cls: "bg-payskool-orange/10 text-payskool-orange" },
+  "missing-name": { label: "Nom manquant", cls: "bg-payskool-brick/10 text-payskool-brick" },
+  "invalid-class": { label: "Classe invalide", cls: "bg-payskool-brick/10 text-payskool-brick" },
   "bad-amount": { label: "Montant invalide", cls: "bg-destructive/10 text-destructive" },
 };
 
@@ -72,7 +72,7 @@ export function StepPreview({
           value={String(report.duplicates)}
         />
         <SummaryChip
-          tone={hasErrors ? "orange" : "slate"}
+          tone={hasErrors ? "brick" : "slate"}
           icon={hasErrors ? <AlertTriangle className="size-4" /> : <X className="size-4" />}
           label="Lignes en erreur"
           value={String(report.errors)}
@@ -164,7 +164,7 @@ export function StepPreview({
             <ArrowLeft className="size-4" /> Mappage
           </Button>
           {hasErrors && !ignoreErrors && (
-            <p className="max-w-48 rounded-lg bg-payskool-orange/10 px-3 py-1.5 text-[11px] font-medium text-payskool-orange">
+            <p className="max-w-48 rounded-lg bg-payskool-brick/10 px-3 py-1.5 text-[11px] font-medium text-payskool-brick">
               L’import sera annulé tant que des erreurs subsistent.
             </p>
           )}
@@ -183,7 +183,7 @@ function SummaryChip({
   label,
   value,
 }: {
-  tone: "emerald" | "blue" | "orange" | "slate";
+  tone: "emerald" | "blue" | "brick" | "slate";
   icon: React.ReactNode;
   label: string;
   value: string;
@@ -191,7 +191,7 @@ function SummaryChip({
   const tones = {
     emerald: "bg-payskool-emerald/10 text-payskool-emerald",
     blue: "bg-blue-100 text-blue-700",
-    orange: "bg-payskool-orange/10 text-payskool-orange",
+    brick: "bg-payskool-brick/10 text-payskool-brick",
     slate: "bg-secondary text-muted-foreground",
   };
   return (

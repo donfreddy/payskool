@@ -6,6 +6,7 @@ const P_PATH = 'M138 108H264A110 110 0 0 1 264 328H210V404H138Z'
 const CHECK_PATH = 'M204 222L238 254L298 186'
 
 const NAVY = '#0F172A'
+// The mark keeps emerald-600 on purpose: brighter than the UI token (#047857) on the navy tile.
 const EMERALD = '#059669'
 const WHITE = '#FFFFFF'
 

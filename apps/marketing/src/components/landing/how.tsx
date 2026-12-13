@@ -44,7 +44,7 @@ export function How() {
         </ol>
 
         <p className="mt-14 flex max-w-2xl gap-3 rounded-2xl bg-payskool-bg px-5 py-4 text-[16px] leading-relaxed text-payskool-navy/80">
-          <Smartphone className="mt-1 h-5 w-5 shrink-0 text-emerald-700" aria-hidden="true" />
+          <Smartphone className="mt-1 h-5 w-5 shrink-0 text-payskool-emerald" aria-hidden="true" />
           {t("soon")}
         </p>
       </div>

@@ -33,13 +33,13 @@ export function StepDone({
       <section
         className={cn(
           "overflow-hidden rounded-xl border bg-card shadow-sm",
-          aborted ? "border-payskool-orange/40" : "border-border",
+          aborted ? "border-payskool-brick/40" : "border-border",
         )}
       >
         <div
           className={cn(
             "px-6 py-5 text-white",
-            aborted ? "bg-payskool-orange" : "bg-payskool-navy",
+            aborted ? "bg-payskool-brick" : "bg-payskool-navy",
           )}
         >
           <div className="flex items-center gap-3">
@@ -68,7 +68,7 @@ export function StepDone({
         <div className="grid grid-cols-3 divide-x divide-border border-b border-border">
           <Stat label="Créés" value={String(created)} tone={aborted ? "muted" : "emerald"} />
           <Stat label="Ignorés" value={String(skipped)} tone="slate" />
-          <Stat label="Matricules générés" value={String(generatedMatricules)} tone="orange" />
+          <Stat label="Matricules générés" value={String(generatedMatricules)} tone="amber" />
         </div>
 
         <div className="px-6 py-4">
@@ -128,10 +128,10 @@ export function StepDone({
   );
 }
 
-function Stat({ label, value, tone }: { label: string; value: string; tone: "emerald" | "orange" | "slate" | "muted" }) {
+function Stat({ label, value, tone }: { label: string; value: string; tone: "emerald" | "amber" | "slate" | "muted" }) {
   const tones = {
     emerald: "text-payskool-emerald",
-    orange: "text-payskool-orange",
+    amber: "text-payskool-amber",
     slate: "text-foreground",
     muted: "text-muted-foreground",
   };

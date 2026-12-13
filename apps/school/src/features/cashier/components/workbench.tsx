@@ -89,7 +89,7 @@ export function Workbench({
               Réglé : <span className="font-semibold text-white">{formatCFA(balance.paid)}</span>
             </p>
             {balance.arrears > 0 && (
-              <p className="mt-0.5 text-payskool-orange">dont arriéré {formatCFA(balance.arrears)}</p>
+              <p className="mt-0.5 text-payskool-brick">dont arriéré {formatCFA(balance.arrears)}</p>
             )}
           </div>
         </div>
@@ -115,7 +115,7 @@ export function Workbench({
             ))}
           </div>
           {student.previousBalance < 0 && (
-            <p className="mt-3 rounded-lg bg-payskool-orange/10 px-3 py-2 text-xs font-medium text-payskool-orange">
+            <p className="mt-3 rounded-lg bg-payskool-brick/10 px-3 py-2 text-xs font-medium text-payskool-brick">
               Arriéré reporté de {previousAcademicYear(student.academicYear)} : {formatCFA(-student.previousBalance)} — intégré au solde dû.
             </p>
           )}

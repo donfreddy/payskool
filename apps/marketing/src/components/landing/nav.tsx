@@ -19,7 +19,7 @@ const links = [
 ] as const;
 
 const cta =
-  "items-center justify-center gap-2 bg-emerald-700 font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2 focus-visible:outline-none";
+  "items-center justify-center gap-2 bg-payskool-emerald font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none";
 
 export function Nav() {
   const t = useTranslations("nav");
@@ -44,7 +44,7 @@ export function Nav() {
         <Link
           href="/"
           aria-label={t("home")}
-          className="rounded-md focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+          className="rounded-md focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none"
         >
           <Logo />
         </Link>

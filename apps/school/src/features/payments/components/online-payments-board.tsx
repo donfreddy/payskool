@@ -249,7 +249,7 @@ export function OnlinePaymentsBoard({ schoolId }: { schoolId: string }) {
         </div>
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border bg-muted/30 px-5 py-3">
           <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
-            <Sparkles className="size-3.5 text-payskool-orange" />
+            <Sparkles className="size-3.5 text-payskool-amber" />
             Les fonds Mobile Money sont crédités sur le compte marchand de l’école ·{" "}
             <a
               href={`/${schoolId}/settings/payment-providers`}

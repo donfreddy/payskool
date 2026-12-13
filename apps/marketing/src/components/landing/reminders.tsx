@@ -26,7 +26,7 @@ export function Reminders() {
 
         <div className="mt-14 rounded-2xl bg-white p-6 ring-1 ring-payskool-border sm:p-8">
           <h3 className="flex items-center gap-2 text-[17px] font-bold text-payskool-navy">
-            <ShieldCheck className="h-5 w-5 text-emerald-700" aria-hidden="true" />
+            <ShieldCheck className="h-5 w-5 text-payskool-emerald" aria-hidden="true" />
             {t("rulesTitle")}
           </h3>
           <ul className="mt-4 grid gap-x-10 gap-y-3 sm:grid-cols-2">

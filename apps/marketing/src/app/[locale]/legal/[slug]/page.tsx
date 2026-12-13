@@ -69,7 +69,7 @@ function Rich({ text, todo }: { text: string; todo: string }): ReactNode {
         <a
           key={index}
           href={`mailto:${part}`}
-          className="font-medium text-emerald-700 underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
+          className="font-medium text-payskool-emerald underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
         >
           {part}
         </a>

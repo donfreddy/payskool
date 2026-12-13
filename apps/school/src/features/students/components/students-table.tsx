@@ -10,7 +10,7 @@ import { formatCFA } from "@/lib/format";
 
 function dotTone(amount: number, paid: number, dueDate: string) {
   if (paid >= amount) return "bg-payskool-emerald";
-  if (isInstallmentOverdue(dueDate, paid, amount)) return "bg-payskool-orange";
+  if (isInstallmentOverdue(dueDate, paid, amount)) return "bg-payskool-brick";
   if (paid > 0) return "bg-blue-500";
   return "bg-slate-300";
 }

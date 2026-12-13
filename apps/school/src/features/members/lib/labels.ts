@@ -11,7 +11,7 @@ export const ROLE_LABELS: Record<MemberRole, string> = {
 export const ROLE_TONES: Record<MemberRole, string> = {
   OWNER: "bg-payskool-navy text-white",
   SCHOOL_ADMIN: "bg-violet-100 text-violet-700",
-  CASHIER: "bg-payskool-orange/10 text-payskool-orange",
+  CASHIER: "bg-payskool-amber/10 text-payskool-amber",
   ACCOUNTANT: "bg-amber-100 text-amber-700",
 };
 
@@ -24,7 +24,7 @@ export const STATUS_LABELS: Record<MemberStatus, string> = {
 export const STATUS_TONES: Record<MemberStatus, string> = {
   ACTIVE: "bg-payskool-emerald/10 text-payskool-emerald",
   INVITED: "bg-amber-100 text-amber-700",
-  SUSPENDED: "bg-red-100 text-red-700",
+  SUSPENDED: "bg-payskool-brick/10 text-payskool-brick",
 };
 
 const DAY = 24 * 3600 * 1000;

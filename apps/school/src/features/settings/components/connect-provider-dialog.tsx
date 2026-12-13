@@ -296,10 +296,10 @@ export function ConnectProviderDialog({
                     placeholder="••••••"
                     className={cn(
                       "h-12 rounded-lg text-center font-mono text-xl tracking-[0.5em]",
-                      otpError && "border-red-500 ring-1 ring-red-500",
+                      otpError && "border-payskool-brick ring-1 ring-payskool-brick",
                     )}
                   />
-                  {otpError && <p className="text-[11px] font-medium text-red-500">Code incorrect, réessayez.</p>}
+                  {otpError && <p className="text-[11px] font-medium text-payskool-brick">Code incorrect, réessayez.</p>}
                   {resent && <p className="text-[11px] font-medium text-payskool-emerald">Code renvoyé par SMS.</p>}
                   <button
                     type="button"

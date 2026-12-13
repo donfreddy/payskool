@@ -20,7 +20,7 @@ import { formatCFA, formatCompactCFA } from "@/lib/format";
 const BAR_TONES: Record<string, string> = {
   CASH: "bg-payskool-navy",
   CHEQUE: "bg-violet-500",
-  ORANGE_MONEY: "bg-payskool-orange",
+  ORANGE_MONEY: "bg-momo-orange",
   MTN_MOMO: "bg-amber-400",
   WAVE: "bg-cyan-500",
 };
@@ -28,7 +28,7 @@ const BAR_TONES: Record<string, string> = {
 function recoveryTone(rate: number) {
   if (rate >= 75) return "bg-payskool-emerald";
   if (rate >= 50) return "bg-amber-400";
-  return "bg-payskool-orange";
+  return "bg-payskool-brick";
 }
 
 export function CollectionBoard({
@@ -92,7 +92,7 @@ export function CollectionBoard({
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 px-6 py-3 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5">
-            <Megaphone className="size-3.5 text-payskool-orange" /> Trimestre 2 en cours (échéance 15 nov. – 25 nov.)
+            <Megaphone className="size-3.5 text-payskool-amber" /> Trimestre 2 en cours (échéance 15 nov. – 25 nov.)
           </span>
           <span className="flex items-center gap-1.5">
             <Users className="size-3.5" /> Recouvrement calculé sur les soldes réels des élèves
@@ -144,7 +144,7 @@ export function CollectionBoard({
 
         <section className="rounded-xl border border-border bg-card p-5 shadow-sm">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-            <CalendarClock className="size-4 text-payskool-orange" /> À venir
+            <CalendarClock className="size-4 text-payskool-amber" /> À venir
           </h2>
           <p className="mt-1 text-xs text-muted-foreground">
             Tranche 3 du 2ème trimestre — échéance <span className="font-medium">févr. 2027</span>, montant attendu
@@ -205,14 +205,14 @@ export function CollectionBoard({
                       <span className="h-1.5 w-20 overflow-hidden rounded-full bg-secondary">
                         <span className={cn("block h-full rounded-full", recoveryTone(s.recovery))} style={{ width: `${s.recovery}%` }} />
                       </span>
-                      <span className={cn("font-mono text-xs font-bold", s.recovery >= 75 ? "text-payskool-emerald" : "text-payskool-orange")}>
+                      <span className={cn("font-mono text-xs font-bold", s.recovery >= 75 ? "text-payskool-emerald" : "text-payskool-amber")}>
                         {s.recovery} %
                       </span>
                     </span>
                   </td>
                   <td className="whitespace-nowrap px-5 py-3 text-center">
                     {s.overdue > 0 ? (
-                      <span className="rounded-md bg-payskool-orange/10 px-2 py-1 font-mono text-xs font-semibold text-payskool-orange">
+                      <span className="rounded-md bg-payskool-brick/10 px-2 py-1 font-mono text-xs font-semibold text-payskool-brick">
                         {s.overdue}
                       </span>
                     ) : (

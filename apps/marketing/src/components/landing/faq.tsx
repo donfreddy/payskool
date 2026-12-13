@@ -25,7 +25,7 @@ export function Faq() {
             {t("more")}{" "}
             <a
               href={whatsappUrl(wa("question"))}
-              className="font-semibold text-emerald-700 underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
+              className="font-semibold text-payskool-emerald underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
             >
               {t("contact")}
             </a>

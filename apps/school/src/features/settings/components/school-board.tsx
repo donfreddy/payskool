@@ -79,7 +79,7 @@ export function SchoolBoard({ schoolId }: { schoolId: string }) {
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 px-6 py-3 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5">
-            <CalendarRange className="size-3.5 text-payskool-orange" /> Année académique {school.academicYear}
+            <CalendarRange className="size-3.5 text-payskool-amber" /> Année académique {school.academicYear}
           </span>
           <span className="flex items-center gap-1.5">
             <Check className="size-3.5 text-payskool-emerald" /> Paiement en ligne activé (fournisseur d’encaissement)
@@ -141,7 +141,7 @@ export function SchoolBoard({ schoolId }: { schoolId: string }) {
         <aside className="flex flex-col gap-5">
           <section className="rounded-xl border border-border bg-card p-5 shadow-sm">
             <h2 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-              <CalendarRange className="size-4 text-payskool-orange" /> Année académique
+              <CalendarRange className="size-4 text-payskool-amber" /> Année académique
             </h2>
             <p className="mt-3 font-mono text-2xl font-bold text-foreground">{school.academicYear}</p>
             <p className="mt-2 text-xs leading-relaxed text-muted-foreground">

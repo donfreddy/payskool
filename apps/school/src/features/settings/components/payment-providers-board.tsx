@@ -128,7 +128,7 @@ export function PaymentProvidersBoard({ schoolId }: { schoolId: string }) {
             <Smartphone className="size-3.5 text-payskool-emerald" /> Les parents règlent via un lien de paiement ou le QR du reçu.
           </span>
           <span className="flex items-center gap-1.5">
-            <ArrowLeftRight className="size-3.5 text-payskool-orange" /> {connection?.providerName ?? "Le fournisseur"} transfère les fonds vers BICEC •••• 0142.
+            <ArrowLeftRight className="size-3.5 text-payskool-amber" /> {connection?.providerName ?? "Le fournisseur"} transfère les fonds vers BICEC •••• 0142.
           </span>
         </div>
       </section>

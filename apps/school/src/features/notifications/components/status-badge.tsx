@@ -14,7 +14,7 @@ const config: Record<NotificationStatus, { icon: LucideIcon; tone: string }> = {
   SENT: { icon: Clock3, tone: "bg-secondary text-muted-foreground" },
   DELIVERED: { icon: CheckCheck, tone: "bg-cyan-100 text-cyan-700" },
   READ: { icon: CircleCheck, tone: "bg-payskool-emerald/10 text-payskool-emerald" },
-  FAILED: { icon: TriangleAlert, tone: "bg-red-100 text-red-700" },
+  FAILED: { icon: TriangleAlert, tone: "bg-payskool-brick/10 text-payskool-brick" },
 };
 
 export function StatusBadge({ status, className }: { status: NotificationStatus; className?: string }) {

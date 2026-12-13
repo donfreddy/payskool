@@ -117,7 +117,7 @@ export function BillingBoard({ schoolId }: { schoolId: string }) {
             <ReceiptText className="size-3.5 text-payskool-emerald" /> Facture envoyée chaque début de mois, prélèvement automatique.
           </span>
           <span className="flex items-center gap-1.5">
-            <Sparkles className="size-3.5 text-payskool-orange" />
+            <Sparkles className="size-3.5 text-payskool-amber" />
             {subscription.status === "TRIAL"
               ? `Période d’essai gratuite de 30 jours, jusqu'au ${renewalLabel}.`
               : `Prochaine échéance : ${renewalLabel}.`}

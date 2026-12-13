@@ -17,7 +17,7 @@ export interface StatCardProps extends React.HTMLAttributes<HTMLDivElement> {
 const variantStyles = {
   default: 'border-payskool-border',
   success: 'border-l-4 border-l-payskool-emerald',
-  warning: 'border-l-4 border-l-payskool-orange',
+  warning: 'border-l-4 border-l-payskool-amber',
   danger:  'border-l-4 border-l-destructive',
 }
 
@@ -43,7 +43,7 @@ const StatCard = React.forwardRef<HTMLDivElement, StatCardProps>(
                 <p
                   className={cn(
                     'mt-1 text-xs font-medium',
-                    isPositive ? 'text-payskool-emerald' : 'text-payskool-orange',
+                    isPositive ? 'text-payskool-emerald' : 'text-payskool-brick',
                   )}
                 >
                   {isPositive ? '↑' : '↓'} {Math.abs(trend.value)}%

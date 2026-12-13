@@ -112,7 +112,7 @@ export function ChangePlanDialog({ current, preselect, onConfirm, onDone, onClos
                   <span className="block text-sm font-semibold text-foreground">
                     {p.name}
                     {p.highlighted && (
-                      <span className="ml-2 rounded bg-payskool-orange/10 px-1.5 py-0.5 text-[10px] font-semibold text-payskool-orange">
+                      <span className="ml-2 rounded bg-payskool-amber/10 px-1.5 py-0.5 text-[10px] font-semibold text-payskool-amber">
                         {p.badge}
                       </span>
                     )}

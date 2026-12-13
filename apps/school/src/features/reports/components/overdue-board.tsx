@@ -26,16 +26,16 @@ import {
 } from "@/features/reports/lib/statistics";
 import { formatCFA, formatShortDate } from "@/lib/format";
 
-const BUCKET_TONES: Record<string, { dot: string; band: string }> = {
-  "0-7": { dot: "bg-amber-400", band: "bg-amber-100 text-amber-700" },
-  "8-30": { dot: "bg-payskool-orange", band: "bg-payskool-orange/10 text-payskool-orange" },
-  "30+": { dot: "bg-red-500", band: "bg-red-100 text-red-700" },
+const BUCKET_TONES: Record<string, { dot: string; label: string }> = {
+  "0-7": { dot: "bg-amber-400", label: "text-amber-700" },
+  "8-30": { dot: "bg-payskool-brick/60", label: "text-payskool-brick" },
+  "30+": { dot: "bg-payskool-brick", label: "text-payskool-brick" },
 };
 
 function lateTone(days: number) {
   if (days < 8) return "bg-amber-100 text-amber-700";
-  if (days < 31) return "bg-payskool-orange/10 text-payskool-orange";
-  return "bg-red-100 text-red-700";
+  if (days < 31) return "bg-payskool-brick/10 text-payskool-brick";
+  return "bg-payskool-brick text-white";
 }
 
 export function OverdueBoard({
@@ -130,7 +130,7 @@ export function OverdueBoard({
         </div>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 px-6 py-3 text-xs text-muted-foreground">
           <span className="flex items-center gap-1.5">
-            <PhoneOutgoing className="size-3.5 text-payskool-orange" />
+            <PhoneOutgoing className="size-3.5 text-payskool-amber" />
             Rappel automatique aux parents le lundi (règle de relance #1)
           </span>
           <span className="flex items-center gap-1.5">
@@ -144,7 +144,7 @@ export function OverdueBoard({
         {buckets.map((b) => (
           <article key={b.key} className="rounded-xl border border-border bg-card p-4 shadow-sm">
             <div className="flex items-center justify-between gap-2">
-              <span className={cn("flex items-center gap-1.5 text-xs font-semibold", BUCKET_TONES[b.key]!.band.split(" ")[1])}>
+              <span className={cn("flex items-center gap-1.5 text-xs font-semibold", BUCKET_TONES[b.key]!.label)}>
                 <span className={cn("size-2 rounded-full", BUCKET_TONES[b.key]!.dot)} />
                 {b.label}
               </span>
@@ -241,7 +241,7 @@ export function OverdueBoard({
                         </span>
                       </span>
                     </td>
-                    <td className="whitespace-nowrap px-4 py-3 text-right font-mono font-bold text-payskool-orange">
+                    <td className="whitespace-nowrap px-4 py-3 text-right font-mono font-bold text-payskool-brick">
                       {formatCFA(o.remaining)}
                     </td>
                     <td className="whitespace-nowrap px-4 py-3">
@@ -280,7 +280,7 @@ export function OverdueBoard({
       </section>
 
       <section className="flex items-start gap-2 rounded-xl border border-border bg-card px-5 py-4 text-xs text-muted-foreground shadow-sm">
-        <Megaphone className="mt-0.5 size-4 shrink-0 text-payskool-orange" />
+        <Megaphone className="mt-0.5 size-4 shrink-0 text-payskool-amber" />
         <p>
           La campagne utilise les <span className="font-medium text-foreground">règles de relance</span> configurées :
           SMS WhatsApp automatique, puis appel du secrétariat après 30 jours. Les envois simulés ici n’écrivent pas dans

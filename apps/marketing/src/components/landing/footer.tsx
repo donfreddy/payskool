@@ -43,7 +43,7 @@ export function Footer() {
           <p className="mt-3 max-w-xs text-[15px] leading-relaxed text-payskool-navy/70">{t("tagline")}</p>
           <a
             href={whatsappUrl(wa("question"))}
-            className="mt-4 inline-block font-semibold text-emerald-700 underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
+            className="mt-4 inline-block font-semibold text-payskool-emerald underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
           >
             {t("contact")}
           </a>
