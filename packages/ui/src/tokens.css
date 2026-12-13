@@ -1,0 +1,25 @@
+/*
+ * Payskool brand tokens: the single source of truth for every app.
+ * Next.js apps get them through @payskool/ui/global.css; the parent PWA imports this file directly.
+ * Never redefine these colors in an app: add or change them here.
+ */
+@theme {
+  /* Brand */
+  --color-payskool-navy: #0f172a; /* slate-900 */
+  --color-payskool-emerald: #059669;
+
+  /* Status and accents */
+  --color-payskool-orange: #ea580c;
+  --color-payskool-amber: #d97706;
+
+  /* Neutrals: slate only */
+  --color-payskool-bg: #f8fafc; /* slate-50 */
+  --color-payskool-surface: #ffffff;
+  --color-payskool-muted: #64748b; /* slate-500 */
+  --color-payskool-border: #e2e8f0; /* slate-200 */
+
+  /* Mobile Money providers: provider logos and badges only, never for status */
+  --color-momo-orange: #ff6600;
+  --color-momo-mtn: #ffcc00;
+  --color-momo-wave: #1dc9ce;
+}

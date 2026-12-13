@@ -41,7 +41,7 @@ function AppContent() {
             {/* Greeting */}
             <div className="px-4 pt-2 pb-0">
               <p className="text-sm font-medium text-slate-500">
-                Bonjour, <span className="font-bold text-slate-navy">{parentProfile.name.split(' ')[0]} 👋</span>
+                Bonjour, <span className="font-bold text-payskool-navy">{parentProfile.name.split(' ')[0]} 👋</span>
               </p>
             </div>
 
@@ -57,10 +57,10 @@ function AppContent() {
             {/* Receipts preview with "See all" link */}
             <div className="px-4 py-4 mb-6">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-bold text-slate-navy">Derniers reçus</h2>
+                <h2 className="text-lg font-bold text-payskool-navy">Derniers reçus</h2>
                 <button 
                   onClick={() => setActiveTab('receipts')}
-                  className="flex items-center gap-1 text-xs font-bold text-emeraude hover:bg-emeraude/10 px-2 py-1.5 rounded-lg transition-colors"
+                  className="flex items-center gap-1 text-xs font-bold text-payskool-emerald hover:bg-payskool-emerald/10 px-2 py-1.5 rounded-lg transition-colors"
                 >
                   Voir tout <ArrowRight className="w-3.5 h-3.5" />
                 </button>
@@ -101,25 +101,25 @@ function AppContent() {
                       className={clsx(
                         "w-full flex items-center justify-between gap-4 p-4 rounded-2xl border text-left transition-all active:scale-[0.98]",
                         isActive 
-                          ? "bg-emeraude/5 border-emeraude" 
+                          ? "bg-payskool-emerald/5 border-payskool-emerald" 
                           : "bg-white border-slate-200 hover:border-slate-300"
                       )}
                     >
                       <div className="flex items-center gap-4">
                         <div className={clsx(
                           "w-12 h-12 rounded-xl flex items-center justify-center text-sm font-bold shrink-0",
-                          isActive ? "bg-emeraude text-white" : "bg-slate-100 text-slate-600"
+                          isActive ? "bg-payskool-emerald text-white" : "bg-slate-100 text-slate-600"
                         )}>
                           {child.initials}
                         </div>
                         <div>
-                          <span className="block text-sm font-bold text-slate-navy">{child.name}</span>
+                          <span className="block text-sm font-bold text-payskool-navy">{child.name}</span>
                           <span className="block text-xs font-medium text-slate-500 mt-0.5">Classe : {child.grade} · Année {child.school.academicYear}</span>
                           <span className="block text-sm font-extrabold text-slate-800 mt-1">{child.totalRemaining.toLocaleString('fr-FR')} FCFA</span>
                         </div>
                       </div>
                       {isActive && (
-                        <div className="w-6 h-6 rounded-full bg-emeraude flex items-center justify-center shadow-sm">
+                        <div className="w-6 h-6 rounded-full bg-payskool-emerald flex items-center justify-center shadow-sm">
                           <Check className="w-4 h-4 text-white" strokeWidth={3} />
                         </div>
                       )}

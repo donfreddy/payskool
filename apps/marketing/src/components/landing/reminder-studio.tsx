@@ -34,7 +34,7 @@ const BEFORE = MOMENTS.filter((moment) => moment.kind === "before");
 const AFTER = MOMENTS.filter((moment) => moment.kind === "after");
 
 const chip =
-  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700 peer-focus-visible:ring-offset-2 border-encre/15 bg-white text-encre/75 hover:border-encre/35 peer-checked:border-emerald-700 peer-checked:bg-emerald-700 peer-checked:text-white";
+  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700 peer-focus-visible:ring-offset-2 border-payskool-navy/15 bg-white text-payskool-navy/75 hover:border-payskool-navy/35 peer-checked:border-emerald-700 peer-checked:bg-emerald-700 peer-checked:text-white";
 
 /**
  * The reminder settings of the school app, reduced to what a promoter needs
@@ -123,11 +123,11 @@ export function ReminderStudio() {
 
   return (
     <div className="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12">
-      <div className="rounded-2xl border border-fil bg-white p-5 sm:p-7">
-        <h3 className="text-[17px] font-bold text-encre">{t("whenLabel")}</h3>
+      <div className="rounded-2xl border border-payskool-border bg-white p-5 sm:p-7">
+        <h3 className="text-[17px] font-bold text-payskool-navy">{t("whenLabel")}</h3>
 
         <fieldset className="mt-4">
-          <legend className="text-[13px] font-medium text-encre/65">{t("beforeGroup")}</legend>
+          <legend className="text-[13px] font-medium text-payskool-navy/65">{t("beforeGroup")}</legend>
           <div className="mt-2 flex flex-wrap gap-2">
             {[null, ...BEFORE].map((moment) => (
               <label key={moment?.id ?? "none"}>
@@ -148,7 +148,7 @@ export function ReminderStudio() {
         </fieldset>
 
         <fieldset className="mt-4">
-          <legend className="text-[13px] font-medium text-encre/65">{t("afterGroup")}</legend>
+          <legend className="text-[13px] font-medium text-payskool-navy/65">{t("afterGroup")}</legend>
           <div className="mt-2 flex flex-wrap gap-2">
             {AFTER.map((moment) => (
               <label key={moment.id}>
@@ -168,8 +168,8 @@ export function ReminderStudio() {
         </fieldset>
 
         <fieldset className="mt-8">
-          <legend className="text-[17px] font-bold text-encre">{t("messageLabel")}</legend>
-          <div className="mt-4 grid grid-cols-2 gap-1 rounded-xl bg-craie p-1 ring-1 ring-fil ring-inset">
+          <legend className="text-[17px] font-bold text-payskool-navy">{t("messageLabel")}</legend>
+          <div className="mt-4 grid grid-cols-2 gap-1 rounded-xl bg-payskool-bg p-1 ring-1 ring-payskool-border ring-inset">
             {kinds.map((item) => (
               <label key={item.kind}>
                 <input
@@ -179,7 +179,7 @@ export function ReminderStudio() {
                   checked={kind === item.kind}
                   onChange={() => setKind(item.kind)}
                 />
-                <span className="flex min-h-10 cursor-pointer items-center justify-center rounded-lg px-2 text-center text-[13px] font-semibold text-encre/70 peer-checked:bg-white peer-checked:text-encre peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700">
+                <span className="flex min-h-10 cursor-pointer items-center justify-center rounded-lg px-2 text-center text-[13px] font-semibold text-payskool-navy/70 peer-checked:bg-white peer-checked:text-payskool-navy peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-emerald-700">
                   {item.tab}
                 </span>
               </label>
@@ -200,17 +200,17 @@ export function ReminderStudio() {
             maxLength={MAX_TEMPLATE_LENGTH}
             rows={5}
             spellCheck={false}
-            className="mt-3 w-full resize-y rounded-xl border border-encre/20 bg-white px-4 py-3 text-[15px] leading-relaxed text-encre focus-visible:border-emerald-700 focus-visible:ring-2 focus-visible:ring-emerald-700/25 focus-visible:outline-none"
+            className="mt-3 w-full resize-y rounded-xl border border-payskool-navy/20 bg-white px-4 py-3 text-[15px] leading-relaxed text-payskool-navy focus-visible:border-emerald-700 focus-visible:ring-2 focus-visible:ring-emerald-700/25 focus-visible:outline-none"
           />
 
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            <span className="text-[13px] font-medium text-encre/65">{t("insert")}</span>
+            <span className="text-[13px] font-medium text-payskool-navy/65">{t("insert")}</span>
             {tokens.map(({ token, label }) => (
               <button
                 key={token}
                 type="button"
                 onClick={() => insert(token)}
-                className="inline-flex min-h-9 items-center gap-1 rounded-lg bg-craie px-2.5 text-[13px] font-medium text-encre ring-1 ring-fil ring-inset hover:ring-encre/30 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                className="inline-flex min-h-9 items-center gap-1 rounded-lg bg-payskool-bg px-2.5 text-[13px] font-medium text-payskool-navy ring-1 ring-payskool-border ring-inset hover:ring-payskool-navy/30 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
               >
                 <Plus className="h-3.5 w-3.5 text-emerald-700" aria-hidden="true" />
                 {label}
@@ -220,7 +220,7 @@ export function ReminderStudio() {
               <button
                 type="button"
                 onClick={() => edit(defaults[kind], defaults[kind].length)}
-                className="ml-auto inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-[13px] font-medium text-encre/70 hover:text-encre focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                className="ml-auto inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-[13px] font-medium text-payskool-navy/70 hover:text-payskool-navy focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 {t("reset")}
@@ -231,22 +231,22 @@ export function ReminderStudio() {
 
         {/* Small screens: the phone is far below, so the message is echoed here.
             Wide screens: kept for screen readers, since the phone is decorative. */}
-        <div className="mt-6 rounded-xl bg-craie p-4 lg:sr-only">
-          <p className="text-[12px] font-medium text-encre/65">{t("previewLabel")}</p>
-          <p className="mt-2 rounded-2xl rounded-bl-md bg-white px-3 py-2 text-[14px] leading-snug break-words text-encre ring-1 ring-fil ring-inset">
+        <div className="mt-6 rounded-xl bg-payskool-bg p-4 lg:sr-only">
+          <p className="text-[12px] font-medium text-payskool-navy/65">{t("previewLabel")}</p>
+          <p className="mt-2 rounded-2xl rounded-bl-md bg-white px-3 py-2 text-[14px] leading-snug break-words text-payskool-navy ring-1 ring-payskool-border ring-inset">
             {displaySms(current)}
           </p>
         </div>
 
         <div aria-live="polite" className="mt-4 space-y-2 text-[14px] leading-relaxed">
-          <p className="font-semibold text-encre">
+          <p className="font-semibold text-payskool-navy">
             {t("count", { length: count.length, segments: count.segments })}
           </p>
           {count.segments > 0 && (
-            <p className="text-encre/70">{t("room", { room: roomLeft(count) })}</p>
+            <p className="text-payskool-navy/70">{t("room", { room: roomLeft(count) })}</p>
           )}
           {count.encoding === "UCS-2" && (
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-lg bg-ambre/10 px-3 py-2 text-amber-900">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-lg bg-payskool-amber/10 px-3 py-2 text-amber-900">
               <p className="flex gap-2">
                 <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>
@@ -258,7 +258,7 @@ export function ReminderStudio() {
                 <button
                   type="button"
                   onClick={() => edit(gsmFallback(templates[kind]))}
-                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-semibold text-encre ring-1 ring-amber-900/20 hover:ring-amber-900/40 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
+                  className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-white px-3 text-[13px] font-semibold text-payskool-navy ring-1 ring-amber-900/20 hover:ring-amber-900/40 focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:outline-none"
                 >
                   <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
                   {t("ucsFix", {
@@ -269,7 +269,7 @@ export function ReminderStudio() {
             </div>
           )}
           {emptyKinds.length > 0 && (
-            <p className="flex gap-2 rounded-lg bg-ambre/10 px-3 py-2 text-amber-900">
+            <p className="flex gap-2 rounded-lg bg-payskool-amber/10 px-3 py-2 text-amber-900">
               <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
               {t("empty")}
             </p>
@@ -283,7 +283,7 @@ export function ReminderStudio() {
             <SmsHeader sender={t("sender")} />
             <div className="mt-4 max-h-[19rem] space-y-4 overflow-y-auto pr-1 sm:max-h-[26rem]">
               {plan.length === 0 ? (
-                <p className="py-10 text-center text-[12px] text-encre/60">{t("none")}</p>
+                <p className="py-10 text-center text-[12px] text-payskool-navy/60">{t("none")}</p>
               ) : (
                 plan.map((moment) => (
                   <SmsBubble
@@ -301,10 +301,10 @@ export function ReminderStudio() {
             </div>
           </div>
         </PhoneFrame>
-        <p className="mx-auto mt-5 max-w-sm text-center text-[14px] leading-relaxed text-encre/75">
+        <p className="mx-auto mt-5 max-w-sm text-center text-[14px] leading-relaxed text-payskool-navy/75">
           {plan.length === 0 ? t("none") : t("total", { sms: planSms })}
         </p>
-        <p className="mx-auto mt-1 max-w-sm text-center text-[13px] text-encre/60">
+        <p className="mx-auto mt-1 max-w-sm text-center text-[13px] text-payskool-navy/60">
           {t("example", { date: dueDate })}
         </p>
       </div>

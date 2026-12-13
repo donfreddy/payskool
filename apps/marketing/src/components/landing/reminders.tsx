@@ -18,14 +18,14 @@ export function Reminders() {
         <h2 id="reminders-title" className={`${sectionTitle} max-w-3xl`}>
           {t("title")}
         </h2>
-        <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-encre/75">{t("intro")}</p>
+        <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-payskool-navy/75">{t("intro")}</p>
 
         <div className="mt-12">
           <ReminderStudio />
         </div>
 
-        <div className="mt-14 rounded-2xl bg-white p-6 ring-1 ring-fil sm:p-8">
-          <h3 className="flex items-center gap-2 text-[17px] font-bold text-encre">
+        <div className="mt-14 rounded-2xl bg-white p-6 ring-1 ring-payskool-border sm:p-8">
+          <h3 className="flex items-center gap-2 text-[17px] font-bold text-payskool-navy">
             <ShieldCheck className="h-5 w-5 text-emerald-700" aria-hidden="true" />
             {t("rulesTitle")}
           </h3>
@@ -33,7 +33,7 @@ export function Reminders() {
             {rules.map((rule) => (
               <li
                 key={rule}
-                className="border-l-2 border-emeraude/40 pl-3 leading-relaxed text-encre/80"
+                className="border-l-2 border-payskool-emerald/40 pl-3 leading-relaxed text-payskool-navy/80"
               >
                 {rule}
               </li>

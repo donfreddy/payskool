@@ -45,7 +45,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
         {/* Header (Only for form) */}
         {step === 'form' && (
           <div className="px-6 pt-6 pb-4 flex items-center justify-between border-b border-slate-100 shrink-0">
-            <h2 className="text-xl font-extrabold text-slate-navy">Paiement</h2>
+            <h2 className="text-xl font-extrabold text-payskool-navy">Paiement</h2>
             <button 
               onClick={onClose}
               className="p-2 -mr-2 text-slate-400 hover:bg-slate-50 rounded-full transition-colors"
@@ -64,7 +64,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 <span className="block text-sm font-bold text-slate-500 mb-1">
                   {installmentTitle ?? 'Montant à régler'}
                 </span>
-                <span className="block text-4xl font-extrabold text-slate-navy tracking-tighter">
+                <span className="block text-4xl font-extrabold text-payskool-navy tracking-tighter">
                   {amount.toLocaleString('fr-FR')} <span className="text-lg text-slate-400 font-bold">FCFA</span>
                 </span>
               </div>
@@ -118,14 +118,14 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="w-full bg-slate-50 border border-slate-200 rounded-2xl py-4 pl-12 pr-4 text-lg font-bold text-slate-navy focus:outline-none focus:border-emeraude focus:ring-4 focus:ring-emeraude/10 transition-all"
+                      className="w-full bg-slate-50 border border-slate-200 rounded-2xl py-4 pl-12 pr-4 text-lg font-bold text-payskool-navy focus:outline-none focus:border-payskool-emerald focus:ring-4 focus:ring-payskool-emerald/10 transition-all"
                     />
                   </div>
                 </div>
 
                 <button 
                   onClick={handlePay}
-                  className="w-full bg-emeraude text-white font-bold h-[56px] rounded-2xl shadow-[0_8px_20px_rgba(5,150,105,0.3)] active:scale-[0.98] transition-transform text-lg"
+                  className="w-full bg-payskool-emerald text-white font-bold h-[56px] rounded-2xl shadow-[0_8px_20px_rgba(5,150,105,0.3)] active:scale-[0.98] transition-transform text-lg"
                 >
                   Confirmer le paiement
                 </button>
@@ -138,15 +138,15 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
             <div className="p-8 pb-safe flex flex-col items-center justify-center min-h-[400px] animate-in fade-in zoom-in-95 duration-500">
               <div className="relative mb-8">
                 {/* Pulsing rings */}
-                <div className="absolute inset-0 bg-emeraude/20 rounded-full animate-ping"></div>
-                <div className="absolute inset-2 bg-emeraude/40 rounded-full animate-pulse"></div>
+                <div className="absolute inset-0 bg-payskool-emerald/20 rounded-full animate-ping"></div>
+                <div className="absolute inset-2 bg-payskool-emerald/40 rounded-full animate-pulse"></div>
                 
-                <div className="relative w-24 h-24 bg-emeraude rounded-full flex items-center justify-center shadow-lg">
+                <div className="relative w-24 h-24 bg-payskool-emerald rounded-full flex items-center justify-center shadow-lg">
                   <Smartphone className="w-10 h-10 text-white animate-bounce" />
                 </div>
               </div>
               
-              <h3 className="text-xl font-extrabold text-slate-navy mb-3 text-center">Validation requise</h3>
+              <h3 className="text-xl font-extrabold text-payskool-navy mb-3 text-center">Validation requise</h3>
               <p className="text-sm font-medium text-slate-500 text-center leading-relaxed mb-6">
                 Veuillez consulter votre téléphone (<strong className="text-slate-700">{phone}</strong>) et entrer votre code secret pour valider la transaction.
               </p>
@@ -161,11 +161,11 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
           {/* STEP 3: SUCCESS */}
           {step === 'success' && (
             <div className="p-8 pb-safe flex flex-col items-center justify-center min-h-[400px] animate-in fade-in zoom-in-95 duration-500">
-              <div className="w-24 h-24 bg-emeraude/10 rounded-full flex items-center justify-center mb-6">
-                <CheckCircle2 className="w-14 h-14 text-emeraude" />
+              <div className="w-24 h-24 bg-payskool-emerald/10 rounded-full flex items-center justify-center mb-6">
+                <CheckCircle2 className="w-14 h-14 text-payskool-emerald" />
               </div>
               
-              <h3 className="text-2xl font-extrabold text-slate-navy mb-2 text-center">Paiement réussi !</h3>
+              <h3 className="text-2xl font-extrabold text-payskool-navy mb-2 text-center">Paiement réussi !</h3>
               <p className="text-sm font-medium text-slate-500 text-center mb-8">
                 Votre transaction de {amount.toLocaleString('fr-FR')} FCFA a été validée avec succès.
               </p>
@@ -179,7 +179,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 </button>
                 <button 
                   onClick={onClose}
-                  className="w-full bg-emeraude text-white font-bold h-[56px] rounded-2xl shadow-lg shadow-emeraude/20 active:scale-[0.98] transition-transform"
+                  className="w-full bg-payskool-emerald text-white font-bold h-[56px] rounded-2xl shadow-lg shadow-payskool-emerald/20 active:scale-[0.98] transition-transform"
                 >
                   Retour à l'accueil
                 </button>

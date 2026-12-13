@@ -8,7 +8,8 @@
     ".": "./src/index.ts",
     "./*": "./src/*.tsx",
     "./utils": "./src/lib/utils.ts",
-    "./global.css": "./src/global.css"
+    "./global.css": "./src/global.css",
+    "./tokens.css": "./src/tokens.css"
   },
   "scripts": {
     "lint": "eslint src --ext .ts,.tsx",

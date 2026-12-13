@@ -59,7 +59,7 @@ function Rich({ text, todo }: { text: string; todo: string }): ReactNode {
   return text.split(token).map((part, index) => {
     if (part === todo) {
       return (
-        <span key={index} className="rounded bg-ambre/10 px-1.5 py-0.5 text-amber-900">
+        <span key={index} className="rounded bg-payskool-amber/10 px-1.5 py-0.5 text-amber-900">
           {part}
         </span>
       );
@@ -69,7 +69,7 @@ function Rich({ text, todo }: { text: string; todo: string }): ReactNode {
         <a
           key={index}
           href={`mailto:${part}`}
-          className="font-medium text-emerald-700 underline decoration-emeraude/40 underline-offset-4 hover:decoration-emeraude"
+          className="font-medium text-emerald-700 underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
         >
           {part}
         </a>
@@ -97,7 +97,7 @@ export default async function LegalPageRoute({ params }: { params: Params }) {
                   <Link
                     href={`/legal/${other}`}
                     aria-current={other === slug ? "page" : undefined}
-                    className="inline-flex min-h-10 items-center rounded-lg border border-fil bg-white px-3 text-[14px] text-encre/80 hover:border-encre/30 hover:text-encre aria-[current=page]:border-encre aria-[current=page]:font-semibold aria-[current=page]:text-encre"
+                    className="inline-flex min-h-10 items-center rounded-lg border border-payskool-border bg-white px-3 text-[14px] text-payskool-navy/80 hover:border-payskool-navy/30 hover:text-payskool-navy aria-[current=page]:border-payskool-navy aria-[current=page]:font-semibold aria-[current=page]:text-payskool-navy"
                   >
                     {footer(other)}
                   </Link>
@@ -106,29 +106,29 @@ export default async function LegalPageRoute({ params }: { params: Params }) {
             </ul>
           </nav>
 
-          <h1 className="display-heading mt-12 text-[2.2rem] text-encre sm:text-[2.8rem]">
+          <h1 className="display-heading mt-12 text-[2.2rem] text-payskool-navy sm:text-[2.8rem]">
             {page.title}
           </h1>
-          <p className="mt-3 text-[14px] text-encre/65">{t("lastUpdated")}</p>
+          <p className="mt-3 text-[14px] text-payskool-navy/65">{t("lastUpdated")}</p>
 
           <div className="mt-12 space-y-12">
             {page.sections.map((section) => (
               <section key={section.heading}>
-                <h2 className="text-[1.25rem] font-bold text-encre">{section.heading}</h2>
+                <h2 className="text-[1.25rem] font-bold text-payskool-navy">{section.heading}</h2>
                 {section.paragraphs?.map((paragraph) => (
-                  <p key={paragraph} className="mt-3 text-[16px] leading-relaxed text-encre/80">
+                  <p key={paragraph} className="mt-3 text-[16px] leading-relaxed text-payskool-navy/80">
                     <Rich text={paragraph} todo={todo} />
                   </p>
                 ))}
                 {section.items && (
-                  <dl className="mt-4 divide-y divide-fil border-y border-fil">
+                  <dl className="mt-4 divide-y divide-payskool-border border-y border-payskool-border">
                     {section.items.map((item) => (
                       <div
                         key={item.label}
                         className="grid gap-1 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4"
                       >
-                        <dt className="text-[14px] font-medium text-encre/65">{item.label}</dt>
-                        <dd className="text-[15px] text-encre">
+                        <dt className="text-[14px] font-medium text-payskool-navy/65">{item.label}</dt>
+                        <dd className="text-[15px] text-payskool-navy">
                           <Rich text={item.value} todo={todo} />
                         </dd>
                       </div>

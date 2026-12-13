@@ -10,7 +10,7 @@ interface InstallmentsTimelineProps {
 export function InstallmentsTimeline({ installments, onPayInstallment }: InstallmentsTimelineProps) {
   return (
     <div className="px-4 py-4">
-      <h2 className="text-lg font-bold text-slate-navy mb-4">Échéancier & Tranches</h2>
+      <h2 className="text-lg font-bold text-payskool-navy mb-4">Échéancier & Tranches</h2>
       
       <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
         <div className="relative border-l-2 border-slate-100 ml-3 space-y-8 pb-2">
@@ -25,7 +25,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                 {/* Timeline dot/icon */}
                 <div className={clsx(
                   "absolute -left-4.25 top-1 rounded-full bg-white p-1",
-                  isPaid && "text-emeraude",
+                  isPaid && "text-payskool-emerald",
                   isDue && "text-amber-500",
                   isOverdue && "text-red-500",
                   isUpcoming && "text-slate-400"
@@ -39,7 +39,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                 {/* Content */}
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-1">
-                    <h3 className="font-semibold text-slate-navy text-base">{inst.title}</h3>
+                    <h3 className="font-semibold text-payskool-navy text-base">{inst.title}</h3>
                     <span className="font-bold text-slate-800 shrink-0">{inst.amount.toLocaleString('fr-FR')} FCFA</span>
                   </div>
                   
@@ -60,7 +60,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                     {/* Status Badge */}
                     <div className={clsx(
                       "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold tracking-wider uppercase",
-                      isPaid && "bg-emeraude/10 text-emeraude",
+                      isPaid && "bg-payskool-emerald/10 text-payskool-emerald",
                       isDue && "bg-amber-500/10 text-amber-600",
                       isOverdue && "bg-red-500/10 text-red-600",
                       isUpcoming && "bg-slate-100 text-slate-500"
@@ -77,7 +77,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                           "text-xs font-bold px-3 py-1.5 rounded-lg transition-colors",
                           isOverdue 
                             ? "bg-red-500 text-white hover:bg-red-600 shadow-sm shadow-red-500/30"
-                            : "bg-emeraude text-white hover:bg-emeraude/90 shadow-sm shadow-emeraude/30"
+                            : "bg-payskool-emerald text-white hover:bg-payskool-emerald/90 shadow-sm shadow-payskool-emerald/30"
                         )}
                       >
                         Payer

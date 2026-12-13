@@ -27,7 +27,7 @@ export function SupportView() {
 
   return (
     <div className="pt-20 px-4 pb-28">
-      <h1 className="text-2xl font-extrabold text-slate-navy mb-6 tracking-tight">Assistance</h1>
+      <h1 className="text-2xl font-extrabold text-payskool-navy mb-6 tracking-tight">Assistance</h1>
 
       {/* Primary Action */}
       <a 
@@ -57,8 +57,8 @@ export function SupportView() {
             <PhoneCall className="w-5 h-5 text-slate-600" />
           </div>
           <div className="text-left">
-            <span className="block text-sm font-bold text-slate-navy">Appeler le support</span>
-            <span className="block text-sm font-medium text-emeraude mt-0.5">{supportPhone}</span>
+            <span className="block text-sm font-bold text-payskool-navy">Appeler le support</span>
+            <span className="block text-sm font-medium text-payskool-emerald mt-0.5">{supportPhone}</span>
             <span className="block text-xs text-slate-400">Lundi - Samedi, 8h - 18h</span>
           </div>
         </div>
@@ -82,7 +82,7 @@ export function SupportView() {
                 >
                   <span className={clsx(
                     "text-sm font-semibold pr-4 transition-colors",
-                    isOpen ? "text-emeraude" : "text-slate-700"
+                    isOpen ? "text-payskool-emerald" : "text-slate-700"
                   )}>
                     {faq.question}
                   </span>

@@ -7,7 +7,7 @@ export function ReceiptsView() {
 
   return (
     <div className="pt-20 px-4 pb-28">
-      <h1 className="text-2xl font-extrabold text-slate-navy mb-6 tracking-tight">Historique des reçus</h1>
+      <h1 className="text-2xl font-extrabold text-payskool-navy mb-6 tracking-tight">Historique des reçus</h1>
       
       <div className="space-y-4">
         {allReceipts.map(receipt => (
@@ -22,7 +22,7 @@ export function ReceiptsView() {
                   <Printer className="w-5 h-5 text-slate-400" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-navy text-sm">{receipt.title}</h3>
+                  <h3 className="font-bold text-payskool-navy text-sm">{receipt.title}</h3>
                   <div className="flex items-center gap-1.5 mt-0.5">
                     <span className="text-xs font-medium text-slate-500">Élève : {activeStudent.name}</span>
                   </div>
@@ -38,7 +38,7 @@ export function ReceiptsView() {
             
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Reçu {receipt.receiptNumber}</span>
-              <button className="flex items-center gap-2 text-xs font-bold text-emeraude hover:bg-emeraude/10 px-3 py-1.5 rounded-lg transition-colors">
+              <button className="flex items-center gap-2 text-xs font-bold text-payskool-emerald hover:bg-payskool-emerald/10 px-3 py-1.5 rounded-lg transition-colors">
                 <Download className="w-4 h-4" />
                 Télécharger
               </button>

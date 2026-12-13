@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@config "../../../../packages/ui/tailwind.config.ts";
 @import "@payskool/ui/global.css";
 @source "../../../../packages/ui/src";
 
@@ -8,12 +7,6 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 
-  --color-encre: #0c1220;
-  --color-craie: #f7f8fa;
-  --color-emeraude: #059669;
-  --color-ambre: #d97706;
-  --color-ardoise: #6b7a8d;
-  --color-fil: #e4e8ee;
 }
 
 html {

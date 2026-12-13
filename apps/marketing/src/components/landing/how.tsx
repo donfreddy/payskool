@@ -25,25 +25,25 @@ export function How() {
           {/* The thread that ties the steps together, behind the numbers. */}
           <span
             aria-hidden="true"
-            className="absolute top-5 bottom-5 left-5 w-px bg-fil lg:top-5 lg:right-10 lg:bottom-auto lg:left-10 lg:h-px lg:w-auto"
+            className="absolute top-5 bottom-5 left-5 w-px bg-payskool-border lg:top-5 lg:right-10 lg:bottom-auto lg:left-10 lg:h-px lg:w-auto"
           />
           {steps.map((step, index) => (
             <li key={step.title} className="relative flex gap-5 lg:flex-col lg:gap-4">
               <span
                 aria-hidden="true"
-                className="mono-data relative grid h-10 w-10 shrink-0 place-items-center rounded-full bg-encre text-[15px] font-bold text-white ring-8 ring-white"
+                className="mono-data relative grid h-10 w-10 shrink-0 place-items-center rounded-full bg-payskool-navy text-[15px] font-bold text-white ring-8 ring-white"
               >
                 {index + 1}
               </span>
               <div>
-                <h3 className="text-[18px] leading-snug font-bold text-encre">{step.title}</h3>
-                <p className="mt-2 leading-relaxed text-encre/75">{step.text}</p>
+                <h3 className="text-[18px] leading-snug font-bold text-payskool-navy">{step.title}</h3>
+                <p className="mt-2 leading-relaxed text-payskool-navy/75">{step.text}</p>
               </div>
             </li>
           ))}
         </ol>
 
-        <p className="mt-14 flex max-w-2xl gap-3 rounded-2xl bg-craie px-5 py-4 text-[16px] leading-relaxed text-encre/80">
+        <p className="mt-14 flex max-w-2xl gap-3 rounded-2xl bg-payskool-bg px-5 py-4 text-[16px] leading-relaxed text-payskool-navy/80">
           <Smartphone className="mt-1 h-5 w-5 shrink-0 text-emerald-700" aria-hidden="true" />
           {t("soon")}
         </p>

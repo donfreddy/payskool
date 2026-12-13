@@ -22,33 +22,33 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
   return (
     <>
       <Nav />
-      <main className="bg-craie min-h-screen pb-24">
+      <main className="bg-payskool-bg min-h-screen pb-24">
         {/* Header Section */}
-        <section className="bg-white border-b border-fil py-12">
+        <section className="bg-white border-b border-payskool-border py-12">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <Link 
               href="/careers" 
-              className="inline-flex items-center gap-2 text-sm font-medium text-ardoise hover:text-encre transition-colors mb-8"
+              className="inline-flex items-center gap-2 text-sm font-medium text-payskool-muted hover:text-payskool-navy transition-colors mb-8"
             >
               <ArrowLeft className="w-4 h-4" />
               {t("back")}
             </Link>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-encre mb-6">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-payskool-navy mb-6">
               {t(`${slug}.title` as any)}
             </h1>
             
             <div className="flex flex-wrap items-center gap-4 text-sm font-medium">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-encre/[0.04] text-encre">
-                <MapPin className="w-4 h-4 text-ardoise" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-payskool-navy/[0.04] text-payskool-navy">
+                <MapPin className="w-4 h-4 text-payskool-muted" />
                 {t(`${slug}.location` as any)}
               </div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-encre/[0.04] text-encre">
-                <Briefcase className="w-4 h-4 text-ardoise" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-payskool-navy/[0.04] text-payskool-navy">
+                <Briefcase className="w-4 h-4 text-payskool-muted" />
                 {t(`${slug}.type` as any)}
               </div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-encre/[0.04] text-encre">
-                <Building className="w-4 h-4 text-ardoise" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-payskool-navy/[0.04] text-payskool-navy">
+                <Building className="w-4 h-4 text-payskool-muted" />
                 {t(`${slug}.department` as any)}
               </div>
             </div>
@@ -58,24 +58,24 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
         {/* Content Section */}
         <section className="py-12">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="bg-white rounded-3xl p-8 sm:p-12 border border-fil shadow-sm">
+            <div className="bg-white rounded-3xl p-8 sm:p-12 border border-payskool-border shadow-sm">
               
               <div className="space-y-12">
                 {/* About */}
                 <div>
-                  <h2 className="text-xl font-bold text-encre mb-4">{t("aboutRole")}</h2>
-                  <p className="text-ardoise leading-relaxed">
+                  <h2 className="text-xl font-bold text-payskool-navy mb-4">{t("aboutRole")}</h2>
+                  <p className="text-payskool-muted leading-relaxed">
                     {t(`${slug}.aboutText` as any)}
                   </p>
                 </div>
                 
                 {/* Responsibilities */}
                 <div>
-                  <h2 className="text-xl font-bold text-encre mb-4">{t("responsibilities")}</h2>
+                  <h2 className="text-xl font-bold text-payskool-navy mb-4">{t("responsibilities")}</h2>
                   <ul className="space-y-4">
                     {[1, 2, 3].map((num) => (
-                      <li key={num} className="flex gap-3 text-ardoise leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-emeraude shrink-0" />
+                      <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
+                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.resp${num}` as any)}</span>
                       </li>
                     ))}
@@ -84,11 +84,11 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
                 
                 {/* Requirements */}
                 <div>
-                  <h2 className="text-xl font-bold text-encre mb-4">{t("requirements")}</h2>
+                  <h2 className="text-xl font-bold text-payskool-navy mb-4">{t("requirements")}</h2>
                   <ul className="space-y-4">
                     {[1, 2, 3].map((num) => (
-                      <li key={num} className="flex gap-3 text-ardoise leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-emeraude shrink-0" />
+                      <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
+                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.req${num}` as any)}</span>
                       </li>
                     ))}
@@ -97,11 +97,11 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
                 
                 {/* Benefits */}
                 <div>
-                  <h2 className="text-xl font-bold text-encre mb-4">{t("benefits")}</h2>
+                  <h2 className="text-xl font-bold text-payskool-navy mb-4">{t("benefits")}</h2>
                   <ul className="space-y-4">
                     {[1, 2].map((num) => (
-                      <li key={num} className="flex gap-3 text-ardoise leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-emeraude shrink-0" />
+                      <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
+                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.ben${num}` as any)}</span>
                       </li>
                     ))}
@@ -110,14 +110,14 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
               </div>
 
               {/* Apply CTA */}
-              <div className="mt-16 pt-12 border-t border-fil text-center">
-                <h3 className="text-2xl font-bold text-encre mb-4">{t("apply")}</h3>
-                <p className="text-ardoise mb-8">
+              <div className="mt-16 pt-12 border-t border-payskool-border text-center">
+                <h3 className="text-2xl font-bold text-payskool-navy mb-4">{t("apply")}</h3>
+                <p className="text-payskool-muted mb-8">
                   {t("applyDesc")}
                 </p>
                 <a 
                   href="mailto:talents@payskool.africa" 
-                  className="glow-btn inline-flex items-center gap-2 rounded-xl bg-emeraude px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-emeraude/90"
+                  className="glow-btn inline-flex items-center gap-2 rounded-xl bg-payskool-emerald px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-payskool-emerald/90"
                 >
                   {t("apply")}
                   <ArrowRight className="w-4 h-4" />

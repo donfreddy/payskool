@@ -1,30 +1,16 @@
 import type { Config } from 'tailwindcss'
 import animate from 'tailwindcss-animate'
 
-// PAYSKOOL Design System — Base Tailwind Configuration
-// Inspired by: Stripe, Linear, Vercel — High-Trust Fintech Aesthetic
+// PAYSKOOL Design System: base Tailwind configuration
 
-const payskoolTokens = {
-  // Core palette
-  'payskool-bg': '#F8FAFC',           // Page background canvas
-  'payskool-surface': '#FFFFFF',       // Cards, modals, dropdowns
-  'payskool-navy': '#0F172A',          // Primary brand / Navy
-  'payskool-muted': '#64748B',         // Secondary neutral text
-  'payskool-border': '#E2E8F0',        // Borders & dividers
-  'payskool-emerald': '#059669',       // Action / Money accent (PAID)
-  'payskool-orange': '#EA580C',        // Alert / Due accent (OVERDUE)
-  // Mobile Money provider colors
-  'momo-orange': '#FF6600',            // Orange Money
-  'momo-mtn': '#FFCC00',              // MTN MoMo
-  'momo-wave': '#1DC9CE',             // Wave
-}
+// Brand colors and fonts are NOT defined here: they live in packages/ui/src/tokens.css
+// (Tailwind v4 CSS theme). This preset only keeps the shadcn CSS-variable bridge for tooling.
 
 export const baseConfig: Omit<Config, 'content'> = {
   darkMode: ['class'],
   theme: {
     extend: {
       colors: {
-        ...payskoolTokens,
         // Shadcn/ui CSS variable bridge
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
@@ -76,9 +62,6 @@ export const baseConfig: Omit<Config, 'content'> = {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
-      },
-      fontFamily: {
-        sans: ['Inter', 'Geist Sans', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
         lg: 'var(--radius)',

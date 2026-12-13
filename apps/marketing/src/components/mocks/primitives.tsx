@@ -17,16 +17,16 @@ export function AppFrame({
   return (
     <figure
       aria-label={label}
-      className="overflow-hidden rounded-2xl border border-fil bg-white shadow-xl shadow-encre/[0.06]"
+      className="overflow-hidden rounded-2xl border border-payskool-border bg-white shadow-xl shadow-payskool-navy/[0.06]"
     >
-      <div className="flex items-center justify-between border-b border-fil bg-craie px-4 py-2">
+      <div className="flex items-center justify-between border-b border-payskool-border bg-payskool-bg px-4 py-2">
         <div className="flex gap-1.5" aria-hidden="true">
-          <span className="h-2.5 w-2.5 rounded-full bg-ardoise/20" />
-          <span className="h-2.5 w-2.5 rounded-full bg-ardoise/20" />
-          <span className="h-2.5 w-2.5 rounded-full bg-ardoise/20" />
+          <span className="h-2.5 w-2.5 rounded-full bg-payskool-muted/20" />
+          <span className="h-2.5 w-2.5 rounded-full bg-payskool-muted/20" />
+          <span className="h-2.5 w-2.5 rounded-full bg-payskool-muted/20" />
         </div>
-        <span className="flex items-center gap-1 rounded-md bg-white px-2.5 py-1 font-mono text-[10px] text-ardoise ring-1 ring-fil ring-inset">
-          <ShieldCheck className="h-3 w-3 text-emeraude" aria-hidden="true" />
+        <span className="flex items-center gap-1 rounded-md bg-white px-2.5 py-1 font-mono text-[10px] text-payskool-muted ring-1 ring-payskool-border ring-inset">
+          <ShieldCheck className="h-3 w-3 text-payskool-emerald" aria-hidden="true" />
           payskool{path}
         </span>
       </div>
@@ -97,12 +97,12 @@ export function PhoneFrame({
   return (
     <figure aria-label={label} className={`mx-auto w-[17.5rem] ${className}`}>
       <div
-        className="rounded-[2.6rem] bg-encre p-[6px] shadow-2xl shadow-encre/15"
+        className="rounded-[2.6rem] bg-payskool-navy p-[6px] shadow-2xl shadow-payskool-navy/15"
         aria-hidden="true"
       >
-        <div className="overflow-hidden rounded-[2.2rem] bg-craie text-encre">
+        <div className="overflow-hidden rounded-[2.2rem] bg-payskool-bg text-payskool-navy">
           <div className="relative h-6">
-            <span className="absolute top-0 left-1/2 h-5 w-24 -translate-x-1/2 rounded-b-2xl bg-encre" />
+            <span className="absolute top-0 left-1/2 h-5 w-24 -translate-x-1/2 rounded-b-2xl bg-payskool-navy" />
           </div>
           {children}
         </div>
@@ -114,8 +114,8 @@ export function PhoneFrame({
 /** Header of the phone's messaging app, for a school's SMS sender name. */
 export function SmsHeader({ sender }: { sender: string }) {
   return (
-    <div className="flex flex-col items-center gap-1 border-b border-fil pb-2.5">
-      <span className="grid h-9 w-9 place-items-center rounded-full bg-encre/10 text-[12px] font-bold text-encre/80">
+    <div className="flex flex-col items-center gap-1 border-b border-payskool-border pb-2.5">
+      <span className="grid h-9 w-9 place-items-center rounded-full bg-payskool-navy/10 text-[12px] font-bold text-payskool-navy/80">
         {sender.slice(0, 2).toUpperCase()}
       </span>
       <span className="text-[11px] font-semibold">{sender}</span>
@@ -136,10 +136,10 @@ export function SmsBubble({
 }) {
   return (
     <div>
-      <p className="text-center text-[9.5px] font-medium text-encre/55">{when}</p>
+      <p className="text-center text-[9.5px] font-medium text-payskool-navy/55">{when}</p>
       <p
-        className={`mt-1.5 mr-6 rounded-2xl rounded-bl-md bg-white px-3 py-2 text-[11.5px] leading-snug break-words text-encre ring-inset ${
-          highlight ? "ring-2 ring-emerald-700/45" : "ring-1 ring-fil"
+        className={`mt-1.5 mr-6 rounded-2xl rounded-bl-md bg-white px-3 py-2 text-[11.5px] leading-snug break-words text-payskool-navy ring-inset ${
+          highlight ? "ring-2 ring-emerald-700/45" : "ring-1 ring-payskool-border"
         }`}
       >
         {children}

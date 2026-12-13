@@ -21,28 +21,28 @@ export function Faq() {
           <h2 id="faq-title" className={sectionTitle}>
             {t("title")}
           </h2>
-          <p className="mt-5 text-encre/75">
+          <p className="mt-5 text-payskool-navy/75">
             {t("more")}{" "}
             <a
               href={whatsappUrl(wa("question"))}
-              className="font-semibold text-emerald-700 underline decoration-emeraude/40 underline-offset-4 hover:decoration-emeraude"
+              className="font-semibold text-emerald-700 underline decoration-payskool-emerald/40 underline-offset-4 hover:decoration-payskool-emerald"
             >
               {t("contact")}
             </a>
           </p>
         </div>
 
-        <div className="divide-y divide-fil border-y border-fil">
+        <div className="divide-y divide-payskool-border border-y border-payskool-border">
           {items.map((item) => (
             <details key={item.q} className="group">
-              <summary className="flex cursor-pointer items-start justify-between gap-4 py-5 text-[17px] font-semibold text-encre focus-visible:ring-2 focus-visible:ring-emeraude focus-visible:outline-none">
+              <summary className="flex cursor-pointer items-start justify-between gap-4 py-5 text-[17px] font-semibold text-payskool-navy focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none">
                 {item.q}
                 <ChevronDown
-                  className="mt-1 h-5 w-5 shrink-0 text-encre/50 transition-transform group-open:rotate-180"
+                  className="mt-1 h-5 w-5 shrink-0 text-payskool-navy/50 transition-transform group-open:rotate-180"
                   aria-hidden="true"
                 />
               </summary>
-              <p className="-mt-1 pb-5 leading-relaxed text-encre/75">{item.a}</p>
+              <p className="-mt-1 pb-5 leading-relaxed text-payskool-navy/75">{item.a}</p>
             </details>
           ))}
         </div>

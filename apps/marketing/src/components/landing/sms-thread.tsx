@@ -52,7 +52,7 @@ export function SmsThread() {
         </span>
       </div>
 
-      <p className="mt-5 text-center text-[13px] text-encre/65">{t("caption")}</p>
+      <p className="mt-5 text-center text-[13px] text-payskool-navy/65">{t("caption")}</p>
     </div>
   );
 }

@@ -18,7 +18,7 @@ export function Header({ onSwitchStudentClick, onNotificationsClick }: HeaderPro
       {/* Center: Student Selector */}
       <button 
         onClick={onSwitchStudentClick}
-        className="flex items-center gap-2 bg-white border border-slate-200 shadow-sm rounded-full px-3 py-1.5 text-sm font-bold text-slate-navy hover:bg-slate-50 transition-colors active:scale-95"
+        className="flex items-center gap-2 bg-white border border-slate-200 shadow-sm rounded-full px-3 py-1.5 text-sm font-bold text-payskool-navy hover:bg-slate-50 transition-colors active:scale-95"
       >
         <span className="truncate max-w-[120px]">
           {activeStudent.name}
@@ -29,7 +29,7 @@ export function Header({ onSwitchStudentClick, onNotificationsClick }: HeaderPro
       {/* Right: Notifications */}
       <button 
         onClick={onNotificationsClick}
-        className="relative p-2 text-slate-navy hover:bg-slate-200/50 rounded-full transition-colors active:scale-95"
+        className="relative p-2 text-payskool-navy hover:bg-slate-200/50 rounded-full transition-colors active:scale-95"
       >
         <Bell className="w-5 h-5" />
         <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full border-2 border-slate-50"></span>

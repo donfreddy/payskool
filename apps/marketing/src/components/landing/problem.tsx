@@ -9,7 +9,7 @@ export function Problem() {
   const items = t.raw("items") as Item[];
 
   return (
-    <section aria-labelledby="problem-title" className="bg-encre py-20 text-white sm:py-24">
+    <section aria-labelledby="problem-title" className="bg-payskool-navy py-20 text-white sm:py-24">
       <div className={frame}>
         <h2 id="problem-title" className="display-heading max-w-3xl text-[2.1rem] sm:text-[3rem]">
           {t("title")}
@@ -24,7 +24,7 @@ export function Problem() {
           ))}
         </ul>
 
-        <p className="mt-14 max-w-3xl border-l-2 border-emeraude pl-5 text-[19px] leading-relaxed font-medium text-white sm:text-[21px]">
+        <p className="mt-14 max-w-3xl border-l-2 border-payskool-emerald pl-5 text-[19px] leading-relaxed font-medium text-white sm:text-[21px]">
           {t("turn")}
         </p>
       </div>

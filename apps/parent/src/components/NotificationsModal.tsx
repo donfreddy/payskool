@@ -46,7 +46,7 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
   const getIcon = (type: Notification['type']) => {
     switch (type) {
       case 'payment':
-        return <CreditCard className="w-5 h-5 text-emeraude" />;
+        return <CreditCard className="w-5 h-5 text-payskool-emerald" />;
       case 'alert':
         return <AlertTriangle className="w-5 h-5 text-amber-500" />;
       case 'info':
@@ -73,9 +73,9 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
               </svg>
             </button>
-            <h1 className="text-xl font-extrabold text-slate-navy tracking-tight">Notifications</h1>
+            <h1 className="text-xl font-extrabold text-payskool-navy tracking-tight">Notifications</h1>
           </div>
-          <button className="text-xs font-bold text-emeraude hover:bg-emeraude/10 px-3 py-1.5 rounded-full transition-colors">
+          <button className="text-xs font-bold text-payskool-emerald hover:bg-payskool-emerald/10 px-3 py-1.5 rounded-full transition-colors">
             Tout marquer lu
           </button>
         </div>
@@ -88,24 +88,24 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
             key={notif.id} 
             className={clsx(
               "p-4 rounded-2xl flex gap-4 transition-colors relative overflow-hidden",
-              notif.isRead ? "bg-white border border-slate-100 shadow-sm" : "bg-white border-2 border-emeraude/30 shadow-md"
+              notif.isRead ? "bg-white border border-slate-100 shadow-sm" : "bg-white border-2 border-payskool-emerald/30 shadow-md"
             )}
           >
             {/* Unread indicator */}
             {!notif.isRead && (
-              <div className="absolute top-4 right-4 w-2.5 h-2.5 bg-emeraude rounded-full"></div>
+              <div className="absolute top-4 right-4 w-2.5 h-2.5 bg-payskool-emerald rounded-full"></div>
             )}
 
             <div className={clsx(
               "w-12 h-12 rounded-full flex items-center justify-center shrink-0",
-              notif.type === 'payment' ? "bg-emeraude/10" : 
+              notif.type === 'payment' ? "bg-payskool-emerald/10" : 
               notif.type === 'alert' ? "bg-amber-50" : "bg-blue-50"
             )}>
               {getIcon(notif.type)}
             </div>
 
             <div className="pr-4">
-              <h3 className="text-sm font-bold text-slate-navy mb-1">{notif.title}</h3>
+              <h3 className="text-sm font-bold text-payskool-navy mb-1">{notif.title}</h3>
               <p className="text-xs font-medium text-slate-500 leading-relaxed mb-2">{notif.message}</p>
               <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">{notif.date}</span>
             </div>

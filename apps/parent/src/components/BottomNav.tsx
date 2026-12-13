@@ -30,13 +30,13 @@ export function BottomNav({ activeTab, onChangeTab }: BottomNavProps) {
             >
               <div className={clsx(
                 "p-1.5 rounded-xl transition-colors",
-                isActive ? "bg-emeraude/10 text-emeraude" : "text-slate-400 hover:text-slate-600 hover:bg-slate-50"
+                isActive ? "bg-payskool-emerald/10 text-payskool-emerald" : "text-slate-400 hover:text-slate-600 hover:bg-slate-50"
               )}>
                 <Icon className={clsx("w-6 h-6", isActive && "stroke-[2.5px]")} />
               </div>
               <span className={clsx(
                 "text-[10px] font-bold",
-                isActive ? "text-emeraude" : "text-slate-500"
+                isActive ? "text-payskool-emerald" : "text-slate-500"
               )}>
                 {item.label}
               </span>

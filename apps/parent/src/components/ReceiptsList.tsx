@@ -15,14 +15,14 @@ export function ReceiptsList({ receipts }: ReceiptsListProps) {
               <FileText className="w-5 h-5 text-slate-400" />
             </div>
             <div>
-              <h3 className="font-semibold text-slate-navy text-sm">Reçu {receipt.receiptNumber} - {receipt.title}</h3>
+              <h3 className="font-semibold text-payskool-navy text-sm">Reçu {receipt.receiptNumber} - {receipt.title}</h3>
               <div className="text-xs text-slate-500 mt-0.5">
                 {receipt.amount.toLocaleString('fr-FR')} FCFA • {receipt.date}
               </div>
             </div>
           </div>
           
-          <button className="p-2 text-emeraude hover:bg-emeraude/10 rounded-full transition-colors">
+          <button className="p-2 text-payskool-emerald hover:bg-payskool-emerald/10 rounded-full transition-colors">
             <Download className="w-5 h-5" />
           </button>
         </div>

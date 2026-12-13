@@ -22,19 +22,19 @@ export function Hero() {
         className={`${frame} grid items-center gap-14 pt-12 pb-20 sm:pt-16 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:gap-16 lg:pt-20 lg:pb-28`}
       >
         <div>
-          <p className="inline-flex items-center gap-2 rounded-full border border-emeraude/25 bg-white px-3 py-1 text-[13px] font-medium text-emerald-800">
-            <span className="h-1.5 w-1.5 rounded-full bg-emeraude" aria-hidden="true" />
+          <p className="inline-flex items-center gap-2 rounded-full border border-payskool-emerald/25 bg-white px-3 py-1 text-[13px] font-medium text-emerald-800">
+            <span className="h-1.5 w-1.5 rounded-full bg-payskool-emerald" aria-hidden="true" />
             {t("status")}
           </p>
 
           <h1
             id="hero-title"
-            className="display-heading mt-6 text-[2.6rem] leading-[1.04] text-encre sm:text-[3.4rem] lg:text-[4.1rem]"
+            className="display-heading mt-6 text-[2.6rem] leading-[1.04] text-payskool-navy sm:text-[3.4rem] lg:text-[4.1rem]"
           >
             {t("title")}
           </h1>
 
-          <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-encre/75 sm:text-lg">
+          <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-payskool-navy/75 sm:text-lg">
             {t("lead")}
           </p>
 
@@ -48,7 +48,7 @@ export function Hero() {
             </a>
           </div>
 
-          <p className="mt-4 text-[14px] text-encre/65">{t("note")}</p>
+          <p className="mt-4 text-[14px] text-payskool-navy/65">{t("note")}</p>
         </div>
 
         <SmsThread />

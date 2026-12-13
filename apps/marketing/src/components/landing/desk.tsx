@@ -26,13 +26,13 @@ export function Desk() {
             <h2 id="desk-title" className={sectionTitle}>
               {t("title")}
             </h2>
-            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-encre/75">{t("text")}</p>
+            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-payskool-navy/75">{t("text")}</p>
           </div>
           <ul className="space-y-6 lg:pt-2">
             {points.map((point) => (
-              <li key={point.title} className="border-l-2 border-emeraude/40 pl-4">
-                <h3 className="text-[17px] font-bold text-encre">{point.title}</h3>
-                <p className="mt-1 leading-relaxed text-encre/75">{point.text}</p>
+              <li key={point.title} className="border-l-2 border-payskool-emerald/40 pl-4">
+                <h3 className="text-[17px] font-bold text-payskool-navy">{point.title}</h3>
+                <p className="mt-1 leading-relaxed text-payskool-navy/75">{point.text}</p>
               </li>
             ))}
           </ul>

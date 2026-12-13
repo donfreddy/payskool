@@ -1,15 +1,13 @@
 @import "tailwindcss";
+@import "@payskool/ui/tokens.css";
 
 @theme {
   --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
     'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-  --color-slate-navy: #0F172A;
-  --color-emeraude: #059669;
-  --color-slate-50: #F8FAFC;
 }
 
 body {
-  background-color: var(--color-slate-50);
+  background-color: var(--color-payskool-bg);
   -webkit-tap-highlight-color: transparent;
 }
 

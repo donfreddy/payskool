@@ -35,7 +35,7 @@ export function BottomSheet({ isOpen, onClose, title, children }: BottomSheetPro
         
         {/* Header */}
         <div className="px-6 pb-4 flex items-center justify-between shrink-0 border-b border-slate-100">
-          <h2 className="text-lg font-extrabold text-slate-navy">{title}</h2>
+          <h2 className="text-lg font-extrabold text-payskool-navy">{title}</h2>
           <button 
             onClick={onClose}
             className="p-2 -mr-2 text-slate-400 hover:text-slate-600 hover:bg-slate-50 rounded-full transition-colors"

@@ -39,7 +39,7 @@ export function Nav() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-fil bg-craie/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-payskool-border bg-payskool-bg/90 backdrop-blur-md">
       <div className={`${frame} flex h-16 items-center justify-between`}>
         <Link
           href="/"
@@ -54,7 +54,7 @@ export function Nav() {
             <Link
               key={link.key}
               href={link.href}
-              className="rounded-lg px-3 py-2 text-[14px] font-medium text-encre/75 transition-colors hover:text-encre"
+              className="rounded-lg px-3 py-2 text-[14px] font-medium text-payskool-navy/75 transition-colors hover:text-payskool-navy"
             >
               {t(link.key)}
             </Link>
@@ -76,21 +76,21 @@ export function Nav() {
           aria-expanded={open}
           aria-controls={open ? "mobile-menu" : undefined}
           aria-label={open ? t("closeMenu") : t("openMenu")}
-          className="grid h-11 w-11 place-items-center rounded-lg text-encre hover:bg-encre/5 md:hidden"
+          className="grid h-11 w-11 place-items-center rounded-lg text-payskool-navy hover:bg-payskool-navy/5 md:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {open && (
-        <div id="mobile-menu" className="animate-fade-in border-t border-fil bg-white md:hidden">
+        <div id="mobile-menu" className="animate-fade-in border-t border-payskool-border bg-white md:hidden">
           <nav aria-label={t("mobileLabel")} className={`${frame} flex flex-col py-3`}>
             {links.map((link) => (
               <Link
                 key={link.key}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="rounded-lg px-1 py-3 text-[16px] font-medium text-encre"
+                className="rounded-lg px-1 py-3 text-[16px] font-medium text-payskool-navy"
               >
                 {t(link.key)}
               </Link>
