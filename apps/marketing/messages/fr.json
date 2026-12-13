@@ -267,22 +267,26 @@
   },
   "footer": {
     "tagline": "La caisse, les reçus vérifiables et le recouvrement des écoles privées du Cameroun.",
-    "columnProduct": "Produit",
+    "columnProduct": "Payskool",
     "columnLegal": "Légal",
     "pilot": "Programme pilote",
     "faq": "FAQ",
-    "contact": "Nous écrire sur WhatsApp",
+    "contact": "écrivez-nous sur WhatsApp",
     "mentions": "Mentions légales",
     "privacy": "Confidentialité",
     "terms": "Conditions d'utilisation",
     "cookies": "Cookies",
-    "rights": "Tous droits réservés.",
     "languageFr": "Français",
     "languageEn": "English",
-    "columnLanguage": "Langue",
     "reminders": "Relances",
     "control": "Contrôle",
-    "proof": "Reçus"
+    "proof": "Reçus",
+    "contactLabel": "Une question ?",
+    "contactOr": "ou à",
+    "email": "hello@lehmora.com",
+    "studio": "Un produit <studio>Lehmora Labs</studio>",
+    "copyright": "© {year} Lehmora Labs. Tous droits réservés.",
+    "payment": "Aucune commission sur vos encaissements"
   },
   "mocks": {
     "frameLabel": "Aperçu de l'application école",
@@ -343,7 +347,7 @@
     "closing": {
       "label": "Exemple de clôture de caisse du jour pour une école fictive : total par caissier et écart signalé.",
       "title": "Clôture du jour",
-      "date": "jeu. 14 oct.",
+      "date": "mer. 14 oct.",
       "rows": [
         {
           "name": "A. Kamga",
@@ -554,7 +558,7 @@
               },
               {
                 "label": "Contact",
-                "value": "contact@lehmora.com"
+                "value": "hello@lehmora.com"
               }
             ]
           },
@@ -636,7 +640,7 @@
           {
             "heading": "Vos droits",
             "paragraphs": [
-              "Vous pouvez demander l'accès, la rectification ou la suppression des données qui vous concernent, et vous opposer à leur utilisation. Écrivez à contact@lehmora.com ou sur WhatsApp."
+              "Vous pouvez demander l'accès, la rectification ou la suppression des données qui vous concernent, et vous opposer à leur utilisation. Écrivez à hello@lehmora.com ou sur WhatsApp."
             ]
           }
         ]

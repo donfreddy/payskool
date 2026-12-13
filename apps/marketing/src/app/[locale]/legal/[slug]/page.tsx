@@ -88,16 +88,18 @@ export default async function LegalPageRoute({ params }: { params: Params }) {
   return (
     <>
       <Nav />
-      <main id="main" className={`${frame} py-16 sm:py-24`}>
-        <div className="max-w-3xl">
-          <nav aria-label={t("navLabel")}>
-            <ul className="flex flex-wrap gap-2">
+      <main id="main" className={`${frame} pt-12 pb-24 sm:pt-16 sm:pb-32`}>
+        <div className="grid gap-12 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-20">
+          {/* Same reading layout as the other Lehmora products (Famsub, Tallyno). */}
+          <nav aria-label={t("navLabel")} className="lg:sticky lg:top-28 lg:self-start">
+            <p className="text-sm font-semibold text-payskool-navy/65">{t("navLabel")}</p>
+            <ul className="mt-3 flex flex-wrap gap-2 lg:flex-col lg:gap-1">
               {slugs.map((other) => (
                 <li key={other}>
                   <Link
                     href={`/legal/${other}`}
                     aria-current={other === slug ? "page" : undefined}
-                    className="inline-flex min-h-10 items-center rounded-lg border border-payskool-border bg-white px-3 text-[14px] text-payskool-navy/80 hover:border-payskool-navy/30 hover:text-payskool-navy aria-[current=page]:border-payskool-navy aria-[current=page]:font-semibold aria-[current=page]:text-payskool-navy"
+                    className="inline-flex min-h-10 items-center rounded-lg px-3 text-sm text-payskool-navy/70 ring-1 ring-payskool-border transition-colors duration-300 hover:text-payskool-navy lg:flex lg:ring-0 lg:hover:bg-white aria-[current=page]:bg-white aria-[current=page]:font-semibold aria-[current=page]:text-payskool-navy aria-[current=page]:ring-1 aria-[current=page]:ring-payskool-border"
                   >
                     {footer(other)}
                   </Link>
@@ -106,38 +108,36 @@ export default async function LegalPageRoute({ params }: { params: Params }) {
             </ul>
           </nav>
 
-          <h1 className="display-heading mt-12 text-[2.2rem] text-payskool-navy sm:text-[2.8rem]">
-            {page.title}
-          </h1>
-          <p className="mt-3 text-[14px] text-payskool-navy/65">{t("lastUpdated")}</p>
+          <article className="max-w-2xl">
+            <h1 className="display-heading text-4xl text-balance text-payskool-navy sm:text-5xl">{page.title}</h1>
+            <p className="mt-4 text-sm text-payskool-navy/65">{t("lastUpdated")}</p>
+            <p className="mt-6 text-lg text-pretty text-payskool-navy/75">{page.description}</p>
 
-          <div className="mt-12 space-y-12">
-            {page.sections.map((section) => (
-              <section key={section.heading}>
-                <h2 className="text-[1.25rem] font-bold text-payskool-navy">{section.heading}</h2>
-                {section.paragraphs?.map((paragraph) => (
-                  <p key={paragraph} className="mt-3 text-[16px] leading-relaxed text-payskool-navy/80">
-                    <Rich text={paragraph} todo={todo} />
-                  </p>
-                ))}
-                {section.items && (
-                  <dl className="mt-4 divide-y divide-payskool-border border-y border-payskool-border">
-                    {section.items.map((item) => (
-                      <div
-                        key={item.label}
-                        className="grid gap-1 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4"
-                      >
-                        <dt className="text-[14px] font-medium text-payskool-navy/65">{item.label}</dt>
-                        <dd className="text-[15px] text-payskool-navy">
-                          <Rich text={item.value} todo={todo} />
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                )}
-              </section>
-            ))}
-          </div>
+            <div className="mt-10 border-t-2 border-payskool-navy">
+              {page.sections.map((section) => (
+                <section key={section.heading} className="pt-10">
+                  <h2 className="text-xl font-bold text-balance text-payskool-navy">{section.heading}</h2>
+                  {section.paragraphs?.map((paragraph) => (
+                    <p key={paragraph} className="mt-3 text-base/7 text-pretty text-payskool-navy/80">
+                      <Rich text={paragraph} todo={todo} />
+                    </p>
+                  ))}
+                  {section.items && (
+                    <dl className="mt-4 divide-y divide-payskool-border border-y border-payskool-border">
+                      {section.items.map((item) => (
+                        <div key={item.label} className="grid gap-1 py-3 sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-4">
+                          <dt className="text-sm font-medium text-payskool-navy/65">{item.label}</dt>
+                          <dd className="text-base text-payskool-navy [overflow-wrap:anywhere]">
+                            <Rich text={item.value} todo={todo} />
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </section>
+              ))}
+            </div>
+          </article>
         </div>
       </main>
       <Footer />

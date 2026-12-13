@@ -31,9 +31,9 @@
     "status": "Free pilot programme for private schools in Cameroon",
     "title": "Every franc collected, on record. Even when you are not at the desk.",
     "lead": "Payskool records each payment under the cashier who took it, gives the parent a receipt anyone can verify, and shows you on your phone what has come in and what is still due.",
-    "primaryCta": "Join the pilot",
+    "primaryCta": "Become a pilot school",
     "secondaryCta": "See a verifiable receipt",
-    "note": "Free during the pilot. Student import and cashier training included."
+    "note": "Free during the pilot. Pupil import and cashier training included."
   },
   "problem": {
     "eyebrow": "The problem",
@@ -61,7 +61,7 @@
   },
   "reminders": {
     "title": "And late payments are followed up without you.",
-    "intro": "The cash desk knows who has paid. Reminders go out before each due date, follow-ups chase late payments and stop as soon as the instalment is settled. Try it: tick days, edit the text.",
+    "intro": "The cash desk knows who has paid. Reminders go out before each due date, late notices chase late payments and stop as soon as the instalment is settled. Try it: tick days, edit the text.",
     "whenLabel": "When should parents be told?",
     "beforeGroup": "Before the due date",
     "afterGroup": "After the due date",
@@ -71,7 +71,7 @@
     "chipAfterLabel": "{days, plural, one {# day after the due date} other {# days after the due date}}",
     "messageLabel": "The message",
     "tabBefore": "Reminder, before the due date",
-    "tabAfter": "Follow-up, after the due date",
+    "tabAfter": "Late notice, after the due date",
     "insert": "Insert",
     "reset": "Restore the text",
     "previewLabel": "What the parent receives",
@@ -84,8 +84,8 @@
     "rulesTitle": "Safeguards, set in advance",
     "rules": [
       "Sent between 8 am and 8 pm, Monday to Saturday, adjustable.",
-      "Never more than two follow-ups a week for the same pupil.",
-      "Follow-ups stop as soon as the instalment is paid.",
+      "Never more than two late notices a week for the same pupil.",
+      "Late notices stop as soon as the instalment is paid.",
       "Pause available for a pupil: payment arrangement, hardship."
     ],
     "templates": {
@@ -135,11 +135,11 @@
   "desk": {
     "eyebrow": "Cash desk control",
     "title": "A cash desk under each cashier's name.",
-    "text": "You know who collected what, at what time, for which student. And every evening, the desk is closed cashier by cashier.",
+    "text": "You know who collected what, at what time, for which pupil. And every evening, the desk is closed cashier by cashier.",
     "points": [
       {
         "title": "Every payment has a name",
-        "text": "Cashier, time, amount, student and instalment are recorded the moment the payment is taken."
+        "text": "Cashier, time, amount, pupil and instalment are recorded the moment the payment is taken."
       },
       {
         "title": "The daily close, cashier by cashier",
@@ -183,8 +183,8 @@
     "offer": [
       "Payskool free for the whole pilot",
       "The cash desk, the daily close and verifiable receipts",
-      "Reminder, follow-up and receipt SMS included",
-      "Your students and instalments imported from your Excel files, with you",
+      "Reminder, late notice and receipt SMS included",
+      "Your pupils and instalments imported from your Excel files, with you",
       "Training for your cashiers and a direct WhatsApp line"
     ],
     "after": "After the pilot: a monthly subscription and SMS charged per message, at prices announced before the pilot ends, with no commission on your collections. You then decide whether to continue.",
@@ -223,19 +223,19 @@
       },
       {
         "q": "Not all our parents have a smartphone. Does it still work?",
-        "a": "Yes. Receipts, reminders and follow-ups go out by SMS: they reach any phone, even the simplest. Parents have nothing to install."
+        "a": "Yes. Receipts, reminders and late notices go out by SMS: they reach any phone, even the simplest. Parents have nothing to install."
       },
       {
-        "q": "Do we have to re-enter all our students?",
-        "a": "No. Your student lists and parents' numbers are imported from an Excel file. During the pilot, we do it with you."
+        "q": "Do we have to type in all our pupils again?",
+        "a": "No. Your pupil lists and parents' numbers are imported from an Excel file. During the pilot, we do it with you."
       },
       {
         "q": "Can I change the messages and sending days?",
-        "a": "Yes. You choose the days before and after the due date, the sending hours and the text of each message. The parent's and student's names, the amount and the date are filled in automatically."
+        "a": "Yes. You choose the days before and after the due date, the sending hours and the text of each message. The parent's and pupil's names, the amount and the date are filled in automatically."
       },
       {
         "q": "Won't parents feel harassed?",
-        "a": "Messages go out during the day, Monday to Saturday, never more than two follow-ups a week for the same student, and they stop as soon as the instalment is paid. You can pause follow-ups for a family in difficulty."
+        "a": "Messages go out during the day, Monday to Saturday, never more than two late notices a week for the same pupil, and they stop as soon as the instalment is paid. You can pause late notices for a family in difficulty."
       },
       {
         "q": "Will parents be able to pay by Mobile Money?",
@@ -267,22 +267,26 @@
   },
   "footer": {
     "tagline": "Cash desk control, verifiable receipts and fee collection for private schools in Cameroon.",
-    "columnProduct": "Product",
+    "columnProduct": "Payskool",
     "columnLegal": "Legal",
     "pilot": "Pilot programme",
     "faq": "FAQ",
-    "contact": "Message us on WhatsApp",
+    "contact": "message us on WhatsApp",
     "mentions": "Legal notice",
     "privacy": "Privacy",
     "terms": "Terms of use",
     "cookies": "Cookies",
-    "rights": "All rights reserved.",
     "languageFr": "Français",
     "languageEn": "English",
-    "columnLanguage": "Language",
     "reminders": "Reminders",
     "control": "Control",
-    "proof": "Receipts"
+    "proof": "Receipts",
+    "contactLabel": "A question?",
+    "contactOr": "or write to",
+    "email": "hello@lehmora.com",
+    "studio": "A <studio>Lehmora Labs</studio> product",
+    "copyright": "© {year} Lehmora Labs. All rights reserved.",
+    "payment": "No commission on your collections"
   },
   "mocks": {
     "frameLabel": "School app preview",
@@ -309,7 +313,7 @@
       "coverageValue": "40%"
     },
     "dashboard": {
-      "label": "Example dashboard on a phone, for a fictitious school: collected, collection rate and late payments by class.",
+      "label": "Example dashboard on a phone, for a fictional school: collected, collection rate and late payments by class.",
       "title": "Collection",
       "year": "2026-2027",
       "collectedLabel": "Collected to date",
@@ -338,37 +342,37 @@
         }
       ],
       "next": "Next reminders: Thursday, 64 parents",
-      "caption": "Example: the dashboard of a fictitious school."
+      "caption": "Example: the dashboard of a fictional school."
     },
     "closing": {
       "label": "Example of a daily cash desk close for a fictional school: total per cashier and a flagged gap.",
       "title": "Daily close",
-      "date": "Thu 14 Oct",
+      "date": "Wed 14 Oct",
       "rows": [
         {
           "name": "A. Kamga",
           "count": "12 payments",
-          "amount": "485,000",
+          "amount": "485 000",
           "status": "Balanced",
           "ok": true
         },
         {
           "name": "B. Nana",
           "count": "7 payments",
-          "amount": "260,000",
-          "status": "Gap 5,000",
+          "amount": "260 000",
+          "status": "Gap 5 000",
           "ok": false
         },
         {
           "name": "S. Ewane",
           "count": "4 payments",
-          "amount": "150,000",
+          "amount": "150 000",
           "status": "Balanced",
           "ok": true
         }
       ],
       "totalLabel": "Total collected",
-      "total": "895,000",
+      "total": "895 000",
       "currency": "FCFA",
       "caption": "Example: the close of a fictional school."
     },
@@ -383,12 +387,12 @@
           "value": "CS Sainte-Marie"
         },
         {
-          "label": "Student",
+          "label": "Pupil",
           "value": "ETOGA Yann"
         },
         {
           "label": "Amount",
-          "value": "40,000 FCFA"
+          "value": "40 000 FCFA"
         },
         {
           "label": "Paid on",
@@ -440,7 +444,7 @@
   },
   "careers": {
     "heroTitle": "Join the mission. Let's secure education in Africa.",
-    "heroSubtitle": "At Payskool, we don't just build collection software. We build the financial infrastructure that enables private schools to grow with peace of mind and shape the future of millions of students.",
+    "heroSubtitle": "At Payskool, we don't just build collection software. We build the financial infrastructure that enables private schools to grow with peace of mind and shape the future of millions of pupils.",
     "cultureTitle": "Why join us?",
     "cultureIntro": "We are a team of builders. We combine the technical excellence of the world's top Fintechs with a deep and authentic understanding of African realities on the ground.",
     "culture1Title": "Direct Impact",
@@ -554,7 +558,7 @@
               },
               {
                 "label": "Contact",
-                "value": "contact@lehmora.com"
+                "value": "hello@lehmora.com"
               }
             ]
           },
@@ -581,7 +585,7 @@
           {
             "heading": "Demonstration content",
             "paragraphs": [
-              "The school, pupils, amounts and receipt shown on this website are fictitious. They illustrate how the software works and refer to no real person or school."
+              "The school, pupils, amounts and receipt shown on this website are fictional. They illustrate how the software works and refer to no real person or school."
             ]
           }
         ]
@@ -630,13 +634,13 @@
           {
             "heading": "Receipt check",
             "paragraphs": [
-              "The check field on the home page runs entirely in your browser, on a fictitious receipt. The number you type is sent to no server."
+              "The check field on the home page runs entirely in your browser, on a fictional receipt. The number you type is sent to no server."
             ]
           },
           {
             "heading": "Your rights",
             "paragraphs": [
-              "You can ask to access, correct or delete the data about you, and object to its use. Write to contact@lehmora.com or on WhatsApp."
+              "You can ask to access, correct or delete the data about you, and object to its use. Write to hello@lehmora.com or on WhatsApp."
             ]
           }
         ]

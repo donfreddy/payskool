@@ -1,78 +1,115 @@
+import { LockKeyhole } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { whatsappUrl } from "@/lib/whatsapp";
 
+import { LanguageSwitch } from "./language-switch";
 import { Logo } from "./logo";
-import { frame, textLink } from "./styles";
+import { frame } from "./styles";
 
 const languageKeys = { fr: "languageFr", en: "languageEn" } as const;
 
-/** Main contact, legal links and language: no link farm. */
+// Payskool is published by Lehmora Labs, like Famsub and Tallyno (see the legal notice).
+const STUDIO = { name: "Lehmora Labs", url: "https://lehmora.com" };
+
+const link = "text-sm text-payskool-navy/70 transition-colors duration-300 hover:text-payskool-navy";
+const inlineLink =
+  "font-medium text-payskool-navy underline-offset-4 transition-colors duration-300 hover:underline";
+
 export function Footer() {
   const t = useTranslations("footer");
   const wa = useTranslations("whatsapp");
   const current = useLocale();
+  const other = routing.locales.find((locale) => locale !== current) ?? routing.defaultLocale;
 
-  const legal = [
-    { href: "/legal/mentions", label: t("mentions") },
-    { href: "/legal/privacy", label: t("privacy") },
-    { href: "/legal/terms", label: t("terms") },
-    { href: "/legal/cookies", label: t("cookies") },
+  const columns = [
+    {
+      title: t("columnProduct"),
+      links: [
+        { href: "/#controle", label: t("control") },
+        { href: "/#recu", label: t("proof") },
+        { href: "/#relances", label: t("reminders") },
+        { href: "/#pilote", label: t("pilot") },
+        { href: "/#faq", label: t("faq") },
+      ],
+    },
+    {
+      title: t("columnLegal"),
+      links: [
+        { href: "/legal/mentions", label: t("mentions") },
+        { href: "/legal/privacy", label: t("privacy") },
+        { href: "/legal/terms", label: t("terms") },
+        { href: "/legal/cookies", label: t("cookies") },
+      ],
+    },
   ];
 
   return (
     <footer className="border-t border-payskool-border bg-white">
-      <div className={`${frame} flex flex-col gap-10 py-14 lg:flex-row lg:items-start lg:justify-between`}>
-        <div className="max-w-sm">
-          <Logo />
-          <p className="mt-4 text-base text-pretty text-payskool-navy/70">{t("tagline")}</p>
-          <a href={whatsappUrl(wa("question"))} className={`${textLink} mt-4 text-payskool-emerald`}>
-            {t("contact")}
-          </a>
+      <div className={`${frame} grid gap-12 py-14 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-20 lg:py-16`}>
+        <div className="flex max-w-xs flex-col items-start gap-4">
+          <Link
+            href="/"
+            className="rounded-md focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:outline-none"
+          >
+            <Logo />
+          </Link>
+          <p className="text-sm text-pretty text-payskool-navy/70">{t("tagline")}</p>
+
+          {/* The two ways to reach the team: a money product shows how to reach it. */}
+          <p className="text-sm text-payskool-navy/70">
+            {t("contactLabel")}{" "}
+            <a href={whatsappUrl(wa("question"))} className={inlineLink}>
+              {t("contact")}
+            </a>{" "}
+            {t("contactOr")}{" "}
+            <a href={`mailto:${t("email")}`} className={inlineLink}>
+              {t("email")}
+            </a>
+          </p>
+
+          <p className="text-sm text-payskool-navy/70">
+            {t.rich("studio", {
+              studio: (chunks) => (
+                <a href={STUDIO.url} target="_blank" rel="noopener" className={inlineLink}>
+                  {chunks}
+                </a>
+              ),
+            })}
+          </p>
         </div>
 
-        <div className="flex flex-col gap-8 sm:flex-row sm:gap-16">
-          <nav aria-label={t("columnLegal")}>
-            <p className="text-sm font-semibold text-payskool-navy/65">{t("columnLegal")}</p>
-            <ul className="mt-3 space-y-2">
-              {legal.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-base text-payskool-navy/80 transition-colors duration-300 hover:text-payskool-navy">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          {/* Language detection can send a French speaker with an English phone to /en:
-              this is the way back. */}
-          <nav aria-label={t("columnLanguage")}>
-            <p className="text-sm font-semibold text-payskool-navy/65">{t("columnLanguage")}</p>
-            <ul className="mt-3 space-y-2">
-              {routing.locales.map((locale) => (
-                <li key={locale}>
-                  <Link
-                    href="/"
-                    locale={locale}
-                    lang={locale}
-                    aria-current={locale === current ? "page" : undefined}
-                    className="text-base text-payskool-navy/80 transition-colors duration-300 hover:text-payskool-navy aria-[current=page]:font-semibold aria-[current=page]:text-payskool-navy"
-                  >
-                    {t(languageKeys[locale])}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+        <div className="grid grid-cols-2 gap-10 sm:gap-20">
+          {columns.map((column) => (
+            <nav key={column.title} aria-label={column.title}>
+              <p className="text-sm font-semibold text-payskool-navy">{column.title}</p>
+              <ul className="mt-4 space-y-3">
+                {column.links.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} className={link}>
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
       </div>
+
       <div className="border-t border-payskool-border">
-        <p className={`${frame} py-6 text-sm text-payskool-navy/65`}>
-          © {new Date().getFullYear()} Payskool. {t("rights")}
-        </p>
+        <div className={`${frame} flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between`}>
+          <p className="text-sm text-payskool-navy/70">{t("copyright", { year: new Date().getFullYear() })}</p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p className="inline-flex items-center gap-2 text-sm text-payskool-navy/70">
+              <LockKeyhole className="size-4" aria-hidden="true" />
+              {t("payment")}
+            </p>
+            <LanguageSwitch locale={other} label={t(languageKeys[other])} />
+          </div>
+        </div>
       </div>
     </footer>
   );

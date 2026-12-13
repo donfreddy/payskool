@@ -35,11 +35,21 @@ export function Nav() {
       toggle.current?.focus();
     };
     window.addEventListener("keydown", close);
-    // The menu covers the page: keep the page behind it from scrolling.
+    // The panel only exists below lg: widening the window (a tablet rotating) closes it,
+    // otherwise the scroll lock would stay on with nothing visible to undo it.
+    const wide = window.matchMedia("(min-width: 64rem)");
+    const closeOnWide = () => wide.matches && setOpen(false);
+    wide.addEventListener("change", closeOnWide);
+
+    // The menu covers the page: keep the page behind it from scrolling or taking focus.
+    const behind = [document.getElementById("main"), document.querySelector("body > footer, footer")];
     document.body.style.overflow = "hidden";
+    behind.forEach((element) => element?.setAttribute("inert", ""));
     return () => {
       window.removeEventListener("keydown", close);
+      wide.removeEventListener("change", closeOnWide);
       document.body.style.overflow = "";
+      behind.forEach((element) => element?.removeAttribute("inert"));
     };
   }, [open]);
 

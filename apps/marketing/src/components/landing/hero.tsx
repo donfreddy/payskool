@@ -22,9 +22,9 @@ export function Hero() {
       />
 
       <div
-        className={`${frame} grid items-center gap-16 pt-14 pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-12 lg:pb-32`}
+        className={`${frame} grid items-center gap-16 pt-14 pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)] lg:gap-8 lg:pb-32`}
       >
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           <p className="inline-flex items-center gap-2 rounded-lg bg-payskool-emerald/10 px-3 py-1 text-sm font-medium text-payskool-emerald">
             <span className="size-1.5 rounded-full bg-payskool-emerald-solid" aria-hidden="true" />
             {t("status")}
@@ -32,7 +32,7 @@ export function Hero() {
 
           <h1
             id="hero-title"
-            className="display-heading heading-gradient mt-6 text-5xl text-balance sm:text-6xl lg:text-7xl"
+            className="display-heading heading-gradient mt-6 text-3xl text-balance sm:text-5xl md:text-6xl"
           >
             {t("title")}
           </h1>
@@ -53,13 +53,17 @@ export function Hero() {
           <p className="mt-6 text-sm text-payskool-navy/65">{t("note")}</p>
         </div>
 
-        {/* The payment taken at the desk, and the receipt it produces laid on top of it. */}
-        <div className="relative mx-auto w-full max-w-xl sm:pr-16 lg:mx-0">
-          <AppFrame path="/caisse" label={frameLabel}>
-            <CashierMock />
-          </AppFrame>
-          {/* Hidden on phones: the receipt has its own section, and here it would cover the desk. */}
-          <div className="absolute top-44 -right-2 z-10 hidden w-56 rotate-2 sm:block lg:-right-8">
+        {/* The payment taken at the desk, bleeding off the right edge on large screens so the
+            heading keeps room. The receipt it produced is tucked behind it: only its total and
+            QR code show below, so it hides nothing of the desk. */}
+        <div className="relative mx-auto w-full max-w-xl sm:pr-16 sm:pb-44 lg:mx-0 lg:w-xl lg:max-w-none lg:translate-x-12 lg:pr-0">
+          <div className="relative z-10">
+            <AppFrame path="/caisse" label={frameLabel}>
+              <CashierMock />
+            </AppFrame>
+          </div>
+          {/* Hidden on phones: the receipt has its own section further down. */}
+          <div className="absolute top-16 right-0 z-0 hidden w-56 rotate-3 sm:block lg:right-auto lg:-left-12 lg:-rotate-3">
             <Receipt />
           </div>
         </div>

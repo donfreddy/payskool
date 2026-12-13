@@ -22,7 +22,7 @@ export function Reveal({
   useEffect(() => {
     const element = ref.current;
     if (!element || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (element.getBoundingClientRect().top < window.innerHeight * 0.9) return;
+    if (element.getBoundingClientRect().top < window.innerHeight) return;
 
     setState("hidden");
     const observer = new IntersectionObserver(
