@@ -118,13 +118,16 @@
   --sidebar-ring: 212.7 26.8% 83.9%;
 }
 
-* {
-  border-color: hsl(var(--border));
-}
+/* In @layer base: unlayered rules would beat every border-* and bg-* utility in Tailwind v4. */
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
 
-body {
-  background-color: hsl(var(--background));
-  color: hsl(var(--foreground));
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
 }
 
 @keyframes accordion-down {
