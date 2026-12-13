@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: 'Geist Variable', system-ui, sans-serif;
   --color-slate-navy: #0F172A;
   --color-emeraude: #059669;
   --color-slate-50: #F8FAFC;
