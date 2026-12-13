@@ -2,11 +2,11 @@ import {
   AlertTriangle,
   CalendarCheck2,
   CheckCircle2,
-  School,
   Search,
 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LogoMark } from "@payskool/ui/components/payskool/logo";
 
 import { FakeQR } from "@/components/shared/fake-qr";
 import { findReceiptByNumber } from "@/core/mocks/students-db";
@@ -50,11 +50,9 @@ export default async function VerifyReceiptPage({
     <main className="flex min-h-dvh flex-col bg-muted/40">
       <header className="flex items-center justify-between border-b border-border bg-card px-6 py-4">
         <div className="flex items-center gap-2.5">
-          <div className="grid size-9 place-items-center rounded-lg bg-payskool-navy text-white">
-            <School className="size-5" />
-          </div>
+          <LogoMark size={36} />
           <div>
-            <p className="text-sm font-bold tracking-tight text-foreground">Payskool</p>
+            <p className="text-sm font-bold tracking-tight text-foreground">payskool</p>
             <p className="text-[11px] text-muted-foreground">Vérification publique de reçu</p>
           </div>
         </div>
