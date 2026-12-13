@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Payskool | Le contrôle de la caisse des écoles privées",
-    "description": "Payskool enregistre chaque frais de scolarité au nom du caissier qui l'a reçu, remet un reçu vérifiable par QR code, clôture la caisse chaque soir et relance les retards par SMS. Programme pilote gratuit pour les écoles privées du Cameroun.",
+    "description": "Payskool enregistre chaque frais de scolarité au nom du caissier qui l'a reçu, remet un reçu vérifiable par QR code, clôture la caisse chaque soir, accepte le Mobile Money par petits montants et relance les retards par SMS. Programme pilote gratuit pour les écoles privées du Cameroun.",
     "ogTitle": "Payskool | Chaque franc encaissé, tracé",
-    "ogDescription": "Caisse au nom de chaque caissier, reçus vérifiables, clôture du jour et relances SMS pour les écoles privées du Cameroun. Programme pilote ouvert.",
+    "ogDescription": "Caisse au nom de chaque caissier, reçus vérifiables, clôture du jour et paiement Mobile Money pour les écoles privées du Cameroun. Programme pilote ouvert.",
     "keywords": "caisse école, contrôle caisse, frais de scolarité, reçu vérifiable, école privée Cameroun, recouvrement scolaire, relance SMS parents"
   },
   "nav": {

@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Payskool | Cash desk control for private schools",
-    "description": "Payskool records every school fee payment under the cashier who took it, issues a receipt anyone can verify by QR code, closes the cash desk every evening and follows up late payments by SMS. Free pilot programme for private schools in Cameroon.",
+    "description": "Payskool records every school fee payment under the cashier who took it, issues a receipt anyone can verify by QR code, closes the cash desk every evening, takes Mobile Money in small amounts and follows up late payments by SMS. Free pilot programme for private schools in Cameroon.",
     "ogTitle": "Payskool | Every franc collected, on record",
-    "ogDescription": "A cash desk under each cashier's name, verifiable receipts, a daily close and SMS reminders for private schools in Cameroon. Pilot programme open.",
+    "ogDescription": "A cash desk under each cashier's name, verifiable receipts, a daily close and Mobile Money payment for private schools in Cameroon. Pilot programme open.",
     "keywords": "school cash desk, cash control, school fees, verifiable receipt, private school Cameroon, fee collection, SMS reminders"
   },
   "nav": {
