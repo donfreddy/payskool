@@ -183,6 +183,7 @@
     "offer": [
       "Payskool gratuit pendant toute la durée du pilote",
       "La caisse, la clôture du jour et les reçus vérifiables",
+      "Le paiement Mobile Money des parents, par petits montants",
       "Les SMS de rappel, de relance et de reçu inclus",
       "Vos élèves et vos tranches importés depuis vos fichiers Excel, avec vous",
       "La formation de vos caissiers et une ligne WhatsApp directe"
@@ -211,7 +212,7 @@
     "items": [
       {
         "q": "Où en est Payskool aujourd'hui ?",
-        "a": "Le programme pilote est ouvert. Les fonctions sont activées au fil du pilote, école par école, en commençant par celles dont vous avez besoin : caisse, reçus, clôture du jour, échéancier et relances SMS. Le paiement Mobile Money suit."
+        "a": "Le programme pilote est ouvert. Les fonctions sont activées au fil du pilote, école par école, en commençant par celles dont vous avez besoin : caisse, reçus, clôture du jour, échéancier, relances SMS et paiement Mobile Money."
       },
       {
         "q": "Mes caissiers vont-ils l'accepter ?",
@@ -238,8 +239,8 @@
         "a": "Les envois se font en journée, du lundi au samedi, jamais plus de deux relances par semaine pour un même élève, et ils s'arrêtent dès que la tranche est payée. Vous pouvez suspendre les relances d'une famille en difficulté."
       },
       {
-        "q": "Les parents pourront-ils payer par Mobile Money ?",
-        "a": "Oui, dans une seconde phase : MTN MoMo et Orange Money, depuis la maison. L'argent arrivera directement sur le compte marchand de votre école, ouvert chez un agrégateur de paiement. Il ne passera jamais par Payskool."
+        "q": "Les parents peuvent-ils payer par Mobile Money, en plusieurs fois ?",
+        "a": "Oui : MTN MoMo et Orange Money, depuis la maison, et par petits montants, à partir d'un minimum que vous fixez (5 000 FCFA par défaut). Chaque versement s'ajoute à la tranche la plus ancienne jusqu'à la solder. L'argent arrive directement sur le compte marchand de votre école, ouvert chez un agrégateur de paiement, et ne passe jamais par Payskool. Les frais de transaction sont à la charge du parent ou de l'école, selon votre choix."
       },
       {
         "q": "Combien coûte Payskool ?",
@@ -405,6 +406,29 @@
       ],
       "note": "Ce paiement figure dans le registre de l'école.",
       "caption": "Exemple : le scan d'un reçu d'une école fictive."
+    },
+    "momo": {
+      "label": "Exemple de tranche payée par Mobile Money en plusieurs versements, pour une école fictive : 15 000 FCFA réglés sur 40 000.",
+      "school": "CS Sainte-Marie, Tranche 2",
+      "instalment": "Tranche 2 de Yann",
+      "paid": "15 000",
+      "total": "40 000 FCFA",
+      "remainingLabel": "Reste à payer :",
+      "remaining": "25 000 FCFA",
+      "payments": [
+        {
+          "date": "lun. 12 oct.",
+          "method": "MTN MoMo",
+          "amount": "5 000"
+        },
+        {
+          "date": "lun. 19 oct.",
+          "method": "Orange Money",
+          "amount": "10 000"
+        }
+      ],
+      "cta": "Payer un autre montant",
+      "caption": "Exemple : une tranche réglée en plusieurs fois, école fictive."
     }
   },
   "about": {
@@ -742,6 +766,29 @@
       {
         "title": "Plusieurs écoles, un seul compte",
         "text": "Passez d'un établissement à l'autre sans changer d'outil."
+      }
+    ]
+  },
+  "momo": {
+    "eyebrow": "Paiement Mobile Money",
+    "title": "Les parents paient depuis chez eux, à leur rythme.",
+    "text": "Plus besoin d'aller à la banque ou à l'école avec la somme entière. Le parent paie par MTN MoMo ou Orange Money, quand il veut, et autant de fois qu'il le faut pour solder sa tranche.",
+    "points": [
+      {
+        "title": "Par petits montants",
+        "text": "À partir de 5 000 FCFA par versement, un minimum que chaque école peut ajuster. Chaque versement s'ajoute à la tranche la plus ancienne, jusqu'à la solder."
+      },
+      {
+        "title": "Directement sur le compte de l'école",
+        "text": "L'argent arrive sur le compte marchand de votre école, ouvert chez un agrégateur de paiement. Il ne passe jamais par Payskool."
+      },
+      {
+        "title": "Moins d'espèces au guichet",
+        "text": "Chaque versement est tracé et apparaît aussitôt dans votre tableau, avec son reçu envoyé au parent."
+      },
+      {
+        "title": "Vous décidez qui paie les frais",
+        "text": "Les frais de transaction sont à la charge du parent ou pris en charge par l'école : c'est vous qui choisissez."
       }
     ]
   }

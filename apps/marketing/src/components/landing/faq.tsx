@@ -13,7 +13,7 @@ export function Faq() {
   const items = t.raw("items") as Item[];
 
   return (
-    <section id="faq" aria-labelledby="faq-title" className={`${section} bg-white`}>
+    <section id="faq" aria-labelledby="faq-title" className={section}>
       <div className={frame}>
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <h2 id="faq-title" className={sectionTitle}>

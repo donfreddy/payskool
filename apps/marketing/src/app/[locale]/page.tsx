@@ -6,6 +6,7 @@ import { Faq } from "@/components/landing/faq";
 import { FinalCta } from "@/components/landing/final-cta";
 import { Footer } from "@/components/landing/footer";
 import { Hero } from "@/components/landing/hero";
+import { MobileMoney } from "@/components/landing/mobile-money";
 import { Nav } from "@/components/landing/nav";
 import { Overview } from "@/components/landing/overview";
 import { Pilot } from "@/components/landing/pilot";
@@ -36,6 +37,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Desk />
         <Proof />
         <Overview />
+        <MobileMoney />
         <Reminders />
         <Pilot />
         <Faq />

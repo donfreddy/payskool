@@ -11,7 +11,7 @@ export function Reminders() {
   const rules = t.raw("rules") as string[];
 
   return (
-    <section id="relances" aria-labelledby="reminders-title" className={`${section} bg-white`}>
+    <section id="relances" aria-labelledby="reminders-title" className={section}>
       <div className={frame}>
         <div className="max-w-3xl">
           <p className={eyebrow}>{t("eyebrow")}</p>

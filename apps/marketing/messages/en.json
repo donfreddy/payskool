@@ -183,6 +183,7 @@
     "offer": [
       "Payskool free for the whole pilot",
       "The cash desk, the daily close and verifiable receipts",
+      "Mobile Money payment for parents, in small amounts",
       "Reminder, late notice and receipt SMS included",
       "Your pupils and instalments imported from your Excel files, with you",
       "Training for your cashiers and a direct WhatsApp line"
@@ -211,7 +212,7 @@
     "items": [
       {
         "q": "Where is Payskool today?",
-        "a": "The pilot programme is open. Features are switched on during the pilot, school by school, starting with the ones you need: cash desk, receipts, daily close, instalment schedule and SMS reminders. Mobile Money payment follows."
+        "a": "The pilot programme is open. Features are switched on during the pilot, school by school, starting with the ones you need: cash desk, receipts, daily close, instalment schedule, SMS reminders and Mobile Money payment."
       },
       {
         "q": "Will my cashiers accept it?",
@@ -238,8 +239,8 @@
         "a": "Messages go out during the day, Monday to Saturday, never more than two late notices a week for the same pupil, and they stop as soon as the instalment is paid. You can pause late notices for a family in difficulty."
       },
       {
-        "q": "Will parents be able to pay by Mobile Money?",
-        "a": "Yes, in a second phase: MTN MoMo and Orange Money, from home. The money will go straight to your school's merchant account, opened with a payment aggregator. It never passes through Payskool."
+        "q": "Can parents pay by Mobile Money, in several goes?",
+        "a": "Yes: MTN MoMo and Orange Money, from home, and in small amounts, above a minimum you set (5 000 FCFA by default). Each payment goes to the oldest instalment until it is settled. The money goes straight to your school's merchant account, opened with a payment aggregator, and never passes through Payskool. Transaction fees are paid by the parent or by the school, as you choose."
       },
       {
         "q": "How much does Payskool cost?",
@@ -405,6 +406,29 @@
       ],
       "note": "This payment is in the school's register.",
       "caption": "Example: scanning a receipt from a fictional school."
+    },
+    "momo": {
+      "label": "Example of an instalment paid by Mobile Money in several payments, for a fictional school: 15 000 FCFA paid out of 40 000.",
+      "school": "CS Sainte-Marie, Instalment 2",
+      "instalment": "Yann's instalment 2",
+      "paid": "15 000",
+      "total": "40 000 FCFA",
+      "remainingLabel": "Left to pay:",
+      "remaining": "25 000 FCFA",
+      "payments": [
+        {
+          "date": "Mon 12 Oct",
+          "method": "MTN MoMo",
+          "amount": "5 000"
+        },
+        {
+          "date": "Mon 19 Oct",
+          "method": "Orange Money",
+          "amount": "10 000"
+        }
+      ],
+      "cta": "Pay another amount",
+      "caption": "Example: an instalment paid in several goes, fictional school."
     }
   },
   "about": {
@@ -742,6 +766,29 @@
       {
         "title": "Several schools, one account",
         "text": "Switch from one school to another without changing tools."
+      }
+    ]
+  },
+  "momo": {
+    "eyebrow": "Mobile Money payment",
+    "title": "Parents pay from home, at their own pace.",
+    "text": "No more trips to the bank or the school with the full amount. Parents pay by MTN MoMo or Orange Money, whenever they want, and as many times as it takes to settle the instalment.",
+    "points": [
+      {
+        "title": "In small amounts",
+        "text": "From 5 000 FCFA per payment, a minimum each school can adjust. Each payment goes to the oldest instalment until it is settled."
+      },
+      {
+        "title": "Straight to the school's account",
+        "text": "The money lands in your school's merchant account, opened with a payment aggregator. It never passes through Payskool."
+      },
+      {
+        "title": "Less cash at the desk",
+        "text": "Every payment is recorded and shows at once in your dashboard, with its receipt sent to the parent."
+      },
+      {
+        "title": "You decide who pays the fees",
+        "text": "Transaction fees are paid by the parent or covered by the school: your choice."
       }
     ]
   }

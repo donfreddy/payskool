@@ -15,7 +15,7 @@ export function Pilot() {
   const steps = t.raw("steps") as Step[];
 
   return (
-    <section id="pilote" aria-labelledby="pilot-title" className={section}>
+    <section id="pilote" aria-labelledby="pilot-title" className={`${section} bg-white`}>
       <div className={`${frame} grid gap-16 lg:grid-cols-2 lg:gap-20`}>
         <div>
           <p className={eyebrow}>{t("eyebrow")}</p>
