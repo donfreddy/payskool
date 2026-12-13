@@ -130,7 +130,7 @@ export function RenewalBoard({ year }: { year: string }) {
               return (
                 <span
                   key={s.id}
-                  className="inline-flex items-center gap-1.5 rounded-md border border-amber-300 bg-card px-2 py-1 text-xs"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-payskool-brick/30 bg-card px-2 py-1 text-xs"
                 >
                   <StudentAvatar firstName={s.firstName} lastName={s.lastName} gender={s.gender} className="size-5 text-[8px]" />
                   <span className="font-medium text-foreground">{s.firstName} {s.lastName}</span>
