@@ -34,7 +34,7 @@ const BEFORE = MOMENTS.filter((moment) => moment.kind === "before");
 const AFTER = MOMENTS.filter((moment) => moment.kind === "after");
 
 const chip =
-  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-payskool-emerald peer-focus-visible:ring-offset-2 border-payskool-navy/15 bg-white text-payskool-navy/75 hover:border-payskool-navy/35 peer-checked:border-payskool-emerald peer-checked:bg-payskool-emerald-solid peer-checked:text-white";
+  "inline-flex min-h-10 min-w-14 cursor-pointer items-center justify-center rounded-lg border px-3 text-[14px] font-semibold whitespace-nowrap transition-colors select-none peer-focus-visible:ring-2 peer-focus-visible:ring-payskool-emerald peer-focus-visible:ring-offset-2 border-payskool-navy/15 bg-white text-payskool-navy/75 hover:border-payskool-navy/35 peer-checked:border-payskool-emerald-solid peer-checked:bg-payskool-emerald-solid peer-checked:text-white";
 
 /**
  * The reminder settings of the school app, reduced to what a promoter needs

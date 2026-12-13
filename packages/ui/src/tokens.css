@@ -36,7 +36,8 @@
 
 /*
  * Dark surfaces: the school dashboard in dark mode, and any navy island marked with the
- * `dark` class (e.g. the parent hero card). Status text switches to -400 shades (7:1 or more);
+ * `dark` class (e.g. the parent hero card). Status text switches to -400 shades (at least 5.7:1,
+ * tints included);
  * the -solid tokens do not change.
  */
 .dark {

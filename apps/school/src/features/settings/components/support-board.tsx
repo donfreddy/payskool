@@ -35,7 +35,7 @@ import { formatShortDate } from "@/lib/format";
 
 
 const STATUS_TONES: Record<TicketStatus, string> = {
-  OPEN: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
+  OPEN: "bg-payskool-amber/10 text-payskool-amber",
   ANSWERED: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
   RESOLVED: "bg-payskool-emerald/10 text-payskool-emerald",
 };

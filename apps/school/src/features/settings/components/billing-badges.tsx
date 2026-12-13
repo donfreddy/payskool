@@ -46,7 +46,7 @@ export function SubscriptionStatusBadge({
 
 const INVOICE_TONES: Record<InvoiceStatus, string> = {
   PAID: "bg-payskool-emerald/10 text-payskool-emerald",
-  OPEN: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
+  OPEN: "bg-payskool-amber/10 text-payskool-amber",
   OVERDUE: "bg-payskool-brick/10 text-payskool-brick",
 };
 

@@ -26,7 +26,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                 <div className={clsx(
                   "absolute -left-4.25 top-1 rounded-full bg-white p-1",
                   isPaid && "text-payskool-emerald",
-                  isDue && "text-amber-500",
+                  isDue && "text-payskool-amber",
                   isOverdue && "text-payskool-brick",
                   isUpcoming && "text-slate-400"
                 )}>
@@ -61,7 +61,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                     <div className={clsx(
                       "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold tracking-wider uppercase",
                       isPaid && "bg-payskool-emerald/10 text-payskool-emerald",
-                      isDue && "bg-amber-500/10 text-amber-600",
+                      isDue && "bg-payskool-amber/10 text-payskool-amber",
                       isOverdue && "bg-payskool-brick/10 text-payskool-brick",
                       isUpcoming && "bg-slate-100 text-slate-500"
                     )}>

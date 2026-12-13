@@ -41,9 +41,12 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 | Token (class suffix) | Hex | Meaning | Usage |
 | :--- | :--- | :--- | :--- |
 | `payskool-navy` | `#0F172A` | Brand | Primary buttons, headers, logo tile, shadcn `primary` |
-| `payskool-emerald` | `#047857` | Brand and **paid** | Pay and CTA buttons (white text 5.5:1), FCFA collected, "Payé" badges as text on a `/10` tint |
+| `payskool-emerald` | `#047857` | Brand and **paid** | FCFA collected, "Payé" badges as text on a `/10` tint (switches in dark) |
+| `payskool-emerald-solid` | `#047857` | Brand fill | Pay and CTA buttons, solid badges (white text 5.5:1, constant) |
 | `payskool-amber` | `#92400E` | **Due soon**, notices | Upcoming installments, warnings, informational accents, low recovery rate (50 to 75%) |
+| `payskool-amber-solid` | `#B45309` | Due-soon fill | Warning buttons, bars, chart fills (white text 5.0:1) |
 | `payskool-brick` | `#B91C1C` | **Overdue**, errors | Late installments, arrears, overdue amounts, failed sends, validation errors, recovery under 50% |
+| `payskool-brick-solid` | `#B91C1C` | Overdue fill | Solid overdue badges (30+ days), destructive actions (white text 6.5:1) |
 | `payskool-bg` | `#F8FAFC` | Neutral | Page canvas (slate-50) |
 | `payskool-muted` | `#64748B` | Neutral | Secondary text (slate-500) |
 | `payskool-border` | `#E2E8F0` | Neutral | Borders and dividers (slate-200) |
@@ -53,7 +56,7 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 * **Status badges** use the soft style: `bg-<token>/10 text-<token>`.
 * **Dark mode** follows the `.dark` class (next-themes), for both the tokens and `dark:` utilities (`@custom-variant dark` in `global.css`). In dark, emerald, amber and brick switch to their -400 shades in `tokens.css`; never hardcode a dark variant in a component. A navy island inside a light page (e.g. the parent hero card) gets the `dark` class so its status text stays readable.
 * **Destructive** (shadcn) uses the same red as `payskool-brick-solid` in light mode (shadcn's darker red in dark mode).
-* **Not status colors:** member roles use neutral hues (violet, sky, navy), never emerald, amber or brick. `brand-orange` and `brand-cyan` in `global.css` are chart series colors only.
+* **Not status colors:** member roles use neutral hues (navy, violet, sky, slate), never emerald, amber or brick. `brand-orange` and `brand-cyan` in `global.css` are chart series colors only.
 * The logo check keeps `#059669` on purpose: brighter than the UI emerald on the navy tile.
 
 ### Provider Badge Colors (Mobile Money Integrations)
@@ -103,7 +106,7 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 
 ### B. Buttons & Touch Targets
 * **Primary Button (Navy):** `bg-slate-900 hover:bg-slate-800 text-white font-medium rounded-lg px-4 py-2`
-* **Finance Action Button (Emerald):** `bg-payskool-emerald hover:bg-emerald-800 text-white font-semibold rounded-lg px-4 py-2 shadow-sm`
+* **Finance Action Button (Emerald):** `bg-payskool-emerald-solid hover:bg-emerald-800 text-white font-semibold rounded-lg px-4 py-2 shadow-sm`
 * **Mobile Touch Targets:** Minimum height of `48px` (`h-12`) for all mobile buttons.
 
 ---

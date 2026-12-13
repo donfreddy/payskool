@@ -95,19 +95,19 @@ const periodData: Record<string, { mois: string; encaisse: number; objectif: num
 const paymentMixPeriod: Record<string, PaymentMix[]> = {
   week: [
     { mode: "Orange Money", value: 48, color: "var(--color-brand-orange)" },
-    { mode: "MTN MoMo", value: 31, color: "var(--color-warning)" },
+    { mode: "MTN MoMo", value: 31, color: "var(--color-payskool-amber-solid)" },
     { mode: "Wave", value: 15, color: "var(--color-brand-cyan)" },
     { mode: "Espèces", value: 6, color: "var(--color-muted-foreground)" },
   ],
   month: [
     { mode: "Orange Money", value: 42, color: "var(--color-brand-orange)" },
-    { mode: "MTN MoMo", value: 28, color: "var(--color-warning)" },
+    { mode: "MTN MoMo", value: 28, color: "var(--color-payskool-amber-solid)" },
     { mode: "Wave", value: 18, color: "var(--color-brand-cyan)" },
     { mode: "Espèces", value: 12, color: "var(--color-muted-foreground)" },
   ],
   year: [
     { mode: "Orange Money", value: 35, color: "var(--color-brand-orange)" },
-    { mode: "MTN MoMo", value: 25, color: "var(--color-warning)" },
+    { mode: "MTN MoMo", value: 25, color: "var(--color-payskool-amber-solid)" },
     { mode: "Wave", value: 20, color: "var(--color-brand-cyan)" },
     { mode: "Espèces", value: 20, color: "var(--color-muted-foreground)" },
   ],
@@ -352,7 +352,7 @@ export function ChartsRow({ year }: { year: string }) {
                 {levels.map((l) => (
                   <Cell
                     key={l.niveau}
-                    fill={l.taux >= 80 ? "var(--color-success)" : "var(--color-warning)"}
+                    fill={l.taux >= 80 ? "var(--color-success)" : "var(--color-payskool-amber-solid)"}
                   />
                 ))}
               </Bar>

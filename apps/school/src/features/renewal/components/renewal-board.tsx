@@ -116,7 +116,7 @@ export function RenewalBoard({ year }: { year: string }) {
       )}
 
       {inArrears.length > 0 && (
-        <section className="rounded-xl border border-amber-300 bg-amber-50/60 p-4 shadow-sm">
+        <section className="rounded-xl border border-payskool-brick/30 bg-payskool-brick/10 p-4 shadow-sm">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-foreground">
             <RefreshCcw className="size-4 text-payskool-brick" /> Arriérés reportés
           </h2>

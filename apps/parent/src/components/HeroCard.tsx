@@ -22,7 +22,7 @@ export function HeroCard({ school, totalRemaining, onPayClick }: HeroCardProps) 
           </div>
           
           <div className="mb-8">
-            <div className="text-[11px] font-bold uppercase tracking-[0.15em] text-payskool-emerald/80 mb-1.5">
+            <div className="text-[11px] font-bold uppercase tracking-[0.15em] text-payskool-emerald mb-1.5">
               Reste total à payer
             </div>
             <div className="text-[40px] leading-none font-extrabold text-white tracking-tighter">
