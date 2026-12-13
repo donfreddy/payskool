@@ -14,6 +14,20 @@
 * **Target Audience:** School Owners/Promoters, School Directors, Cashiers, and Parents.
 * **Brand Archetype:** High-Trust Fintech, Crisp, Professional, Frictionless. Inspired by Stripe, Linear, and Vercel.
 
+### Logo & App Icon
+
+* **Mark:** a white "P" on a navy tile (`#0F172A`), with an emerald check (`#059669`) on its bowl: a fee paid on time.
+* **Wordmark:** `payskool`, lowercase, one color, Geist Bold, tracking `-0.035em`. Never split it into two colors, and never write `PAYS|KOOL` (French readers see "pays").
+* **Source of truth:** master SVGs in `packages/ui/brand/`. In code, always use `Logo` or `LogoMark` from `@payskool/ui/components/payskool/logo`; never rebuild the logo from a Lucide icon.
+* **Variants:**
+  * `default`: navy tile, for light surfaces.
+  * `inverse`: white tile, for dark surfaces where the navy tile disappears.
+  * `mono`: glyph only in `currentColor`, check knocked out. For print and thermal receipts.
+  * Maskable (full-bleed, no corner radius): PWA maskable icon and `apple-icon` only.
+* **Minimum size:** 16px for the mark (the check fades below 32px, the P stays readable). Keep clear space of at least half the mark's width around the lockup.
+* **Avoid:** blue instead of navy, italic or slanted P, shadows, gradients, recoloring the check. Navy plus a P sits close to PayPal; the emerald check is what keeps the mark distinct.
+* **Generated files:** `favicon.ico` (16/32/48), `icon.svg` and `apple-icon.png` in each Next.js `app/` folder; favicon set, 192/512/maskable PNGs and `manifest.webmanifest` in `apps/parent/public/`. Regenerate them from the master SVGs whenever the mark changes.
+
 ---
 
 ## 2. COLOR PALETTE & TAILWIND TOKENS
@@ -43,7 +57,7 @@ The interface uses a **Light Mode First** aesthetic focused on financial securit
 
 ## 3. TYPOGRAPHY & ICONOGRAPHY
 
-* **Font Family:** `Inter`, `Geist Sans`, or system sans-serif fallback.
+* **Font Family:** `Geist Sans` in every app (`next/font` in the Next.js apps, `@fontsource-variable/geist` in the parent PWA), system sans-serif as fallback. `Geist Mono` with `tabular-nums` for amounts on receipts and ledgers.
 * **Icon Set:** Strictly use **Lucide Icons** (`lucide-react` / `lucide-vue-next`). Do not mix icon libraries.
 * **Monetary Values Rules:**
   * Always format currency clearly: `50.000 FCFA` or `XAF`.
