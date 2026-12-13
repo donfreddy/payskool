@@ -12,6 +12,7 @@ import { BottomSheet } from './components/BottomSheet';
 import { NotificationsModal } from './components/NotificationsModal';
 import { PaymentFlowModal } from './components/PaymentFlowModal';
 import { Check, ArrowRight } from 'lucide-react';
+import { LogoMark } from '@payskool/ui/components/payskool/logo';
 import { parentProfile } from './mocks/dashboardData';
 import type { Installment } from './types/models';
 import clsx from 'clsx';
@@ -67,6 +68,11 @@ function AppContent() {
               </div>
               <ReceiptsList receipts={activeStudent.recentReceipts.slice(0, 3)} />
             </div>
+
+            {/* The school leads; Payskool stays a discreet endorsement. */}
+            <p className="flex items-center justify-center gap-1.5 pb-6 text-xs font-medium text-slate-500">
+              <LogoMark size={14} /> Propulsé par payskool
+            </p>
           </main>
         </>
       )}

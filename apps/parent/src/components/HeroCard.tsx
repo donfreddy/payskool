@@ -18,7 +18,7 @@ export function HeroCard({ school, totalRemaining, onPayClick }: HeroCardProps) 
         
         <div className="relative p-6">
           <div className="inline-flex items-center rounded-full bg-white/10 px-3 py-1.5 text-[11px] font-bold text-white/90 backdrop-blur-md border border-white/5 mb-5 shadow-sm">
-            {school.name} <span className="opacity-50 ml-1.5 font-medium">• {school.academicYear}</span>
+            Année scolaire {school.academicYear}
           </div>
           
           <div className="mb-8">

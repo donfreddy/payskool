@@ -131,7 +131,8 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 ### B. Parent Mobile PWA (Paiement Mobile Money)
 
 * **Viewport:** Mobile-First optimized layout (390px–412px focus).
-* **Header:** Student selector tab (e.g., `"Marc K. Jr — 6ème A"`) with a notification bell.
+* **Header:** the active child's school leads (logo, or initials on a navy tile, plus its name), then the student selector and the notification bell. Parents know their school, not Payskool.
+* **Endorsement:** Payskool appears only as a discreet "Propulsé par payskool" line with the small mark, at the end of the home screen.
 * **Hero Card:** Dark gradient card (`bg-slate-900`) showing total balance due in large white text with a glowing Emerald Green CTA: `"Payer via Mobile Money"`.
 * **Payment Timeline:** Vertical timeline showing installment steps (Tranches) with visual checkmarks and status badges.
 * **Fixed Bottom Navigation:** Sticky bottom bar with 4 primary destinations (Accueil, Reçus, Élève, Support WhatsApp).

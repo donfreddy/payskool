@@ -4,6 +4,8 @@ export interface School {
   id: string;
   name: string;
   academicYear: string;
+  /** School logo, shown in the header when the school has uploaded one. */
+  logoUrl?: string;
 }
 
 export interface Installment {
