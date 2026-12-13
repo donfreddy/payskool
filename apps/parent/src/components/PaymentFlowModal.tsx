@@ -45,7 +45,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
         {/* Header (Only for form) */}
         {step === 'form' && (
           <div className="px-6 pt-6 pb-4 flex items-center justify-between border-b border-slate-100 shrink-0">
-            <h2 className="text-xl font-extrabold text-payskool-navy">Paiement</h2>
+            <h2 className="text-xl font-bold text-payskool-navy">Paiement</h2>
             <button 
               onClick={onClose}
               className="p-2 -mr-2 text-slate-400 hover:bg-slate-50 rounded-full transition-colors"
@@ -64,7 +64,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 <span className="block text-sm font-bold text-slate-500 mb-1">
                   {installmentTitle ?? 'Montant à régler'}
                 </span>
-                <span className="block text-4xl font-extrabold text-payskool-navy tracking-tighter">
+                <span className="block text-4xl font-bold text-payskool-navy tracking-tighter">
                   {amount.toLocaleString('fr-FR')} <span className="text-lg text-slate-400 font-bold">FCFA</span>
                 </span>
               </div>
@@ -146,7 +146,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 </div>
               </div>
               
-              <h3 className="text-xl font-extrabold text-payskool-navy mb-3 text-center">Validation requise</h3>
+              <h3 className="text-xl font-bold text-payskool-navy mb-3 text-center">Validation requise</h3>
               <p className="text-sm font-medium text-slate-500 text-center leading-relaxed mb-6">
                 Veuillez consulter votre téléphone (<strong className="text-slate-700">{phone}</strong>) et entrer votre code secret pour valider la transaction.
               </p>
@@ -165,7 +165,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 <CircleCheck className="w-14 h-14 text-payskool-emerald" />
               </div>
               
-              <h3 className="text-2xl font-extrabold text-payskool-navy mb-2 text-center">Paiement réussi !</h3>
+              <h3 className="text-2xl font-bold text-payskool-navy mb-2 text-center">Paiement réussi !</h3>
               <p className="text-sm font-medium text-slate-500 text-center mb-8">
                 Votre transaction de {amount.toLocaleString('fr-FR')} FCFA a été validée avec succès.
               </p>

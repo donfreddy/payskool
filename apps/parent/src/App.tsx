@@ -115,7 +115,7 @@ function AppContent() {
                         <div>
                           <span className="block text-sm font-bold text-payskool-navy">{child.name}</span>
                           <span className="block text-xs font-medium text-slate-500 mt-0.5">Classe : {child.grade} · Année {child.school.academicYear}</span>
-                          <span className="block text-sm font-extrabold text-slate-800 mt-1">{child.totalRemaining.toLocaleString('fr-FR')} FCFA</span>
+                          <span className="block text-sm font-bold text-slate-800 mt-1">{child.totalRemaining.toLocaleString('fr-FR')} FCFA</span>
                         </div>
                       </div>
                       {isActive && (

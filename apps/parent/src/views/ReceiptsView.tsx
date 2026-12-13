@@ -7,7 +7,7 @@ export function ReceiptsView() {
 
   return (
     <div className="pt-20 px-4 pb-28">
-      <h1 className="text-2xl font-extrabold text-payskool-navy mb-6 tracking-tight">Historique des reçus</h1>
+      <h1 className="text-2xl font-bold text-payskool-navy mb-6 tracking-tight">Historique des reçus</h1>
       
       <div className="space-y-4">
         {allReceipts.map(receipt => (
@@ -29,7 +29,7 @@ export function ReceiptsView() {
                 </div>
               </div>
               <div className="text-right">
-                <span className="block text-sm font-extrabold text-slate-800">{receipt.amount.toLocaleString('fr-FR')} FCFA</span>
+                <span className="block text-sm font-bold text-slate-800">{receipt.amount.toLocaleString('fr-FR')} FCFA</span>
                 <span className="block text-xs font-bold text-slate-400 mt-0.5">{receipt.date}</span>
               </div>
             </div>

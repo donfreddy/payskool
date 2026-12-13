@@ -27,7 +27,7 @@ export function SupportView() {
 
   return (
     <div className="pt-20 px-4 pb-28">
-      <h1 className="text-2xl font-extrabold text-payskool-navy mb-6 tracking-tight">Assistance</h1>
+      <h1 className="text-2xl font-bold text-payskool-navy mb-6 tracking-tight">Assistance</h1>
 
       {/* Primary Action */}
       <a 
@@ -41,7 +41,7 @@ export function SupportView() {
             <MessageCircle className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h2 className="text-lg font-extrabold mb-1">Support WhatsApp</h2>
+            <h2 className="text-lg font-bold mb-1">Support WhatsApp</h2>
             <p className="text-sm font-medium text-white/90">Réponse en moins de 5 minutes</p>
           </div>
         </div>

@@ -34,7 +34,7 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
               {t("back")}
             </Link>
             
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-payskool-navy mb-6">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-payskool-navy mb-6">
               {t(`${slug}.title` as any)}
             </h1>
             

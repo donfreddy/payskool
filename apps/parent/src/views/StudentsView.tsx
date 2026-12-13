@@ -16,7 +16,7 @@ export function StudentsView({ onSelectStudent }: StudentsViewProps) {
 
   return (
     <div className="pt-20 px-4 pb-28">
-      <h1 className="text-2xl font-extrabold text-payskool-navy mb-6 tracking-tight">Espace Famille</h1>
+      <h1 className="text-2xl font-bold text-payskool-navy mb-6 tracking-tight">Espace Famille</h1>
 
       {/* Parent Profile Card */}
       <div className="mb-6 bg-white rounded-2xl p-4 border border-slate-200 shadow-sm flex items-center gap-4">
@@ -25,7 +25,7 @@ export function StudentsView({ onSelectStudent }: StudentsViewProps) {
         </div>
         <div>
           <span className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-0.5">Compte Parent</span>
-          <span className="block text-sm font-extrabold text-payskool-navy">{parentProfile.phone}</span>
+          <span className="block text-sm font-bold text-payskool-navy">{parentProfile.phone}</span>
         </div>
       </div>
 
@@ -33,7 +33,7 @@ export function StudentsView({ onSelectStudent }: StudentsViewProps) {
       <section className="rounded-2xl p-6 bg-payskool-navy shadow-lg mb-8 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-32 h-32 bg-payskool-emerald/20 blur-2xl pointer-events-none rounded-full"></div>
         <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Total famille à payer</p>
-        <p className="text-3xl font-extrabold text-white mb-2">{totalFamilyDue.toLocaleString('fr-FR')} FCFA</p>
+        <p className="text-3xl font-bold text-white mb-2">{totalFamilyDue.toLocaleString('fr-FR')} FCFA</p>
         <p className="text-sm font-medium text-slate-300">{students.length} enfants inscrits</p>
       </section>
 
@@ -76,7 +76,7 @@ export function StudentsView({ onSelectStudent }: StudentsViewProps) {
                           <div>
                             <span className="block text-sm font-bold text-payskool-navy">{child.name}</span>
                             <span className="block text-xs font-medium text-slate-500 mt-0.5">Classe : {child.grade} · Année {child.school.academicYear}</span>
-                            <span className="block text-sm font-extrabold text-slate-800 mt-1">{child.totalRemaining.toLocaleString('fr-FR')} FCFA</span>
+                            <span className="block text-sm font-bold text-slate-800 mt-1">{child.totalRemaining.toLocaleString('fr-FR')} FCFA</span>
                           </div>
                         </div>
                         

@@ -32,7 +32,7 @@ export function ProviderLogo({
   return (
     <span
       className={cn(
-        "flex size-10 shrink-0 items-center justify-center rounded-xl text-[10px] font-black tracking-tight",
+        "flex size-10 shrink-0 items-center justify-center rounded-xl text-[10px] font-bold tracking-tight",
         brand.tile,
         brand.mono,
         className,

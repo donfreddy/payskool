@@ -25,7 +25,7 @@ export function HeroCard({ school, totalRemaining, onPayClick }: HeroCardProps) 
             <div className="text-[11px] font-bold uppercase tracking-[0.15em] text-payskool-emerald mb-1.5">
               Reste total à payer
             </div>
-            <div className="text-[40px] leading-none font-extrabold text-white tracking-tighter">
+            <div className="text-[40px] leading-none font-bold text-white tracking-tighter">
               {totalRemaining.toLocaleString('fr-FR')} <span className="text-xl font-bold text-white/50 tracking-normal">FCFA</span>
             </div>
           </div>

@@ -73,7 +73,7 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
               </svg>
             </button>
-            <h1 className="text-xl font-extrabold text-payskool-navy tracking-tight">Notifications</h1>
+            <h1 className="text-xl font-bold text-payskool-navy tracking-tight">Notifications</h1>
           </div>
           <button className="text-xs font-bold text-payskool-emerald hover:bg-payskool-emerald/10 px-3 py-1.5 rounded-full transition-colors">
             Tout marquer lu

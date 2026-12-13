@@ -92,22 +92,22 @@ export default function AboutPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
               <div>
-                <div className="text-5xl font-extrabold text-payskool-emerald mb-4">{t("impact1Val")}</div>
+                <div className="text-5xl font-bold text-payskool-emerald mb-4">{t("impact1Val")}</div>
                 <h4 className="text-lg font-semibold mb-2">{t("impact1Title")}</h4>
                 <p className="text-white/70 text-sm leading-relaxed">{t("impact1Desc")}</p>
               </div>
               <div>
-                <div className="text-5xl font-extrabold text-payskool-emerald mb-4">{t("impact2Val")}</div>
+                <div className="text-5xl font-bold text-payskool-emerald mb-4">{t("impact2Val")}</div>
                 <h4 className="text-lg font-semibold mb-2">{t("impact2Title")}</h4>
                 <p className="text-white/70 text-sm leading-relaxed">{t("impact2Desc")}</p>
               </div>
               <div>
-                <div className="text-5xl font-extrabold text-payskool-emerald mb-4">{t("impact3Val")}</div>
+                <div className="text-5xl font-bold text-payskool-emerald mb-4">{t("impact3Val")}</div>
                 <h4 className="text-lg font-semibold mb-2">{t("impact3Title")}</h4>
                 <p className="text-white/70 text-sm leading-relaxed">{t("impact3Desc")}</p>
               </div>
               <div>
-                <div className="text-5xl font-extrabold text-payskool-emerald mb-4">{t("impact4Val")}</div>
+                <div className="text-5xl font-bold text-payskool-emerald mb-4">{t("impact4Val")}</div>
                 <h4 className="text-lg font-semibold mb-2">{t("impact4Title")}</h4>
                 <p className="text-white/70 text-sm leading-relaxed">{t("impact4Desc")}</p>
               </div>
