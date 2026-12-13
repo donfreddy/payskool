@@ -1,4 +1,5 @@
-import { ChevronDown, Bell, ShieldCheck } from 'lucide-react';
+import { ChevronDown, Bell } from 'lucide-react';
+import { Logo } from '@payskool/ui/components/payskool/logo';
 import { useActiveStudent } from '../contexts/ActiveStudentContext';
 
 interface HeaderProps {
@@ -12,12 +13,7 @@ export function Header({ onSwitchStudentClick, onNotificationsClick }: HeaderPro
   return (
     <header className="sticky top-0 z-50 bg-slate-50/80 backdrop-blur-md px-4 py-4 flex items-center justify-between">
       {/* Left: Logo */}
-      <div className="flex items-center gap-1.5">
-        <ShieldCheck className="w-5 h-5 text-emeraude" />
-        <span className="font-extrabold tracking-tight text-slate-navy">
-          PAYS<span className="text-emeraude">KOOL</span>
-        </span>
-      </div>
+      <Logo size={24} />
 
       {/* Center: Student Selector */}
       <button 
