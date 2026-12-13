@@ -1,4 +1,4 @@
-import { CreditCard, Info, AlertTriangle } from 'lucide-react';
+import { CreditCard, Info, TriangleAlert } from 'lucide-react';
 import clsx from 'clsx';
 
 interface Notification {
@@ -48,7 +48,7 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
       case 'payment':
         return <CreditCard className="w-5 h-5 text-payskool-emerald" />;
       case 'alert':
-        return <AlertTriangle className="w-5 h-5 text-amber-500" />;
+        return <TriangleAlert className="w-5 h-5 text-amber-500" />;
       case 'info':
         return <Info className="w-5 h-5 text-blue-500" />;
     }

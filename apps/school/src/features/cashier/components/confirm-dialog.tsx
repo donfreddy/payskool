@@ -1,5 +1,5 @@
 import { Button } from "@payskool/ui/components/ui/button";
-import { AlertTriangle, Check, X } from "lucide-react";
+import { TriangleAlert, Check, X } from "lucide-react";
 
 import type { FakeStudent } from "@/core/mocks/fake-data";
 import { allocateFIFO } from "@/lib/fees";
@@ -39,7 +39,7 @@ export function ConfirmDialog({
         </button>
 
         <div className="flex items-center gap-2 text-payskool-emerald">
-          <AlertTriangle className="size-5" />
+          <TriangleAlert className="size-5" />
           <h2 className="text-base font-bold text-foreground">Confirmer l’encaissement</h2>
         </div>
 

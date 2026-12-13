@@ -1,6 +1,7 @@
 import { Badge } from "@payskool/ui/components/ui/badge";
 import { cn } from "@payskool/ui/utils";
-import { CheckCircle2, CircleDollarSign, Clock3, AlertTriangle, Ban } from "lucide-react";
+import { CircleDollarSign, Clock3, Ban } from "lucide-react";
+import { IconOverdue, IconPaid } from "@payskool/ui/components/payskool/domain-icons";
 import type { LucideIcon } from "lucide-react";
 
 import type { PaymentStatus } from "@/lib/fees";
@@ -9,7 +10,7 @@ import { PAYMENT_STATUS_LABELS } from "@/lib/fees";
 const config: Record<PaymentStatus, { variant: string; icon: LucideIcon }> = {
   PAID: {
     variant: "bg-payskool-emerald/10 text-payskool-emerald",
-    icon: CheckCircle2,
+    icon: IconPaid,
   },
   AHEAD: {
     variant: "bg-cyan-100 text-cyan-700",
@@ -21,7 +22,7 @@ const config: Record<PaymentStatus, { variant: string; icon: LucideIcon }> = {
   },
   OVERDUE: {
     variant: "bg-payskool-brick/10 text-payskool-brick",
-    icon: AlertTriangle,
+    icon: IconOverdue,
   },
   UNPAID: {
     variant: "bg-secondary text-muted-foreground",

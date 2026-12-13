@@ -11,6 +11,7 @@ export * from './components/ui/skeleton'
 // PAYSKOOL domain components
 export * from './components/payskool/stat-card'
 export * from './components/payskool/logo'
+export * from './components/payskool/domain-icons'
 
 // Utilities
 export * from './lib/utils'

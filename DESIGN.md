@@ -67,6 +67,25 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 
 * **Font Family:** `Geist Sans` in every app (`next/font` in the Next.js apps, `@fontsource-variable/geist` in the parent PWA), system sans-serif as fallback. In the Next.js apps, `Geist Mono` with `tabular-nums` for amounts on receipts and ledgers. The parent PWA does not load Geist Mono yet: add `@fontsource-variable/geist-mono` before using `font-mono` there.
 * **Icon Set:** Strictly use **Lucide Icons** (`lucide-react` / `lucide-vue-next`). Do not mix icon libraries.
+* **Domain icons:** business concepts use the aliases from `@payskool/ui/components/payskool/domain-icons`, never a raw Lucide name, so one concept keeps one icon everywhere:
+
+  | Concept | Alias | Lucide icon |
+  | :--- | :--- | :--- |
+  | Encaissements | `IconCollection` | `HandCoins` |
+  | Guichet caisse | `IconCashDesk` | `Banknote` |
+  | Paiements en ligne, Mobile Money | `IconMobileMoney` | `Smartphone` |
+  | Intégrations paiement | `IconIntegrations` | `Plug` |
+  | Reçus | `IconReceipt` | `ReceiptText` |
+  | Grilles tarifaires | `IconFeeStructure` | `Tags` |
+  | Échéances, tranches | `IconDueDate` | `CalendarClock` |
+  | Bourses et réductions | `IconDiscount` | `BadgePercent` |
+  | Payé | `IconPaid` | `CircleCheck` |
+  | Impayé, en retard | `IconOverdue` | `Hourglass` |
+  | Relances SMS | `IconReminder` | `MessageSquareText` |
+  | Taux de recouvrement | `IconCollectionRate` | `ChartPie` |
+  | École | `IconSchool` | `School` |
+
+  Generic UI icons (chevrons, close, search, menu) are imported from `lucide-react` directly. Use current Lucide names (`TriangleAlert`, `CircleCheck`, `ChartPie`), not the deprecated aliases (`AlertTriangle`, `CheckCircle2`, `PieChart`).
 * **Monetary Values Rules:**
   * Always format currency clearly: `50.000 FCFA` or `XAF`.
   * Money figures must be bold (`font-bold` or `font-semibold`) and use `text-payskool-navy` or `text-payskool-emerald`.

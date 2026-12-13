@@ -1,4 +1,4 @@
-import { AlertTriangle, FileText, TrendingUp } from "lucide-react";
+import { TriangleAlert, FileText, TrendingUp } from "lucide-react";
 
 import { PageHeader } from "@/components/layout/page-header";
 import { ReadOnlyArchiveBanner } from "@/components/layout/read-only-archive-banner";
@@ -21,7 +21,7 @@ export default async function OverduePage({ params, searchParams }: OverduePageP
         breadcrumbs={[
           { label: "Finance", icon: FileText },
           { label: "Rapports & Recouvrement", icon: TrendingUp },
-          { label: "Impayés & relances", icon: AlertTriangle },
+          { label: "Impayés & relances", icon: TriangleAlert },
         ]}
         title="Impayés & relances"
         subtitle={`Élèves de ${academicYear} en défaut de paiement, latence des échéances et relances des parents, mode d'emploi de la campagne.`}

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { X, Smartphone, Loader2, CheckCircle2, ReceiptText } from 'lucide-react';
+import { X, Smartphone, Loader2, CircleCheck, ReceiptText } from 'lucide-react';
 import clsx from 'clsx';
 
 interface PaymentFlowModalProps {
@@ -162,7 +162,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
           {step === 'success' && (
             <div className="p-8 pb-safe flex flex-col items-center justify-center min-h-[400px] animate-in fade-in zoom-in-95 duration-500">
               <div className="w-24 h-24 bg-payskool-emerald/10 rounded-full flex items-center justify-center mb-6">
-                <CheckCircle2 className="w-14 h-14 text-payskool-emerald" />
+                <CircleCheck className="w-14 h-14 text-payskool-emerald" />
               </div>
               
               <h3 className="text-2xl font-extrabold text-payskool-navy mb-2 text-center">Paiement réussi !</h3>

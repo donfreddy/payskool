@@ -1,32 +1,35 @@
 import {
   LayoutDashboard,
-  Wallet,
   Users,
   List,
   Upload,
-  ArrowRightLeft,
-  ReceiptText,
-  FileText,
   CalendarRange,
-  BadgePercent,
   TrendingUp,
-  PieChart,
-  AlertTriangle,
-  Bell,
   SlidersHorizontal,
   History,
   UserCheck,
   UserCog,
-  School,
-  CreditCard,
   CircleDollarSign,
   LifeBuoy,
-  Inbox,
   type LucideIcon,
 } from "lucide-react";
+import {
+  IconCashDesk,
+  IconCollection,
+  IconCollectionRate,
+  IconDiscount,
+  IconDueDate,
+  IconFeeStructure,
+  IconIntegrations,
+  IconMobileMoney,
+  IconOverdue,
+  IconReceipt,
+  IconReminder,
+  IconSchool,
+} from "@payskool/ui/components/payskool/domain-icons";
 
 // SUPER_ADMIN volontairement absent : sans membership sur une école (cf. doc apps/platform),
-// un accès staff passe par l'impersonation — équivalent OWNER le temps de la session,
+// un accès staff passe par l'impersonation, équivalent OWNER le temps de la session,
 // jamais un rôle distinct dans ce menu.
 export type Role = "OWNER" | "SCHOOL_ADMIN" | "CASHIER";
 
@@ -63,7 +66,7 @@ const buildNavSections = (schoolId: string): NavSection[] => [
       {
         title: "Guichet Caisse",
         href: `/${schoolId}/cashier`,
-        icon: Wallet,
+        icon: IconCashDesk,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN", "CASHIER"],
       },
       {
@@ -99,36 +102,36 @@ const buildNavSections = (schoolId: string): NavSection[] => [
       {
         title: "Encaissements",
         href: `/${schoolId}/transactions`,
-        icon: ArrowRightLeft,
+        icon: IconCollection,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
       },
       {
         title: "Reçus",
         href: `/${schoolId}/receipts`,
-        icon: ReceiptText,
+        icon: IconReceipt,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN", "CASHIER"],
       },
       {
         title: "Paiements en ligne",
         href: `/${schoolId}/payments`,
-        icon: Inbox,
+        icon: IconMobileMoney,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN", "CASHIER"],
       },
       {
         title: "Grilles Tarifaires",
-        icon: FileText,
+        icon: IconFeeStructure,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
         items: [
           {
             title: "Grilles par classe & échéances",
             href: `/${schoolId}/fees/structures`,
-            icon: CalendarRange,
+            icon: IconDueDate,
             allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
           },
           {
             title: "Bourses & réductions individuelles",
             href: `/${schoolId}/fees/discounts`,
-            icon: BadgePercent,
+            icon: IconDiscount,
             allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
           },
         ],
@@ -141,13 +144,13 @@ const buildNavSections = (schoolId: string): NavSection[] => [
           {
             title: "Taux de recouvrement",
             href: `/${schoolId}/reports/collection`,
-            icon: PieChart,
+            icon: IconCollectionRate,
             allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
           },
           {
             title: "Impayés & relances",
             href: `/${schoolId}/reports/overdue`,
-            icon: AlertTriangle,
+            icon: IconOverdue,
             allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
           },
         ],
@@ -159,7 +162,7 @@ const buildNavSections = (schoolId: string): NavSection[] => [
     items: [
       {
         title: "Relances & Notifications",
-        icon: Bell,
+        icon: IconReminder,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
         items: [
           {
@@ -201,13 +204,13 @@ const buildNavSections = (schoolId: string): NavSection[] => [
       {
         title: "École",
         href: `/${schoolId}/settings/school`,
-        icon: School,
+        icon: IconSchool,
         allowedRoles: ["OWNER", "SCHOOL_ADMIN"],
       },
       {
         title: "Intégrations Paiement",
         href: `/${schoolId}/settings/payment-providers`,
-        icon: CreditCard,
+        icon: IconIntegrations,
         allowedRoles: ["OWNER"],
       },
       {

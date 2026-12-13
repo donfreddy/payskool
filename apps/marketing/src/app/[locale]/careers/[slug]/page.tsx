@@ -2,7 +2,7 @@ import { Nav } from "@/components/landing/nav";
 import { Footer } from "@/components/landing/footer";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { ArrowLeft, MapPin, Briefcase, Building, CheckCircle2, ArrowRight } from "lucide-react";
+import { ArrowLeft, MapPin, Briefcase, Building, CircleCheck, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
 
 // Kept out of search engines until the openings are confirmed.
@@ -75,7 +75,7 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
                   <ul className="space-y-4">
                     {[1, 2, 3].map((num) => (
                       <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
+                        <CircleCheck className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.resp${num}` as any)}</span>
                       </li>
                     ))}
@@ -88,7 +88,7 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
                   <ul className="space-y-4">
                     {[1, 2, 3].map((num) => (
                       <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
+                        <CircleCheck className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.req${num}` as any)}</span>
                       </li>
                     ))}
@@ -101,7 +101,7 @@ export default async function JobDetailsPage({ params }: { params: Promise<{ loc
                   <ul className="space-y-4">
                     {[1, 2].map((num) => (
                       <li key={num} className="flex gap-3 text-payskool-muted leading-relaxed">
-                        <CheckCircle2 className="w-6 h-6 text-payskool-emerald shrink-0" />
+                        <CircleCheck className="w-6 h-6 text-payskool-emerald shrink-0" />
                         <span>{t(`${slug}.ben${num}` as any)}</span>
                       </li>
                     ))}

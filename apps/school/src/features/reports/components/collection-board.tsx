@@ -1,7 +1,7 @@
 "use client";
 
 import { cn } from "@payskool/ui/utils";
-import { CalendarClock, Landmark, Megaphone, Percent, PieChart, Users } from "lucide-react";
+import { CalendarClock, Landmark, Megaphone, Percent, ChartPie, Users } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 
 import { TxMethodBadge } from "@/components/shared/tx-method-badge";
@@ -159,7 +159,7 @@ export function CollectionBoard({
             )}
           </p>
           <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
-            <PieChart className="size-3.5" /> 8 grilles · 3 tranches chacune
+            <ChartPie className="size-3.5" /> 8 grilles · 3 tranches chacune
           </p>
         </section>
       </div>

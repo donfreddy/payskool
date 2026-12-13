@@ -4,8 +4,8 @@ import { Button } from "@payskool/ui/components/ui/button";
 import { cn } from "@payskool/ui/utils";
 import {
   ArrowLeft,
-  AlertTriangle,
-  CheckCircle2,
+  TriangleAlert,
+  CircleCheck,
   DatabaseZap,
   RotateCcw,
   X,
@@ -61,7 +61,7 @@ export function StepPreview({
       <section className="grid gap-3 sm:grid-cols-3">
         <SummaryChip
           tone="emerald"
-          icon={<CheckCircle2 className="size-4" />}
+          icon={<CircleCheck className="size-4" />}
           label="Lignes valides"
           value={String(report.valid)}
         />
@@ -73,7 +73,7 @@ export function StepPreview({
         />
         <SummaryChip
           tone={hasErrors ? "brick" : "slate"}
-          icon={hasErrors ? <AlertTriangle className="size-4" /> : <X className="size-4" />}
+          icon={hasErrors ? <TriangleAlert className="size-4" /> : <X className="size-4" />}
           label="Lignes en erreur"
           value={String(report.errors)}
         />
@@ -124,9 +124,9 @@ export function StepPreview({
                     <td className="px-4 py-2.5">
                       <span className={cn("inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[10px] font-bold", meta.cls)}>
                         {verdict !== "ok" && verdict === "duplicate" && <RotateCcw className="size-3" />}
-                        {verdict === "ok" && <CheckCircle2 className="size-3" />}
-                        {verdict === "bad-amount" && <AlertTriangle className="size-3" />}
-                        {verdict === "missing-name" || verdict === "invalid-class" ? <AlertTriangle className="size-3" /> : null}
+                        {verdict === "ok" && <CircleCheck className="size-3" />}
+                        {verdict === "bad-amount" && <TriangleAlert className="size-3" />}
+                        {verdict === "missing-name" || verdict === "invalid-class" ? <TriangleAlert className="size-3" /> : null}
                         <span className="whitespace-nowrap">{meta.label}</span>
                       </span>
                       {details?.reason && verdict !== "ok" && (

@@ -79,7 +79,7 @@ export const FAKE_NOTIFICATIONS = {
       content: "Rappel : 5 élèves en retard de paiement pour la 6ème A",
       date: new Date(Date.now() - 15 * 60 * 1000).toISOString(),
       isRead: false,
-      icon: "AlertTriangle" as const,
+      icon: "TriangleAlert" as const,
       url: "/cs-sainte-marie/dashboard",
     },
     {

@@ -1,7 +1,7 @@
 import {
-  AlertTriangle,
+  TriangleAlert,
   CalendarCheck2,
-  CheckCircle2,
+  CircleCheck,
   Search,
 } from "lucide-react";
 import type { Metadata } from "next";
@@ -65,7 +65,7 @@ export default async function VerifyReceiptPage({
         {!receipt ? (
           <section className="w-full max-w-md overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
             <div className="bg-payskool-brick px-6 py-8 text-center text-white">
-              <AlertTriangle className="mx-auto size-10" />
+              <TriangleAlert className="mx-auto size-10" />
               <p className="mt-3 font-mono text-sm uppercase tracking-widest">Reçu introuvable</p>
               <p className="mt-1 font-mono text-xs text-white/70">{number}</p>
             </div>
@@ -81,7 +81,7 @@ export default async function VerifyReceiptPage({
           <section className="w-full max-w-md overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
             <div className="bg-payskool-emerald px-6 py-6 text-center text-white">
               <div className="mx-auto flex size-12 items-center justify-center rounded-full bg-white/15">
-                <CheckCircle2 className="size-7" />
+                <CircleCheck className="size-7" />
               </div>
               <p className="mt-3 font-mono text-lg font-bold tracking-tight">{receipt.number}</p>
               <p className="mt-0.5 font-mono text-[11px] uppercase tracking-widest text-white/80">

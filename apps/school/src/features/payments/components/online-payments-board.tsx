@@ -5,7 +5,7 @@ import { Input } from "@payskool/ui/components/ui/input";
 import { cn } from "@payskool/ui/utils";
 import {
   ArrowLeftRight,
-  CheckCircle2,
+  CircleCheck,
   ExternalLink,
   ReceiptText,
   RotateCcw,
@@ -26,8 +26,8 @@ import {
 import type { OnlinePayment, OnlinePaymentStatus } from "@/features/payments/types";
 import { formatCFA, formatShortDate, formatTime } from "@/lib/format";
 
-const STATUS_META: Record<OnlinePaymentStatus, { label: string; tone: string; icon: typeof CheckCircle2 }> = {
-  SETTLED: { label: "Encaissé", tone: "bg-payskool-emerald/10 text-payskool-emerald", icon: CheckCircle2 },
+const STATUS_META: Record<OnlinePaymentStatus, { label: string; tone: string; icon: typeof CircleCheck }> = {
+  SETTLED: { label: "Encaissé", tone: "bg-payskool-emerald/10 text-payskool-emerald", icon: CircleCheck },
   REFUNDED: { label: "Remboursé", tone: "bg-secondary text-muted-foreground", icon: RotateCcw },
 };
 

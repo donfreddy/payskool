@@ -10,7 +10,7 @@ import {
   PopoverTrigger,
 } from "@payskool/ui/components/ui/popover";
 import { cn } from "@payskool/ui/utils";
-import { CreditCard, AlertTriangle, UserPlus, Receipt, Download } from "lucide-react";
+import { CreditCard, TriangleAlert, UserPlus, Receipt, Download } from "lucide-react";
 import { Bell } from "lucide-react";
 import Link from "next/link";
 
@@ -18,7 +18,7 @@ import { FAKE_NOTIFICATIONS } from "@/core/mocks/fake-data";
 
 const iconMap = {
   CreditCard,
-  AlertTriangle,
+  TriangleAlert,
   UserPlus,
   Receipt,
   Download,

@@ -1,4 +1,4 @@
-import { CheckCircle2, CircleDollarSign, AlertTriangle, GraduationCap } from "lucide-react";
+import { CircleCheck, CircleDollarSign, TriangleAlert, GraduationCap } from "lucide-react";
 
 import type { FakeStudent } from "@/core/mocks/fake-data";
 import { computeStudentBalance, type PaymentStatus } from "@/lib/fees";
@@ -22,9 +22,9 @@ export function computeSummary(students: FakeStudent[]) {
 export function SummaryStrip({ students, year }: { students: FakeStudent[]; year: string }) {
   const counts = computeSummary(students);
   const rows = [
-    { key: "PAID" as const, label: "Payés", value: counts.PAID, icon: CheckCircle2 },
+    { key: "PAID" as const, label: "Payés", value: counts.PAID, icon: CircleCheck },
     { key: "AHEAD" as const, label: "À jour", value: counts.AHEAD, icon: CircleDollarSign },
-    { key: "OVERDUE" as const, label: "En retard", value: counts.OVERDUE + counts.UNPAID, icon: AlertTriangle },
+    { key: "OVERDUE" as const, label: "En retard", value: counts.OVERDUE + counts.UNPAID, icon: TriangleAlert },
     { key: "PARTIAL" as const, label: "Partiels", value: counts.PARTIAL, icon: GraduationCap },
   ];
 

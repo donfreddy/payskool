@@ -1,4 +1,4 @@
-import { CheckCircle2, AlertCircle, Clock, AlertTriangle } from 'lucide-react';
+import { CircleCheck, AlertCircle, Clock, TriangleAlert } from 'lucide-react';
 import clsx from 'clsx';
 import type { Installment } from '../types/models';
 
@@ -30,9 +30,9 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                   isOverdue && "text-payskool-brick",
                   isUpcoming && "text-slate-400"
                 )}>
-                  {isPaid && <CheckCircle2 className="w-6 h-6 bg-white" />}
+                  {isPaid && <CircleCheck className="w-6 h-6 bg-white" />}
                   {isDue && <AlertCircle className="w-6 h-6 bg-white" />}
-                  {isOverdue && <AlertTriangle className="w-6 h-6 bg-white" />}
+                  {isOverdue && <TriangleAlert className="w-6 h-6 bg-white" />}
                   {isUpcoming && <Clock className="w-6 h-6 bg-white" />}
                 </div>
 

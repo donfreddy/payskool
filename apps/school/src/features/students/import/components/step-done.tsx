@@ -3,7 +3,7 @@
 import { Button } from "@payskool/ui/components/ui/button";
 import { cn } from "@payskool/ui/utils";
 import {
-  AlertTriangle,
+  TriangleAlert,
   ArrowsUpFromLine,
   Check,
   FilePlus2,
@@ -45,7 +45,7 @@ export function StepDone({
           <div className="flex items-center gap-3">
             {aborted ? (
               <span className="flex size-10 items-center justify-center rounded-full bg-white/20">
-                <AlertTriangle className="size-5" />
+                <TriangleAlert className="size-5" />
               </span>
             ) : (
               <span className="flex size-10 items-center justify-center rounded-full bg-payskool-emerald">

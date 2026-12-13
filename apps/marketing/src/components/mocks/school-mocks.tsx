@@ -1,4 +1,4 @@
-import { Banknote, CheckCircle2, Clock, ScanLine } from "lucide-react";
+import { Banknote, CircleCheck, Clock, ScanLine } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 /** Cash desk: find the student, see the instalments, take the payment. */
@@ -39,7 +39,7 @@ export function CashierMock() {
           </p>
           <ul className="flex flex-col gap-2">
             <li className="flex items-center gap-2">
-              <CheckCircle2 className="h-3.5 w-3.5 text-payskool-emerald" />
+              <CircleCheck className="h-3.5 w-3.5 text-payskool-emerald" />
               <span className="flex-1 text-[12px] font-semibold">{t("t1Label")}</span>
               <span className="rounded bg-payskool-emerald/10 px-1.5 py-0.5 text-[10px] font-bold text-payskool-emerald">
                 {t("t1Status")}
