@@ -10,6 +10,7 @@ export * from './components/ui/skeleton'
 
 // PAYSKOOL domain components
 export * from './components/payskool/stat-card'
+export * from './components/payskool/logo'
 
 // Utilities
 export * from './lib/utils'
