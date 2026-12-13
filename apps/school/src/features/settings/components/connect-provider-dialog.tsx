@@ -146,7 +146,7 @@ export function ConnectProviderDialog({
         </ol>
 
         {replacing && !initial && (
-          <p className="mb-3 flex items-start gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-[11px] text-amber-700 dark:text-amber-400">
+          <p className="mb-3 flex items-start gap-2 rounded-lg border border-payskool-amber/30 bg-payskool-amber/10 px-3 py-2 text-[11px] text-payskool-amber">
             <ShieldCheck className="mt-0.5 size-3.5 shrink-0" />
             Seul fournisseur actif autorisé : configurer {entry?.name ?? "ce fournisseur"} remplacera{" "}
             <span className="font-semibold">{replacing}</span> et son historique de règlements.

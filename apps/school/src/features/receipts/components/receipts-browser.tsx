@@ -127,7 +127,7 @@ export function ReceiptsBrowser({
                       className={cn(
                         "w-full rounded-lg border px-3 py-2.5 text-left transition-colors",
                         current?.id === r.id
-                          ? "border-payskool-navy bg-payskool-navy/5"
+                          ? "border-primary bg-primary/5"
                           : "border-transparent hover:bg-secondary/60",
                       )}
                     >

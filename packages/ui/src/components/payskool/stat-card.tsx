@@ -15,7 +15,7 @@ export interface StatCardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 const variantStyles = {
-  default: 'border-payskool-border',
+  default: 'border-border',
   success: 'border-l-4 border-l-payskool-emerald',
   warning: 'border-l-4 border-l-payskool-amber',
   danger:  'border-l-4 border-l-destructive',

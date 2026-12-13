@@ -44,7 +44,12 @@ export function TrancheStrip({
     <div
       className={cn(
         "flex items-center gap-3 rounded-lg border p-3",
-        isDue ? "border-payskool-emerald/30 bg-payskool-emerald/[0.04]" : "border-border",
+        // The due tranche stands out by its status: never the "paid" green on a late tranche.
+        isDue
+          ? status.tone === "overdue"
+            ? "border-payskool-brick/30 bg-payskool-brick/[0.04]"
+            : "border-primary/30 bg-primary/[0.03]"
+          : "border-border",
       )}
     >
       <span
