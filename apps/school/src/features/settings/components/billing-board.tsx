@@ -158,7 +158,7 @@ export function BillingBoard({ schoolId }: { schoolId: string }) {
                 </div>
                 <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-border">
                   <div
-                    className="h-full rounded-full bg-payskool-emerald"
+                    className="h-full rounded-full bg-payskool-emerald-solid"
                     style={{ width: `${Math.min(100, (students / subscription.seats) * 100)}%` }}
                   />
                 </div>
@@ -248,7 +248,7 @@ export function BillingBoard({ schoolId }: { schoolId: string }) {
                 )}
               >
                 {p.highlighted && (
-                  <span className="absolute -top-2.5 right-3 rounded-full bg-payskool-emerald px-2.5 py-0.5 text-[10px] font-bold text-white">
+                  <span className="absolute -top-2.5 right-3 rounded-full bg-payskool-emerald-solid px-2.5 py-0.5 text-[10px] font-bold text-white">
                     {p.badge}
                   </span>
                 )}

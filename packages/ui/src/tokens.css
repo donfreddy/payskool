@@ -4,13 +4,23 @@
  * Never redefine these colors in an app: add or change them here.
  */
 @theme {
-  /* Brand. Emerald is also the "paid" status color: brand surfaces use it solid, status uses it as text on a /10 tint. */
+  /* Brand navy */
   --color-payskool-navy: #0f172a; /* slate-900 */
-  --color-payskool-emerald: #047857; /* emerald-700, 5.5:1 with white */
 
-  /* Status and accents */
-  --color-payskool-amber: #b45309; /* amber-700: due soon, notices, warnings */
-  --color-payskool-brick: #b91c1c; /* red-700: overdue, arrears, errors */
+  /*
+   * Status colors come in two flavours:
+   * - payskool-<status>: text, /10 tints, borders, icons. Switches shade in dark mode.
+   * - payskool-<status>-solid: filled surfaces that carry white text (buttons, solid badges,
+   *   progress bars, dots). Constant in every mode so white text stays AA.
+   * Emerald is both the brand color and the "paid" status.
+   */
+  --color-payskool-emerald: #047857; /* emerald-700: 4.8:1 on its /10 tint */
+  --color-payskool-amber: #92400e; /* amber-800: due soon, notices, warnings (6.1:1 on tint) */
+  --color-payskool-brick: #b91c1c; /* red-700: overdue, arrears, errors (5.5:1 on tint) */
+
+  --color-payskool-emerald-solid: #047857; /* white text 5.5:1 */
+  --color-payskool-amber-solid: #b45309; /* white text 5.0:1 */
+  --color-payskool-brick-solid: #b91c1c; /* white text 6.5:1 */
 
   /* Neutrals: slate only */
   --color-payskool-bg: #f8fafc; /* slate-50 */
@@ -24,9 +34,13 @@
   --color-momo-wave: #1dc9ce;
 }
 
-/* Dark mode (school dashboard): lighter shades so status text stays readable on slate-950. */
+/*
+ * Dark surfaces: the school dashboard in dark mode, and any navy island marked with the
+ * `dark` class (e.g. the parent hero card). Status text switches to -400 shades (7:1 or more);
+ * the -solid tokens do not change.
+ */
 .dark {
-  --color-payskool-emerald: #059669;
-  --color-payskool-amber: #d97706;
-  --color-payskool-brick: #ef4444;
+  --color-payskool-emerald: #34d399;
+  --color-payskool-amber: #fbbf24;
+  --color-payskool-brick: #f87171;
 }

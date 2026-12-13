@@ -42,16 +42,18 @@ Single source of truth: `packages/ui/src/tokens.css` (Tailwind v4 `@theme`). Nex
 | :--- | :--- | :--- | :--- |
 | `payskool-navy` | `#0F172A` | Brand | Primary buttons, headers, logo tile, shadcn `primary` |
 | `payskool-emerald` | `#047857` | Brand and **paid** | Pay and CTA buttons (white text 5.5:1), FCFA collected, "Payé" badges as text on a `/10` tint |
-| `payskool-amber` | `#B45309` | **Due soon**, notices | Upcoming installments, warnings, informational accents, low recovery rate (50 to 75%) |
+| `payskool-amber` | `#92400E` | **Due soon**, notices | Upcoming installments, warnings, informational accents, low recovery rate (50 to 75%) |
 | `payskool-brick` | `#B91C1C` | **Overdue**, errors | Late installments, arrears, overdue amounts, failed sends, validation errors, recovery under 50% |
 | `payskool-bg` | `#F8FAFC` | Neutral | Page canvas (slate-50) |
 | `payskool-muted` | `#64748B` | Neutral | Secondary text (slate-500) |
 | `payskool-border` | `#E2E8F0` | Neutral | Borders and dividers (slate-200) |
 
 * **Neutrals are slate only.** No zinc, gray, neutral or stone classes.
-* **Status badges** use the soft style: `bg-<token>/10 text-<token>`. Solid fills are for buttons, progress bars and the 30+ days overdue bucket.
-* **Dark mode** (school dashboard) swaps emerald, amber and brick to lighter shades in `tokens.css`; never hardcode a dark variant in a component.
-* **Destructive** (shadcn) uses the same red as `payskool-brick`.
+* **Two flavours per status color.** `payskool-<status>` is for text, `/10` tints, borders and icons, and switches shade in dark mode. `payskool-<status>-solid` (`emerald #047857`, `amber #B45309`, `brick #B91C1C`) is for filled surfaces carrying white text (buttons, solid badges, bars, dots) and never changes, so white text stays AA. Never put white text on a non-solid status token.
+* **Status badges** use the soft style: `bg-<token>/10 text-<token>`.
+* **Dark mode** follows the `.dark` class (next-themes), for both the tokens and `dark:` utilities (`@custom-variant dark` in `global.css`). In dark, emerald, amber and brick switch to their -400 shades in `tokens.css`; never hardcode a dark variant in a component. A navy island inside a light page (e.g. the parent hero card) gets the `dark` class so its status text stays readable.
+* **Destructive** (shadcn) uses the same red as `payskool-brick-solid` in light mode (shadcn's darker red in dark mode).
+* **Not status colors:** member roles use neutral hues (violet, sky, navy), never emerald, amber or brick. `brand-orange` and `brand-cyan` in `global.css` are chart series colors only.
 * The logo check keeps `#059669` on purpose: brighter than the UI emerald on the navy tile.
 
 ### Provider Badge Colors (Mobile Money Integrations)

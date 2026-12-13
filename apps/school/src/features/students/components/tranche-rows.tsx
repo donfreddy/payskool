@@ -17,8 +17,8 @@ export function TrancheRows({ installments }: { installments: FakeInstallment[] 
             <span
               className={cn(
                 "flex size-6 shrink-0 items-center justify-center rounded-full text-[10px] font-bold",
-                tone === "emerald" && "bg-payskool-emerald text-white",
-                tone === "brick" && "bg-payskool-brick text-white",
+                tone === "emerald" && "bg-payskool-emerald-solid text-white",
+                tone === "brick" && "bg-payskool-brick-solid text-white",
                 tone === "slate" && "bg-slate-200 text-slate-600",
               )}
             >

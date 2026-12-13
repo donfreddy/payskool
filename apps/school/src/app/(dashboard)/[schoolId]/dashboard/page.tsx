@@ -89,7 +89,7 @@ export default async function DashboardPage({ params, searchParams }: DashboardP
                       <div className="absolute left-[9px] top-6 bottom-[-24px] w-px bg-border" />
                     )}
                     <div className="absolute left-0 top-1.5 w-5 h-5 bg-payskool-emerald/10 rounded-full flex items-center justify-center">
-                      <div className="w-2 h-2 bg-payskool-emerald rounded-full" />
+                      <div className="w-2 h-2 bg-payskool-emerald-solid rounded-full" />
                     </div>
                     <p className="text-sm text-muted-foreground leading-snug">
                       {feed.message}

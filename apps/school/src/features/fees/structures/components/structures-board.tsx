@@ -22,9 +22,9 @@ const PERIOD_META = {
 } as const;
 
 function recoveryTone(rate: number) {
-  if (rate >= 75) return "bg-payskool-emerald";
+  if (rate >= 75) return "bg-payskool-emerald-solid";
   if (rate >= 50) return "bg-amber-400";
-  return "bg-payskool-brick";
+  return "bg-payskool-brick-solid";
 }
 
 export function StructuresBoard({

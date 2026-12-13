@@ -171,7 +171,7 @@ export function TransactionLedger({ schoolId, year }: { schoolId: string; year: 
       </div>
 
       <p className="flex items-center gap-1.5 text-[11px] text-muted-foreground">
-        <span className={cn("size-1.5 rounded-full bg-payskool-emerald")} />
+        <span className={cn("size-1.5 rounded-full bg-payskool-emerald-solid")} />
         Les encaissements passés au guichet caisse apparaissent dans ce journal en temps réel.
       </p>
     </div>

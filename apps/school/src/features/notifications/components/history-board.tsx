@@ -247,7 +247,7 @@ export function HistoryBoard({ schoolId }: { schoolId: string }) {
       </section>
 
       <p className={cn("flex items-center gap-1.5 text-[11px] text-muted-foreground")}>
-        <span className="size-1.5 rounded-full bg-payskool-emerald" />
+        <span className="size-1.5 rounded-full bg-payskool-emerald-solid" />
         Chaque «&nbsp;Relancer&nbsp;» depuis le tableau des impayés ajoute une entrée ici, associée à la règle la plus proche activée.
       </p>
     </div>

@@ -193,7 +193,7 @@ export default function CareersPage() {
             <p className="text-lg text-payskool-muted mb-10 leading-relaxed max-w-2xl mx-auto">
               {t("ctaDesc")}
             </p>
-            <a href="mailto:talents@payskool.africa" className="glow-btn inline-flex items-center gap-2 rounded-xl bg-payskool-emerald px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-payskool-emerald/90">
+            <a href="mailto:talents@payskool.africa" className="glow-btn inline-flex items-center gap-2 rounded-xl bg-payskool-emerald-solid px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-payskool-emerald-solid/90">
               {t("ctaBtn")}
               <ArrowRight className="w-4 h-4" />
             </a>

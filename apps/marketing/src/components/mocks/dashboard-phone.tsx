@@ -44,7 +44,7 @@ export function DashboardPhone() {
                 <span className="text-[11px] font-semibold">{row.cls}</span>
                 <span className="h-1.5 overflow-hidden rounded-full bg-payskool-bg">
                   <span
-                    className={`block h-full ${row.rate >= 80 ? "bg-payskool-emerald" : "bg-payskool-amber"}`}
+                    className={`block h-full ${row.rate >= 80 ? "bg-payskool-emerald-solid" : "bg-payskool-amber-solid"}`}
                     style={{ width: `${row.rate}%` }}
                   />
                 </span>

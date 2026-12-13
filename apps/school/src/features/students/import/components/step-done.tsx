@@ -39,7 +39,7 @@ export function StepDone({
         <div
           className={cn(
             "px-6 py-5 text-white",
-            aborted ? "bg-payskool-brick" : "bg-payskool-navy",
+            aborted ? "bg-payskool-brick-solid" : "bg-payskool-navy",
           )}
         >
           <div className="flex items-center gap-3">
@@ -48,7 +48,7 @@ export function StepDone({
                 <TriangleAlert className="size-5" />
               </span>
             ) : (
-              <span className="flex size-10 items-center justify-center rounded-full bg-payskool-emerald">
+              <span className="flex size-10 items-center justify-center rounded-full bg-payskool-emerald-solid">
                 <Check className="size-5" />
               </span>
             )}

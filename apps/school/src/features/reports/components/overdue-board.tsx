@@ -27,15 +27,15 @@ import {
 import { formatCFA, formatShortDate } from "@/lib/format";
 
 const BUCKET_TONES: Record<string, { dot: string; label: string }> = {
-  "0-7": { dot: "bg-amber-400", label: "text-amber-700" },
-  "8-30": { dot: "bg-payskool-brick/60", label: "text-payskool-brick" },
-  "30+": { dot: "bg-payskool-brick", label: "text-payskool-brick" },
+  "0-7": { dot: "bg-amber-400", label: "text-payskool-amber" },
+  "8-30": { dot: "bg-payskool-brick-solid/60", label: "text-payskool-brick" },
+  "30+": { dot: "bg-payskool-brick-solid", label: "text-payskool-brick" },
 };
 
 function lateTone(days: number) {
-  if (days < 8) return "bg-amber-100 text-amber-700";
+  if (days < 8) return "bg-payskool-amber/10 text-payskool-amber";
   if (days < 31) return "bg-payskool-brick/10 text-payskool-brick";
-  return "bg-payskool-brick text-white";
+  return "bg-payskool-brick-solid text-white";
 }
 
 export function OverdueBoard({

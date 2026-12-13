@@ -65,7 +65,7 @@ export function CaisseDuJour({
       <div className="max-h-44 overflow-y-auto p-2">
         {txns.map((t) => (
           <div key={t.id} className="flex items-center gap-2.5 rounded-lg px-2 py-1.5 hover:bg-secondary/60">
-            <span className="size-1.5 shrink-0 rounded-full bg-payskool-emerald" />
+            <span className="size-1.5 shrink-0 rounded-full bg-payskool-emerald-solid" />
             <div className="min-w-0 flex-1">
               <p className="truncate text-xs font-medium text-foreground">{t.studentName}</p>
               <p className="truncate text-[11px] text-muted-foreground">

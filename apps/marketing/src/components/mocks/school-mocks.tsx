@@ -47,7 +47,7 @@ export function CashierMock() {
             </li>
             <li className="rounded-lg border border-payskool-amber/40 bg-payskool-amber/5 px-2 py-1.5">
               <div className="flex items-center gap-2">
-                <span className="ml-1 h-1.5 w-1.5 shrink-0 rounded-full bg-payskool-amber" />
+                <span className="ml-1 h-1.5 w-1.5 shrink-0 rounded-full bg-payskool-amber-solid" />
                 <span className="flex-1 text-[12px] font-bold">{t("t2Label")}</span>
                 <span className="rounded bg-payskool-amber/10 px-1.5 py-0.5 text-[10px] font-bold text-payskool-amber">
                   {t("t2Status")}
@@ -70,7 +70,7 @@ export function CashierMock() {
         </div>
       </div>
 
-      <div className="flex items-center justify-center gap-1.5 rounded-lg bg-payskool-emerald py-2.5 text-[13px] font-bold text-white">
+      <div className="flex items-center justify-center gap-1.5 rounded-lg bg-payskool-emerald-solid py-2.5 text-[13px] font-bold text-white">
         <Banknote className="h-4 w-4" />
         {t("collectCta")}
       </div>

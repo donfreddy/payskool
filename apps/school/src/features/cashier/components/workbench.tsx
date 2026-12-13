@@ -96,7 +96,7 @@ export function Workbench({
 
         <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/15">
           <div
-            className="h-full rounded-full bg-payskool-emerald"
+            className="h-full rounded-full bg-payskool-emerald-solid"
             style={{ width: `${Math.round(balance.progress * 100)}%` }}
           />
         </div>

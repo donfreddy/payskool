@@ -10,7 +10,8 @@ interface HeroCardProps {
 export function HeroCard({ school, totalRemaining, onPayClick }: HeroCardProps) {
   return (
     <div className="px-4 pt-2 pb-6">
-      <div className="relative overflow-hidden rounded-3xl bg-linear-to-b from-payskool-navy to-slate-900 shadow-[0_20px_40px_-15px_rgba(15,23,42,0.6)] border border-white/10">
+      {/* `dark`: navy surface, so status tokens switch to their light-on-dark shades (tokens.css). */}
+      <div className="dark relative overflow-hidden rounded-3xl bg-linear-to-b from-payskool-navy to-slate-900 shadow-[0_20px_40px_-15px_rgba(15,23,42,0.6)] border border-white/10">
         {/* Advanced Glow effect */}
         <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-full h-48 bg-payskool-emerald/30 blur-[60px] pointer-events-none rounded-full"></div>
         <div className="absolute bottom-0 right-0 w-32 h-32 bg-payskool-emerald/10 blur-2xl pointer-events-none rounded-full"></div>
@@ -35,7 +36,7 @@ export function HeroCard({ school, totalRemaining, onPayClick }: HeroCardProps) 
               className="relative overflow-hidden w-full group"
             >
               {/* Button background with pulse effect base */}
-              <div className="absolute inset-0 bg-payskool-emerald rounded-2xl group-active:scale-[0.98] transition-transform duration-200"></div>
+              <div className="absolute inset-0 bg-payskool-emerald-solid rounded-2xl group-active:scale-[0.98] transition-transform duration-200"></div>
               {/* Animated gradient shine */}
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] pointer-events-none"></div>
               

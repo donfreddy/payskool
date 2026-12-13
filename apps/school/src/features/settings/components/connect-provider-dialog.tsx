@@ -131,7 +131,7 @@ export function ConnectProviderDialog({
                 <span
                   className={cn(
                     "flex size-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold",
-                    done || current ? "bg-payskool-emerald text-white" : "bg-muted text-muted-foreground",
+                    done || current ? "bg-payskool-emerald-solid text-white" : "bg-muted text-muted-foreground",
                   )}
                 >
                   {done ? <Check className="size-3" /> : n}

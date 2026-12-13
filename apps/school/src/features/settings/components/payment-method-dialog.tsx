@@ -95,7 +95,7 @@ export function PaymentMethodDialog({ current, onConfirm, onDone, onClose }: Pay
                 <span
                   className={cn(
                     "flex size-4 shrink-0 items-center justify-center rounded-full border",
-                    active ? "border-payskool-emerald bg-payskool-emerald" : "border-border",
+                    active ? "border-payskool-emerald bg-payskool-emerald-solid" : "border-border",
                   )}
                 >
                   {active && <Check className="size-3 text-white" />}

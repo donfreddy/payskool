@@ -51,7 +51,7 @@ export function RegisterForm({
           className={cn(
             "flex items-center justify-center gap-2 rounded-lg border px-3 py-2.5 text-sm font-semibold transition-colors",
             draft.method === "CASH"
-              ? "border-payskool-emerald bg-payskool-emerald text-white"
+              ? "border-payskool-emerald bg-payskool-emerald-solid text-white"
               : "border-border bg-card text-muted-foreground hover:bg-secondary",
           )}
         >
@@ -63,7 +63,7 @@ export function RegisterForm({
           className={cn(
             "flex items-center justify-center gap-2 rounded-lg border px-3 py-2.5 text-sm font-semibold transition-colors",
             draft.method === "CHEQUE"
-              ? "border-payskool-emerald bg-payskool-emerald text-white"
+              ? "border-payskool-emerald bg-payskool-emerald-solid text-white"
               : "border-border bg-card text-muted-foreground hover:bg-secondary",
           )}
         >

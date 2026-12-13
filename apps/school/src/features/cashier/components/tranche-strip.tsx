@@ -22,8 +22,8 @@ const chipTones = {
 };
 
 const dotTones = {
-  paid: "bg-payskool-emerald",
-  overdue: "bg-payskool-brick",
+  paid: "bg-payskool-emerald-solid",
+  overdue: "bg-payskool-brick-solid",
   partial: "bg-blue-500",
   pending: "bg-slate-300",
 };
@@ -73,7 +73,7 @@ export function TrancheStrip({
           <div
             className={cn(
               "h-full rounded-full",
-              status.tone === "overdue" ? "bg-payskool-brick" : "bg-payskool-emerald",
+              status.tone === "overdue" ? "bg-payskool-brick-solid" : "bg-payskool-emerald-solid",
             )}
             style={{ width: `${pct}%` }}
           />

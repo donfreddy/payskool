@@ -124,7 +124,7 @@ export default function AboutPage() {
               {t("ctaDesc")}
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href="#cta" className="glow-btn inline-flex items-center gap-2 rounded-xl bg-payskool-emerald px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-payskool-emerald/90 w-full sm:w-auto justify-center">
+              <a href="#cta" className="glow-btn inline-flex items-center gap-2 rounded-xl bg-payskool-emerald-solid px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-payskool-emerald-solid/90 w-full sm:w-auto justify-center">
                 {t("ctaBtn1")}
                 <ArrowRight className="w-4 h-4" />
               </a>

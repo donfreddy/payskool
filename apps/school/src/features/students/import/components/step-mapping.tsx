@@ -140,7 +140,7 @@ séparateur      : « ${file.delimiter} »`}
         <div className="mt-4 space-y-2">
           {missing.length === 0 && mappingValid ? (
             <p className="flex items-center gap-2 rounded-lg bg-payskool-emerald/10 px-3 py-2 text-xs font-medium text-payskool-emerald">
-              <span className="size-1.5 rounded-full bg-payskool-emerald" /> Champs obligatoires couverts
+              <span className="size-1.5 rounded-full bg-payskool-emerald-solid" /> Champs obligatoires couverts
             </p>
           ) : (
             <p className="flex items-start gap-2 rounded-lg bg-payskool-brick/10 px-3 py-2 text-xs font-medium text-payskool-brick">
@@ -152,7 +152,7 @@ séparateur      : « ${file.delimiter} »`}
             </p>
           )}
           {duplicates.length > 0 && (
-            <p className="rounded-lg bg-amber-100/60 px-3 py-2 text-xs font-medium text-amber-700">
+            <p className="rounded-lg bg-payskool-amber/10 px-3 py-2 text-xs font-medium text-payskool-amber">
               Attention : {duplicates.join(", ")} est mappé plusieurs fois — seule la première colonne sera utilisée.
             </p>
           )}

@@ -65,7 +65,7 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                       isOverdue && "bg-payskool-brick/10 text-payskool-brick",
                       isUpcoming && "bg-slate-100 text-slate-500"
                     )}>
-                      {isOverdue && <span className="w-1.5 h-1.5 rounded-full bg-payskool-brick animate-pulse"></span>}
+                      {isOverdue && <span className="w-1.5 h-1.5 rounded-full bg-payskool-brick-solid animate-pulse"></span>}
                       {inst.statusLabel}
                     </div>
                     
@@ -76,8 +76,8 @@ export function InstallmentsTimeline({ installments, onPayInstallment }: Install
                         className={clsx(
                           "text-xs font-bold px-3 py-1.5 rounded-lg transition-colors",
                           isOverdue 
-                            ? "bg-payskool-brick text-white hover:bg-payskool-brick/90 shadow-sm shadow-payskool-brick/30"
-                            : "bg-payskool-emerald text-white hover:bg-payskool-emerald/90 shadow-sm shadow-payskool-emerald/30"
+                            ? "bg-payskool-brick-solid text-white hover:bg-payskool-brick-solid/90 shadow-sm shadow-payskool-brick/30"
+                            : "bg-payskool-emerald-solid text-white hover:bg-payskool-emerald-solid/90 shadow-sm shadow-payskool-emerald/30"
                         )}
                       >
                         Payer

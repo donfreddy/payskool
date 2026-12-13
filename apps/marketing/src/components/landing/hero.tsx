@@ -23,7 +23,7 @@ export function Hero() {
       >
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-payskool-emerald/25 bg-white px-3 py-1 text-[13px] font-medium text-emerald-800">
-            <span className="h-1.5 w-1.5 rounded-full bg-payskool-emerald" aria-hidden="true" />
+            <span className="h-1.5 w-1.5 rounded-full bg-payskool-emerald-solid" aria-hidden="true" />
             {t("status")}
           </p>
 

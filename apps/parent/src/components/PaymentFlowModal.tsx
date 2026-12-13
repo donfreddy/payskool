@@ -125,7 +125,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
 
                 <button 
                   onClick={handlePay}
-                  className="w-full bg-payskool-emerald text-white font-bold h-[56px] rounded-2xl shadow-[0_8px_20px_rgba(5,150,105,0.3)] active:scale-[0.98] transition-transform text-lg"
+                  className="w-full bg-payskool-emerald-solid text-white font-bold h-[56px] rounded-2xl shadow-[0_8px_20px_rgba(5,150,105,0.3)] active:scale-[0.98] transition-transform text-lg"
                 >
                   Confirmer le paiement
                 </button>
@@ -141,7 +141,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 <div className="absolute inset-0 bg-payskool-emerald/20 rounded-full animate-ping"></div>
                 <div className="absolute inset-2 bg-payskool-emerald/40 rounded-full animate-pulse"></div>
                 
-                <div className="relative w-24 h-24 bg-payskool-emerald rounded-full flex items-center justify-center shadow-lg">
+                <div className="relative w-24 h-24 bg-payskool-emerald-solid rounded-full flex items-center justify-center shadow-lg">
                   <Smartphone className="w-10 h-10 text-white animate-bounce" />
                 </div>
               </div>
@@ -179,7 +179,7 @@ export function PaymentFlowModal({ isOpen, onClose, amount, installmentTitle }: 
                 </button>
                 <button 
                   onClick={onClose}
-                  className="w-full bg-payskool-emerald text-white font-bold h-[56px] rounded-2xl shadow-lg shadow-payskool-emerald/20 active:scale-[0.98] transition-transform"
+                  className="w-full bg-payskool-emerald-solid text-white font-bold h-[56px] rounded-2xl shadow-lg shadow-payskool-emerald/20 active:scale-[0.98] transition-transform"
                 >
                   Retour à l'accueil
                 </button>

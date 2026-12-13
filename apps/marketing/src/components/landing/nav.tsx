@@ -19,7 +19,7 @@ const links = [
 ] as const;
 
 const cta =
-  "items-center justify-center gap-2 bg-payskool-emerald font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none";
+  "items-center justify-center gap-2 bg-payskool-emerald-solid font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:ring-2 focus-visible:ring-payskool-emerald focus-visible:ring-offset-2 focus-visible:outline-none";
 
 export function Nav() {
   const t = useTranslations("nav");

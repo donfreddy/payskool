@@ -18,9 +18,9 @@ const STATUS_TONES: Record<SubscriptionStatus, string> = {
 };
 
 const STATUS_DOTS: Record<SubscriptionStatus, string> = {
-  ACTIVE: "bg-payskool-emerald",
+  ACTIVE: "bg-payskool-emerald-solid",
   TRIAL: "bg-sky-500",
-  PAST_DUE: "bg-payskool-brick",
+  PAST_DUE: "bg-payskool-brick-solid",
 };
 
 const STATUS_LABELS: Record<SubscriptionStatus, string> = {
@@ -51,9 +51,9 @@ const INVOICE_TONES: Record<InvoiceStatus, string> = {
 };
 
 const INVOICE_DOTS: Record<InvoiceStatus, string> = {
-  PAID: "bg-payskool-emerald",
+  PAID: "bg-payskool-emerald-solid",
   OPEN: "bg-amber-500",
-  OVERDUE: "bg-payskool-brick",
+  OVERDUE: "bg-payskool-brick-solid",
 };
 
 const INVOICE_LABELS: Record<InvoiceStatus, string> = {

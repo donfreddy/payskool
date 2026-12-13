@@ -108,7 +108,7 @@ function AppContent() {
                       <div className="flex items-center gap-4">
                         <div className={clsx(
                           "w-12 h-12 rounded-xl flex items-center justify-center text-sm font-bold shrink-0",
-                          isActive ? "bg-payskool-emerald text-white" : "bg-slate-100 text-slate-600"
+                          isActive ? "bg-payskool-emerald-solid text-white" : "bg-slate-100 text-slate-600"
                         )}>
                           {child.initials}
                         </div>
@@ -119,7 +119,7 @@ function AppContent() {
                         </div>
                       </div>
                       {isActive && (
-                        <div className="w-6 h-6 rounded-full bg-payskool-emerald flex items-center justify-center shadow-sm">
+                        <div className="w-6 h-6 rounded-full bg-payskool-emerald-solid flex items-center justify-center shadow-sm">
                           <Check className="w-4 h-4 text-white" strokeWidth={3} />
                         </div>
                       )}

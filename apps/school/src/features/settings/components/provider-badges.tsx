@@ -64,7 +64,7 @@ export function EnvironmentBadge({
       <span
         className={cn(
           "mr-1.5 size-1.5 rounded-full",
-          environment === "test" ? "bg-sky-500" : "bg-payskool-emerald",
+          environment === "test" ? "bg-sky-500" : "bg-payskool-emerald-solid",
         )}
       />
       {environment === "test" ? "Test" : "Live"}
@@ -92,7 +92,7 @@ export function PayoutStatusBadge({
       <span
         className={cn(
           "mr-1.5 size-1.5 rounded-full",
-          status === "PAID" ? "bg-payskool-emerald" : "bg-sky-500",
+          status === "PAID" ? "bg-payskool-emerald-solid" : "bg-sky-500",
         )}
       />
       {status === "PAID" ? "Versé" : "Programmé"}

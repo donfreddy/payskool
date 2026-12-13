@@ -93,7 +93,7 @@ export function NotificationsModal({ isOpen, onClose }: NotificationsModalProps)
           >
             {/* Unread indicator */}
             {!notif.isRead && (
-              <div className="absolute top-4 right-4 w-2.5 h-2.5 bg-payskool-emerald rounded-full"></div>
+              <div className="absolute top-4 right-4 w-2.5 h-2.5 bg-payskool-emerald-solid rounded-full"></div>
             )}
 
             <div className={clsx(

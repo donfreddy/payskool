@@ -2,6 +2,9 @@
 @import "tw-animate-css";
 @import "./tokens.css";
 
+/* dark: utilities follow the .dark class set by next-themes, like the tokens. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));

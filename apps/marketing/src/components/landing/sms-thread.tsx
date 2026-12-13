@@ -9,7 +9,7 @@ type Token = { token: string; sample: string };
 /** Tag beside a bubble: says what sent it, which the SMS itself cannot. */
 function Tag({ children }: { children: string }) {
   return (
-    <span className="inline-flex rounded-full whitespace-nowrap bg-payskool-emerald px-2.5 py-1 text-[11.5px] font-semibold text-white shadow-md shadow-emerald-900/15">
+    <span className="inline-flex rounded-full whitespace-nowrap bg-payskool-emerald-solid px-2.5 py-1 text-[11.5px] font-semibold text-white shadow-md shadow-emerald-900/15">
       {children}
     </span>
   );

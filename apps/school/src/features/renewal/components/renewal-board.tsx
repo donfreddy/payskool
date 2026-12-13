@@ -118,7 +118,7 @@ export function RenewalBoard({ year }: { year: string }) {
       {inArrears.length > 0 && (
         <section className="rounded-xl border border-amber-300 bg-amber-50/60 p-4 shadow-sm">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-            <RefreshCcw className="size-4 text-amber-700" /> Arriérés reportés
+            <RefreshCcw className="size-4 text-payskool-brick" /> Arriérés reportés
           </h2>
           <p className="mt-0.5 text-xs text-muted-foreground">
             {totals.blocked} élève(s) sélectionné(s) portent un arriéré de {year} qui serait
@@ -134,7 +134,7 @@ export function RenewalBoard({ year }: { year: string }) {
                 >
                   <StudentAvatar firstName={s.firstName} lastName={s.lastName} gender={s.gender} className="size-5 text-[8px]" />
                   <span className="font-medium text-foreground">{s.firstName} {s.lastName}</span>
-                  <span className="font-mono font-semibold text-amber-700">{formatCFA(b.arrears)}</span>
+                  <span className="font-mono font-semibold text-payskool-brick">{formatCFA(b.arrears)}</span>
                 </span>
               );
             })}
@@ -193,7 +193,7 @@ export function RenewalBoard({ year }: { year: string }) {
                     <td className="whitespace-nowrap px-4 py-3">
                       <PaymentBadge status={statusOf(s)} />
                       {balance.arrears > 0 && (
-                        <p className="mt-1 text-[11px] font-medium text-amber-700">
+                        <p className="mt-1 text-[11px] font-medium text-payskool-brick">
                           dont {formatCFA(balance.arrears)} d’arriéré
                         </p>
                       )}

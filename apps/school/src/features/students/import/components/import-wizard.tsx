@@ -98,7 +98,7 @@ export function ImportWizard({ schoolId }: { schoolId: string }) {
                   <span
                     className={cn(
                       "flex size-6 items-center justify-center rounded-md text-[11px] font-bold",
-                      current ? "bg-white/20 text-white" : done ? "bg-payskool-emerald text-white" : "bg-card text-muted-foreground",
+                      current ? "bg-white/20 text-white" : done ? "bg-payskool-emerald-solid text-white" : "bg-card text-muted-foreground",
                     )}
                   >
                     {done ? <Check className="size-3.5" /> : i + 1}

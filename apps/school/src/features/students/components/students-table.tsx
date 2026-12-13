@@ -9,8 +9,8 @@ import { computeStudentBalance, isInstallmentOverdue } from "@/lib/fees";
 import { formatCFA } from "@/lib/format";
 
 function dotTone(amount: number, paid: number, dueDate: string) {
-  if (paid >= amount) return "bg-payskool-emerald";
-  if (isInstallmentOverdue(dueDate, paid, amount)) return "bg-payskool-brick";
+  if (paid >= amount) return "bg-payskool-emerald-solid";
+  if (isInstallmentOverdue(dueDate, paid, amount)) return "bg-payskool-brick-solid";
   if (paid > 0) return "bg-blue-500";
   return "bg-slate-300";
 }

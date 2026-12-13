@@ -43,7 +43,7 @@ const STATUS_TONES: Record<TicketStatus, string> = {
 const STATUS_DOTS: Record<TicketStatus, string> = {
   OPEN: "bg-amber-500",
   ANSWERED: "bg-sky-500",
-  RESOLVED: "bg-payskool-emerald",
+  RESOLVED: "bg-payskool-emerald-solid",
 };
 
 const STATUS_LABELS: Record<TicketStatus, string> = {

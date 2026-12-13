@@ -69,7 +69,7 @@ export function StepUpload({
           <span
             className={cn(
               "flex size-14 items-center justify-center rounded-2xl",
-              dragOver ? "bg-payskool-emerald text-white" : "bg-secondary text-muted-foreground",
+              dragOver ? "bg-payskool-emerald-solid text-white" : "bg-secondary text-muted-foreground",
             )}
           >
             <FileUp className="size-6" />
